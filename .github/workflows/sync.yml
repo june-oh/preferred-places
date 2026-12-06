@@ -1,0 +1,31 @@
+name: Sync places
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 20 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: sync-places
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Refresh public fields
+        run: python3 sync.py
+        env:
+          PLACE_SOURCE_IDS: ${{ secrets.PLACE_SOURCE_IDS }}
+      - name: Publish changed snapshot
+        run: |
+          git add -- data/places.json data/places.md
+          if ! git diff --cached --quiet; then
+            git config user.name github-actions[bot]
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh saved places'
+            git push origin HEAD:main
+          fi

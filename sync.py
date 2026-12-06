@@ -1,0 +1,67 @@
+"""Build a public snapshot only after every configured source has been read."""
+import html
+import json
+import os
+import re
+import time
+from pathlib import Path
+from urllib.error import HTTPError, URLError
+from urllib.request import urlopen
+
+ROOT = Path(__file__).resolve().parent
+API = "https://pages.map.naver.com/save-pages/api/maps-bookmark/v3/shares"
+
+
+def fetch(source):
+    for attempt, limit in enumerate((5000, 4999, 4998)):
+        try:
+            with urlopen(f"{API}/{source}/bookmarks?limit={limit}", timeout=30) as response:
+                data = json.load(response)
+            rows = data["bookmarkList"]
+            if len(rows) != data["folder"]["bookmarkCount"]:
+                raise ValueError("incomplete source")
+            return rows
+        except (HTTPError, URLError, TimeoutError, ValueError, KeyError):
+            if attempt == 2:
+                raise SystemExit("Source unavailable or incomplete; retaining published snapshot.") from None
+            time.sleep(2 ** attempt)
+
+
+def region(address):
+    # Naver bookmark addresses normally start with province, city/district and dong.
+    parts = []
+    for word in (address or "").split():
+        if any(c.isdigit() for c in word) and not word.endswith(("동", "가", "리")):
+            break
+        if parts and not word.endswith(("시", "군", "구", "읍", "면", "동", "가", "리")):
+            break
+        parts.append(word)
+    return " ".join(parts)
+
+
+def main():
+    sources = os.environ["PLACE_SOURCE_IDS"].split()
+    if len(set(sources)) != 3 or not all(re.fullmatch("[0-9a-f]{32}", s) for s in sources):
+        raise SystemExit("Expected three distinct shared-folder identifiers.")
+    places = {}
+    for source in sources:
+        for row in fetch(source):
+            sid = str(row.get("sid", ""))
+            if not (row.get("type") == "place" and sid.isascii() and sid.isdigit() and row.get("name")):
+                raise SystemExit("Unsupported bookmark; retaining published snapshot.")
+            places[sid] = dict(name=row["name"], region=region(row.get("address")),
+                               category=row.get("mcidName") or "", url=f"https://map.naver.com/p/entry/place/{sid}")
+    ordered = sorted(places.values(), key=lambda p: (p["region"], p["name"], p["url"]))
+    output = ROOT / "data"
+    output.mkdir(exist_ok=True)
+    (output / "places.json").write_text(json.dumps(ordered, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    lines = ["# 저장 장소", "", f"중복 제거 후 {len(ordered)}곳", ""]
+    for p in ordered:
+        values = [html.escape(" ".join(p[k].split())).replace("[", "&#91;").replace("]", "&#93;") for k in ("name", "region", "category")]
+        lines.append(f"- [{values[0]}]({p['url']}) · {values[1]} · {values[2]}")
+    (output / "places.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"Verified all three sources; {len(ordered)} distinct places.")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,529 @@
+# 저장 장소
+
+중복 제거 후 525곳
+
+- [델피노 더엠브로시아](https://map.naver.com/p/entry/place/1738635586) · 강원 고성군 · 카페
+- [켄싱턴리조트 설악밸리](https://map.naver.com/p/entry/place/11627266) · 강원 고성군 · 숙박
+- [켄싱턴호텔 설악](https://map.naver.com/p/entry/place/11555552) · 강원 속초시 · 숙박
+- [남이섬](https://map.naver.com/p/entry/place/11491866) · 강원 춘천시 · 여행
+- [골든트리 가평](https://map.naver.com/p/entry/place/1048977605) · 경기 가평군 · 카페
+- [꼬끼옥닭갈비 가평본점](https://map.naver.com/p/entry/place/13496037) · 경기 가평군 · 음식점
+- [네자매 평강막국수](https://map.naver.com/p/entry/place/13134451) · 경기 가평군 · 음식점
+- [리버레인](https://map.naver.com/p/entry/place/1455239517) · 경기 가평군 · 카페
+- [별그랑베이커리카페 남이섬점](https://map.naver.com/p/entry/place/2011431719) · 경기 가평군 · 카페
+- [송원막국수](https://map.naver.com/p/entry/place/13482816) · 경기 가평군 · 음식점
+- [스카이라인 짚와이어](https://map.naver.com/p/entry/place/13583902) · 경기 가평군 · 여행
+- [남이금강막국수](https://map.naver.com/p/entry/place/36005498) · 경기 가평군 가평읍 달전리 · 음식점
+- [남이섬꼬꼬춘천닭갈비](https://map.naver.com/p/entry/place/11822730) · 경기 가평군 가평읍 달전리 · 음식점
+- [배다골베이커리포레](https://map.naver.com/p/entry/place/2029034567) · 경기 고양시 덕양구 · 카페
+- [아쿠아필드 고양](https://map.naver.com/p/entry/place/1555184750) · 경기 고양시 덕양구 · 여행
+- [오빠네 옛날떡볶이 웨스턴돔점](https://map.naver.com/p/entry/place/1386019154) · 경기 고양시 일산동구 · 음식점
+- [포레스트아웃팅스](https://map.naver.com/p/entry/place/1942078677) · 경기 고양시 일산동구 · 카페
+- [파르코니도](https://map.naver.com/p/entry/place/1175973966) · 경기 고양시 일산동구 장항동 · 카페
+- [Apmadang](https://map.naver.com/p/entry/place/1173708874) · 경기 과천시 · 카페
+- [벤탄빌라 과천점](https://map.naver.com/p/entry/place/1441378600) · 경기 과천시 · 음식점
+- [서울대공원](https://map.naver.com/p/entry/place/12115604) · 경기 과천시 · 여행
+- [알파룸](https://map.naver.com/p/entry/place/2077703987) · 경기 과천시 · 생활/문화
+- [가혜리](https://map.naver.com/p/entry/place/1698177071) · 경기 김포시 · 카페
+- [자투라](https://map.naver.com/p/entry/place/2083189038) · 경기 김포시 · 카페
+- [다산킹찜질방](https://map.naver.com/p/entry/place/1240838456) · 경기 남양주시 · 생활/문화
+- [후탄](https://map.naver.com/p/entry/place/1138528583) · 경기 남양주시 · 카페
+- [레이드](https://map.naver.com/p/entry/place/1854107594) · 경기 성남시 분당구 · 카페
+- [윤밀원](https://map.naver.com/p/entry/place/37659057) · 경기 성남시 분당구 · 음식점
+- [스테이 패스포트 사우나시티 료칸 수원 정자](https://map.naver.com/p/entry/place/2009975148) · 경기 수원시 장안구 · 숙박
+- [오랑주리](https://map.naver.com/p/entry/place/1855342448) · 경기 양주시 · 카페
+- [구벼울](https://map.naver.com/p/entry/place/1781659302) · 경기 양평군 · 카페
+- [더힐하우스](https://map.naver.com/p/entry/place/11556918) · 경기 양평군 · 숙박
+- [르뺑카페 양평](https://map.naver.com/p/entry/place/123404096) · 경기 양평군 · 카페
+- [리플부티크호텔](https://map.naver.com/p/entry/place/1169566496) · 경기 양평군 · 숙박
+- [모던클로이스터](https://map.naver.com/p/entry/place/1553272166) · 경기 양평군 · 생활/문화
+- [사각하늘](https://map.naver.com/p/entry/place/12011000) · 경기 양평군 · 음식점
+- [용문사](https://map.naver.com/p/entry/place/11663934) · 경기 양평군 · 생활/문화
+- [카페이연](https://map.naver.com/p/entry/place/1094020052) · 경기 양평군 · 카페
+- [카포레](https://map.naver.com/p/entry/place/1248161732) · 경기 양평군 · 카페
+- [칸트의마을](https://map.naver.com/p/entry/place/1745548014) · 경기 양평군 · 카페
+- [핏제리아 루카네](https://map.naver.com/p/entry/place/1566181922) · 경기 양평군 · 음식점
+- [흑유재](https://map.naver.com/p/entry/place/1801626922) · 경기 양평군 · 카페
+- [묵리459](https://map.naver.com/p/entry/place/1496018206) · 경기 용인시 처인구 · 카페
+- [에덴파라다이스호텔](https://map.naver.com/p/entry/place/151818813) · 경기 이천시 · 숙박
+- [덕평자연휴게소(강릉방향)](https://map.naver.com/p/entry/place/21714501) · 경기 이천시 마장면 각평리 · 기타
+- [한화리조트 산정호수 안시](https://map.naver.com/p/entry/place/11627375) · 경기 포천시 · 숙박
+- [한우산별천지](https://map.naver.com/p/entry/place/4379536846) · 경남 의령군 · 숙박
+- [명퉤 경주 플래그십스토어](https://map.naver.com/p/entry/place/2023957955) · 경북 경주시 · 쇼핑
+- [소노캄 경주](https://map.naver.com/p/entry/place/11728135) · 경북 경주시 · 숙박
+- [슈슈모아](https://map.naver.com/p/entry/place/1445131601) · 경북 포항시 북구 · 카페
+- [대전역 (고속철도)](https://map.naver.com/p/entry/place/13479709) · 대전 동구 · 교통
+- [신도칼국수 본점](https://map.naver.com/p/entry/place/20336232) · 대전 동구 · 음식점
+- [오씨칼국수](https://map.naver.com/p/entry/place/16039802) · 대전 동구 · 음식점
+- [성심당 롯데백화점 대전점](https://map.naver.com/p/entry/place/1170663310) · 대전 서구 · 카페
+- [오씨칼국수 둔산점](https://map.naver.com/p/entry/place/1107934973) · 대전 서구 · 음식점
+- [ATO](https://map.naver.com/p/entry/place/1623598396) · 대전 유성구 · 음식점
+- [글리하우스](https://map.naver.com/p/entry/place/1311227191) · 대전 유성구 · 카페
+- [따봉시래기 봉명점 본점](https://map.naver.com/p/entry/place/35957540) · 대전 유성구 · 음식점
+- [마인네하우스](https://map.naver.com/p/entry/place/13504446) · 대전 유성구 · 음식점
+- [아늑 료칸 호텔 대전 유성점](https://map.naver.com/p/entry/place/2047313680) · 대전 유성구 · 숙박
+- [아늑호텔 앤 스파 대전유성점](https://map.naver.com/p/entry/place/2028786037) · 대전 유성구 · 숙박
+- [에이트](https://map.naver.com/p/entry/place/1165444233) · 대전 유성구 · 카페
+- [온천칼국수](https://map.naver.com/p/entry/place/20970380) · 대전 유성구 · 음식점
+- [이관복 명장 냉면](https://map.naver.com/p/entry/place/1469902625) · 대전 유성구 · 음식점
+- [태평소국밥](https://map.naver.com/p/entry/place/601999582) · 대전 유성구 · 음식점
+- [권영철콩짬뽕](https://map.naver.com/p/entry/place/34667505) · 대전 유성구 구암동 · 음식점
+- [서대전역 (고속철도)](https://map.naver.com/p/entry/place/13479762) · 대전 중구 · 교통
+- [성심당 본점](https://map.naver.com/p/entry/place/11871325) · 대전 중구 · 카페
+- [카페 모습](https://map.naver.com/p/entry/place/1719432443) · 대전 중구 · 카페
+- [The november 라운지 강남역KG타워점](https://map.naver.com/p/entry/place/1097569467) · 서울 강남구 · 카페
+- [U+일상비일상의틈](https://map.naver.com/p/entry/place/1900685487) · 서울 강남구 · 생활/문화
+- [강남진해장](https://map.naver.com/p/entry/place/993043508) · 서울 강남구 · 음식점
+- [고수닭갈비](https://map.naver.com/p/entry/place/38562941) · 서울 강남구 · 음식점
+- [고양이 카페 모카 강남점](https://map.naver.com/p/entry/place/1136858722) · 서울 강남구 · 카페
+- [구테로이테 본점](https://map.naver.com/p/entry/place/1770967295) · 서울 강남구 · 카페
+- [그래픽 한강](https://map.naver.com/p/entry/place/2088072182) · 서울 강남구 · 쇼핑
+- [그랜드 머큐어 임피리얼 팰리스 서울 강남 카페 델마르](https://map.naver.com/p/entry/place/33879607) · 서울 강남구 · 카페
+- [논현문화마루도서관](https://map.naver.com/p/entry/place/1363801518) · 서울 강남구 · 교육
+- [다크그림 신논현역점](https://map.naver.com/p/entry/place/1102745487) · 서울 강남구 · 카페
+- [도수향](https://map.naver.com/p/entry/place/37592237) · 서울 강남구 · 쇼핑
+- [딤딤섬 파르나스몰점](https://map.naver.com/p/entry/place/1612703330) · 서울 강남구 · 음식점
+- [땀땀](https://map.naver.com/p/entry/place/1298530125) · 서울 강남구 · 음식점
+- [라브리크 서울](https://map.naver.com/p/entry/place/1498934506) · 서울 강남구 · 음식점
+- [레자미오네뜨](https://map.naver.com/p/entry/place/1643374390) · 서울 강남구 · 카페
+- [만화카페도도 강남역점](https://map.naver.com/p/entry/place/2022196014) · 서울 강남구 · 여가
+- [맷카페](https://map.naver.com/p/entry/place/1896940114) · 서울 강남구 · 카페
+- [메리가든 강남점](https://map.naver.com/p/entry/place/1601317880) · 서울 강남구 · 음식점
+- [메종키츠네 가로수길점](https://map.naver.com/p/entry/place/1581930083) · 서울 강남구 · 쇼핑
+- [무월식탁](https://map.naver.com/p/entry/place/38261837) · 서울 강남구 · 음식점
+- [백가향](https://map.naver.com/p/entry/place/1769458995) · 서울 강남구 · 음식점
+- [백화몽글](https://map.naver.com/p/entry/place/2046299536) · 서울 강남구 · 음식점
+- [버터앤쉘터 강남신사점](https://map.naver.com/p/entry/place/2021650754) · 서울 강남구 · 카페
+- [벌툰 몽유도원 신논현점](https://map.naver.com/p/entry/place/2055953005) · 서울 강남구 · 여가
+- [벙커616](https://map.naver.com/p/entry/place/1859707744) · 서울 강남구 · 카페
+- [베이커스트 브라운](https://map.naver.com/p/entry/place/1659730937) · 서울 강남구 · 카페
+- [북앤레스트](https://map.naver.com/p/entry/place/1756441572) · 서울 강남구 · 카페
+- [빠니드 엠 무니](https://map.naver.com/p/entry/place/1614953667) · 서울 강남구 · 카페
+- [상무초밥 신논현 강남점](https://map.naver.com/p/entry/place/1653433739) · 서울 강남구 · 음식점
+- [쇼토](https://map.naver.com/p/entry/place/1292569783) · 서울 강남구 · 카페
+- [수목금토 카페](https://map.naver.com/p/entry/place/1232387490) · 서울 강남구 · 카페
+- [쉼라운지 강남점](https://map.naver.com/p/entry/place/1796787275) · 서울 강남구 · 생활/문화
+- [쉼스토리](https://map.naver.com/p/entry/place/37558893) · 서울 강남구 · 여가
+- [스머프 매직 포레스트 강남점](https://map.naver.com/p/entry/place/1716057332) · 서울 강남구 · 여행
+- [스시도손 현대백화점 무역센터점](https://map.naver.com/p/entry/place/1650576095) · 서울 강남구 · 음식점
+- [스시츠카무 파르나스몰점](https://map.naver.com/p/entry/place/1385409016) · 서울 강남구 · 음식점
+- [썸띵어바웃커피](https://map.naver.com/p/entry/place/1081873068) · 서울 강남구 · 카페
+- [알베르](https://map.naver.com/p/entry/place/34016603) · 서울 강남구 · 카페
+- [압구정공주떡](https://map.naver.com/p/entry/place/12963547) · 서울 강남구 · 쇼핑
+- [어굽당 현대백화점 무역센터점](https://map.naver.com/p/entry/place/1178343230) · 서울 강남구 · 음식점
+- [을밀대 강남점](https://map.naver.com/p/entry/place/13455431) · 서울 강남구 · 음식점
+- [청와옥 본사직영학동점](https://map.naver.com/p/entry/place/1470143486) · 서울 강남구 · 음식점
+- [칸나칼국수 강남역본점](https://map.naver.com/p/entry/place/1451989342) · 서울 강남구 · 음식점
+- [쿄코코 신논현점](https://map.naver.com/p/entry/place/1581701475) · 서울 강남구 · 음식점
+- [테라로사 역삼역점](https://map.naver.com/p/entry/place/2009789449) · 서울 강남구 · 카페
+- [테라로사 코엑스점](https://map.naver.com/p/entry/place/36779618) · 서울 강남구 · 카페
+- [테라로사 포스코센터점](https://map.naver.com/p/entry/place/1542149931) · 서울 강남구 · 카페
+- [텐쇼2018](https://map.naver.com/p/entry/place/2003159516) · 서울 강남구 · 음식점
+- [팀호완 강남역점](https://map.naver.com/p/entry/place/1010110129) · 서울 강남구 · 음식점
+- [파파야리프 강남점](https://map.naver.com/p/entry/place/20815303) · 서울 강남구 · 음식점
+- [파퓰러 커피](https://map.naver.com/p/entry/place/1393865544) · 서울 강남구 · 카페
+- [퍼시픽 스탠다드](https://map.naver.com/p/entry/place/1111716512) · 서울 강남구 · 음식점
+- [포스톤즈 삼성본점](https://map.naver.com/p/entry/place/1437513434) · 서울 강남구 · 카페
+- [프리미엄스파엘 강남본점](https://map.naver.com/p/entry/place/1152813933) · 서울 강남구 · 생활/문화
+- [플랫폼엘](https://map.naver.com/p/entry/place/37620674) · 서울 강남구 · 생활/문화
+- [한과와락](https://map.naver.com/p/entry/place/1245126161) · 서울 강남구 · 카페
+- [향동가](https://map.naver.com/p/entry/place/1617203311) · 서울 강남구 · 음식점
+- [현대 모터스튜디오 서울](https://map.naver.com/p/entry/place/34745051) · 서울 강남구 · 여행
+- [호랑가시](https://map.naver.com/p/entry/place/1876571985) · 서울 강남구 · 카페
+- [홍보각](https://map.naver.com/p/entry/place/1151061731) · 서울 강남구 · 음식점
+- [가람국시 논현점](https://map.naver.com/p/entry/place/2010671853) · 서울 강남구 논현동 · 음식점
+- [공리](https://map.naver.com/p/entry/place/13150137) · 서울 강남구 논현동 · 음식점
+- [맛짱조개](https://map.naver.com/p/entry/place/18836449) · 서울 강남구 논현동 · 음식점
+- [미래옥](https://map.naver.com/p/entry/place/2037723313) · 서울 강남구 논현동 · 음식점
+- [빈호](https://map.naver.com/p/entry/place/1704712793) · 서울 강남구 논현동 · 음식점
+- [솔밤](https://map.naver.com/p/entry/place/1971122149) · 서울 강남구 논현동 · 음식점
+- [아부라소바](https://map.naver.com/p/entry/place/1344390184) · 서울 강남구 논현동 · 음식점
+- [원 디그리 노스 강남점](https://map.naver.com/p/entry/place/1287899904) · 서울 강남구 논현동 · 음식점
+- [이디야커피랩](https://map.naver.com/p/entry/place/12107143) · 서울 강남구 논현동 · 카페
+- [타카이 청담점](https://map.naver.com/p/entry/place/1124306075) · 서울 강남구 논현동 · 음식점
+- [로코하우스](https://map.naver.com/p/entry/place/1516935010) · 서울 강남구 대치동 · 카페
+- [봉화전](https://map.naver.com/p/entry/place/2014936892) · 서울 강남구 대치동 · 음식점
+- [피양콩할마니](https://map.naver.com/p/entry/place/12017005) · 서울 강남구 대치동 · 음식점
+- [가배도 코엑스점](https://map.naver.com/p/entry/place/1062251833) · 서울 강남구 삼성동 · 카페
+- [미사리밀빛초계국수 삼성코엑스몰점](https://map.naver.com/p/entry/place/36166560) · 서울 강남구 삼성동 · 음식점
+- [치즈룸 X 멜팅샵 파르나스몰](https://map.naver.com/p/entry/place/1036294902) · 서울 강남구 삼성동 · 음식점
+- [포스톤즈 삼성파르나스몰점](https://map.naver.com/p/entry/place/1305945126) · 서울 강남구 삼성동 · 카페
+- [VIEW376](https://map.naver.com/p/entry/place/1440720607) · 서울 강남구 압구정동 · 카페
+- [카페 아란로빈 강남역점](https://map.naver.com/p/entry/place/1926287321) · 서울 강남구 역삼동 · 카페
+- [뭉스벨리](https://map.naver.com/p/entry/place/2081926526) · 서울 강동구 · 카페
+- [더숲아카데미하우스](https://map.naver.com/p/entry/place/2061355349) · 서울 강북구 · 생활/문화
+- [선운각](https://map.naver.com/p/entry/place/1534254210) · 서울 강북구 · 생활/문화
+- [로마옥 마곡](https://map.naver.com/p/entry/place/1823531538) · 서울 강서구 · 음식점
+- [서울식물원](https://map.naver.com/p/entry/place/1932878505) · 서울 강서구 · 여행
+- [송쭈집 마곡](https://map.naver.com/p/entry/place/967176451) · 서울 강서구 · 음식점
+- [어나더사이드](https://map.naver.com/p/entry/place/1582128660) · 서울 강서구 · 카페
+- [오르노 마곡점](https://map.naver.com/p/entry/place/2070830994) · 서울 강서구 · 음식점
+- [오제제 마곡코엑스점](https://map.naver.com/p/entry/place/1455331996) · 서울 강서구 · 음식점
+- [우나 마곡](https://map.naver.com/p/entry/place/2078410762) · 서울 강서구 · 음식점
+- [우나기 욘다이메 키쿠카와 원그로브점](https://map.naver.com/p/entry/place/2021396736) · 서울 강서구 · 음식점
+- [통나무집닭갈비 마곡점](https://map.naver.com/p/entry/place/1414635533) · 서울 강서구 · 음식점
+- [플라워플로우](https://map.naver.com/p/entry/place/2085969857) · 서울 강서구 · 카페
+- [혼키 마곡점](https://map.naver.com/p/entry/place/1199181971) · 서울 강서구 · 음식점
+- [원플레이 신림점](https://map.naver.com/p/entry/place/2013358473) · 서울 관악구 · 카페
+- [멕시칼리](https://map.naver.com/p/entry/place/1111031959) · 서울 광진구 · 음식점
+- [바이닐 한강점](https://map.naver.com/p/entry/place/2014210223) · 서울 광진구 · 카페
+- [세인트41](https://map.naver.com/p/entry/place/1450226531) · 서울 구로구 · 음식점
+- [경춘스테이션북앤커피](https://map.naver.com/p/entry/place/1456955939) · 서울 노원구 · 카페
+- [익스프레스노원바이미라쥬](https://map.naver.com/p/entry/place/2038584362) · 서울 노원구 · 음식점
+- [점프](https://map.naver.com/p/entry/place/4204888469) · 서울 노원구 · 여행
+- [영화장](https://map.naver.com/p/entry/place/18119095) · 서울 동대문구 · 음식점
+- [스페이스노들케이](https://map.naver.com/p/entry/place/2013661081) · 서울 동작구 · 카페
+- [Liebhaber](https://map.naver.com/p/entry/place/1573896992) · 서울 마포구 · 카페
+- [TYPE 한강점](https://map.naver.com/p/entry/place/1619195092) · 서울 마포구 · 카페
+- [겐로쿠우동 홍대본점](https://map.naver.com/p/entry/place/13475125) · 서울 마포구 · 음식점
+- [겨울이 머무는 집](https://map.naver.com/p/entry/place/1205588089) · 서울 마포구 · 카페
+- [계고기집](https://map.naver.com/p/entry/place/36785932) · 서울 마포구 · 음식점
+- [과자방](https://map.naver.com/p/entry/place/1108046254) · 서울 마포구 · 카페
+- [괄호](https://map.naver.com/p/entry/place/2059686876) · 서울 마포구 · 카페
+- [구우움 베이커리 홍대점](https://map.naver.com/p/entry/place/1624996839) · 서울 마포구 · 카페
+- [그믐달셀프스튜디오 합정점](https://map.naver.com/p/entry/place/1060661397) · 서울 마포구 · 생활/문화
+- [기요한](https://map.naver.com/p/entry/place/1794723744) · 서울 마포구 · 음식점
+- [나이스워크투데이](https://map.naver.com/p/entry/place/1317049468) · 서울 마포구 · 카페
+- [너울 공덕직영점](https://map.naver.com/p/entry/place/2030179195) · 서울 마포구 · 음식점
+- [니보시츄도쿠](https://map.naver.com/p/entry/place/3759654512) · 서울 마포구 · 음식점
+- [닝교초식당 홍대점](https://map.naver.com/p/entry/place/1029496121) · 서울 마포구 · 음식점
+- [다다미크레페](https://map.naver.com/p/entry/place/2008972106) · 서울 마포구 · 카페
+- [다이닝늘 홍대점](https://map.naver.com/p/entry/place/1841366645) · 서울 마포구 · 음식점
+- [담택](https://map.naver.com/p/entry/place/1068351637) · 서울 마포구 · 음식점
+- [델리인디아](https://map.naver.com/p/entry/place/37420517) · 서울 마포구 · 음식점
+- [도란도란 연남점](https://map.naver.com/p/entry/place/1583544314) · 서울 마포구 · 카페
+- [돈토키](https://map.naver.com/p/entry/place/2011295254) · 서울 마포구 · 음식점
+- [두루미 해장집](https://map.naver.com/p/entry/place/2034252112) · 서울 마포구 · 음식점
+- [디플리에](https://map.naver.com/p/entry/place/1565792190) · 서울 마포구 · 생활/문화
+- [딩굴딩굴 알타미라](https://map.naver.com/p/entry/place/36798136) · 서울 마포구 · 여가
+- [또보겠지떡볶이집 호호피크닉점](https://map.naver.com/p/entry/place/1732575894) · 서울 마포구 · 음식점
+- [라멘트럭 상수본점](https://map.naver.com/p/entry/place/36097869) · 서울 마포구 · 음식점
+- [라무라 합정](https://map.naver.com/p/entry/place/1676250764) · 서울 마포구 · 음식점
+- [라바즈](https://map.naver.com/p/entry/place/1450830938) · 서울 마포구 · 카페
+- [라이스 캐비넷](https://map.naver.com/p/entry/place/2049330649) · 서울 마포구 · 음식점
+- [레끌라](https://map.naver.com/p/entry/place/20399944) · 서울 마포구 · 카페
+- [루퍼 라운지 합정](https://map.naver.com/p/entry/place/1917190958) · 서울 마포구 · 카페
+- [마가렛 연남](https://map.naver.com/p/entry/place/1493242469) · 서울 마포구 · 카페
+- [마포닭곰탕 본점](https://map.naver.com/p/entry/place/36314230) · 서울 마포구 · 음식점
+- [마포양지설렁탕](https://map.naver.com/p/entry/place/37365482) · 서울 마포구 · 음식점
+- [만월다방 시네마](https://map.naver.com/p/entry/place/2082860637) · 서울 마포구 · 카페
+- [만월다방 한강점](https://map.naver.com/p/entry/place/2046381834) · 서울 마포구 · 카페
+- [만화카페 카툰플러스](https://map.naver.com/p/entry/place/1709158833) · 서울 마포구 · 여가
+- [머씨커피](https://map.naver.com/p/entry/place/1519042097) · 서울 마포구 · 카페
+- [멘야산다이메 홍대본점](https://map.naver.com/p/entry/place/38419261) · 서울 마포구 · 음식점
+- [모닝캄커피랩 연남점](https://map.naver.com/p/entry/place/1213138528) · 서울 마포구 · 카페
+- [모우키](https://map.naver.com/p/entry/place/2024035691) · 서울 마포구 · BAR
+- [미도인 홍대](https://map.naver.com/p/entry/place/1436718221) · 서울 마포구 · 음식점
+- [미어캣 프랜즈](https://map.naver.com/p/entry/place/745365553) · 서울 마포구 · 카페
+- [바이앤드커피](https://map.naver.com/p/entry/place/1916597325) · 서울 마포구 · 카페
+- [반라이](https://map.naver.com/p/entry/place/1456435836) · 서울 마포구 · 음식점
+- [벌](https://map.naver.com/p/entry/place/1086166137) · 서울 마포구 · 쇼핑
+- [범골커피](https://map.naver.com/p/entry/place/1797356132) · 서울 마포구 · 카페
+- [북티크](https://map.naver.com/p/entry/place/1981112501) · 서울 마포구 · 카페
+- [블러](https://map.naver.com/p/entry/place/1042607763) · 서울 마포구 · 카페
+- [비엔로](https://map.naver.com/p/entry/place/1797841673) · 서울 마포구 · 음식점
+- [비캔드](https://map.naver.com/p/entry/place/1461786894) · 서울 마포구 · 카페
+- [비트포비아 홍대던전3](https://map.naver.com/p/entry/place/1620506538) · 서울 마포구 · 카페
+- [빈브라더스 커피하우스 서울](https://map.naver.com/p/entry/place/1741225396) · 서울 마포구 · 카페
+- [뽀모 공덕점](https://map.naver.com/p/entry/place/2036324372) · 서울 마포구 · 음식점
+- [쁘띠브루통](https://map.naver.com/p/entry/place/1299254903) · 서울 마포구 · 카페
+- [사루카메](https://map.naver.com/p/entry/place/1763607050) · 서울 마포구 · 음식점
+- [사티커피바](https://map.naver.com/p/entry/place/2043432648) · 서울 마포구 · 카페
+- [서강껍데기 합정 본점](https://map.naver.com/p/entry/place/19942726) · 서울 마포구 · 음식점
+- [성산왕갈비](https://map.naver.com/p/entry/place/37717563) · 서울 마포구 · 음식점
+- [수록곡기록실](https://map.naver.com/p/entry/place/2029928043) · 서울 마포구 · 카페
+- [수록스튜디오 셀프사진관 홍대합정점](https://map.naver.com/p/entry/place/1224637632) · 서울 마포구 · 생활/문화
+- [수상한베이글 홍대](https://map.naver.com/p/entry/place/1447452112) · 서울 마포구 · 카페
+- [스이](https://map.naver.com/p/entry/place/2067534125) · 서울 마포구 · 음식점
+- [시바야시키](https://map.naver.com/p/entry/place/2018976725) · 서울 마포구 · 카페
+- [아이덴티티커피랩](https://map.naver.com/p/entry/place/1158294547) · 서울 마포구 · 카페
+- [아이오밀](https://map.naver.com/p/entry/place/1781131187) · 서울 마포구 · 음식점
+- [아키바코믹스](https://map.naver.com/p/entry/place/1120914624) · 서울 마포구 · 여가
+- [야닝](https://map.naver.com/p/entry/place/1826236733) · 서울 마포구 · BAR
+- [어떤날](https://map.naver.com/p/entry/place/2095295075) · 서울 마포구 · BAR
+- [어반플랜트 합정](https://map.naver.com/p/entry/place/1593016664) · 서울 마포구 · 음식점
+- [언더글로우 연남](https://map.naver.com/p/entry/place/2044052922) · 서울 마포구 · 카페
+- [오레노라멘 본점](https://map.naver.com/p/entry/place/814481697) · 서울 마포구 · 음식점
+- [오복솥뚜껑 홍대점](https://map.naver.com/p/entry/place/1545327635) · 서울 마포구 · 음식점
+- [오얏키친](https://map.naver.com/p/entry/place/2040764414) · 서울 마포구 · 음식점
+- [오차야](https://map.naver.com/p/entry/place/2062040625) · 서울 마포구 · 음식점
+- [오프더월 합정](https://map.naver.com/p/entry/place/1963596155) · 서울 마포구 · 카페
+- [온더저니클럽](https://map.naver.com/p/entry/place/2026078816) · 서울 마포구 · 카페
+- [올더어글리쿠키&amp;트레몽](https://map.naver.com/p/entry/place/1400688618) · 서울 마포구 · 카페
+- [옹시미](https://map.naver.com/p/entry/place/1876744456) · 서울 마포구 · 음식점
+- [우와 연남점](https://map.naver.com/p/entry/place/1225027833) · 서울 마포구 · 음식점
+- [우와 홍대본점](https://map.naver.com/p/entry/place/56228015) · 서울 마포구 · 음식점
+- [위미세라믹스](https://map.naver.com/p/entry/place/1719420127) · 서울 마포구 · 생활/문화
+- [육림촌연탄구이](https://map.naver.com/p/entry/place/1667000630) · 서울 마포구 · 음식점
+- [이상한 사진관 셀프스튜디오 홍대합정점](https://map.naver.com/p/entry/place/1223281247) · 서울 마포구 · 생활/문화
+- [이원사물](https://map.naver.com/p/entry/place/2077814796) · 서울 마포구 · 카페
+- [이츠모라멘](https://map.naver.com/p/entry/place/1542231124) · 서울 마포구 · 음식점
+- [저스티나](https://map.naver.com/p/entry/place/1580543297) · 서울 마포구 · 음식점
+- [점핑배틀 홍대점](https://map.naver.com/p/entry/place/1316849608) · 서울 마포구 · 여가
+- [지로우 라멘](https://map.naver.com/p/entry/place/31135248) · 서울 마포구 · 음식점
+- [채그로](https://map.naver.com/p/entry/place/1432332591) · 서울 마포구 · 카페
+- [철부지붕어빠](https://map.naver.com/p/entry/place/1168064769) · 서울 마포구 · 카페
+- [치쿠린 서울](https://map.naver.com/p/entry/place/1354540045) · 서울 마포구 · 음식점
+- [카레시 합정본점](https://map.naver.com/p/entry/place/1750900108) · 서울 마포구 · 음식점
+- [카미야](https://map.naver.com/p/entry/place/19535343) · 서울 마포구 · 음식점
+- [카밀드](https://map.naver.com/p/entry/place/1077748184) · 서울 마포구 · 음식점
+- [카페 공명 망원책빵](https://map.naver.com/p/entry/place/1735439216) · 서울 마포구 · 카페
+- [카페 공명 홍대점](https://map.naver.com/p/entry/place/1403773455) · 서울 마포구 · 카페
+- [카페 장쌤](https://map.naver.com/p/entry/place/31048018) · 서울 마포구 · 카페
+- [카페 호기심](https://map.naver.com/p/entry/place/1175400846) · 서울 마포구 · 카페
+- [카페꼼마 합정점](https://map.naver.com/p/entry/place/1634083509) · 서울 마포구 · 카페
+- [커네스브루잉스팟 연남점](https://map.naver.com/p/entry/place/2007286530) · 서울 마포구 · 카페
+- [커피벌스데이](https://map.naver.com/p/entry/place/1213231016) · 서울 마포구 · 카페
+- [커피하우스마이샤](https://map.naver.com/p/entry/place/1422009518) · 서울 마포구 · 카페
+- [코이토](https://map.naver.com/p/entry/place/2054962030) · 서울 마포구 · 음식점
+- [코테츠](https://map.naver.com/p/entry/place/55217218) · 서울 마포구 · 음식점
+- [쿠로 대흥](https://map.naver.com/p/entry/place/2053972334) · 서울 마포구 · BAR
+- [쿠시쿠쉬 공덕경의선숲길점](https://map.naver.com/p/entry/place/2055539107) · 서울 마포구 · 카페
+- [크레이지카츠](https://map.naver.com/p/entry/place/38555759) · 서울 마포구 · 음식점
+- [키친갈매기](https://map.naver.com/p/entry/place/436111877) · 서울 마포구 · 음식점
+- [태광식당](https://map.naver.com/p/entry/place/1644821089) · 서울 마포구 · 음식점
+- [터틀힙 연남](https://map.naver.com/p/entry/place/38282260) · 서울 마포구 · 카페
+- [티크닉](https://map.naver.com/p/entry/place/1750433763) · 서울 마포구 · 카페
+- [페트리코](https://map.naver.com/p/entry/place/2053737571) · 서울 마포구 · 카페
+- [포토그레이 합정점](https://map.naver.com/p/entry/place/1090502439) · 서울 마포구 · 생활/문화
+- [폴리 합정](https://map.naver.com/p/entry/place/1185900712) · 서울 마포구 · 카페
+- [푸토](https://map.naver.com/p/entry/place/3374303827) · 서울 마포구 · 카페
+- [하루필름 합정점](https://map.naver.com/p/entry/place/1249879823) · 서울 마포구 · 생활/문화
+- [하카타분코](https://map.naver.com/p/entry/place/11678649) · 서울 마포구 · 음식점
+- [하쿠텐라멘](https://map.naver.com/p/entry/place/1031219213) · 서울 마포구 · 음식점
+- [합정 풍윤](https://map.naver.com/p/entry/place/2011848130) · 서울 마포구 · 음식점
+- [합정옥](https://map.naver.com/p/entry/place/37434385) · 서울 마포구 · 음식점
+- [행진](https://map.naver.com/p/entry/place/1714677355) · 서울 마포구 · 음식점
+- [헤키](https://map.naver.com/p/entry/place/1532303105) · 서울 마포구 · 음식점
+- [홍대 카페 신이도가](https://map.naver.com/p/entry/place/1789177874) · 서울 마포구 · 카페
+- [홍대카페](https://map.naver.com/p/entry/place/1273833411) · 서울 마포구 · 카페
+- [홍대파티룸 알파카](https://map.naver.com/p/entry/place/1573218896) · 서울 마포구 · 생활/문화
+- [홍익게장 홍대본점](https://map.naver.com/p/entry/place/36624750) · 서울 마포구 · 음식점
+- [김광석신촌칼국수 본점](https://map.naver.com/p/entry/place/1018581179) · 서울 마포구 노고산동 · 음식점
+- [서울호떡 신촌본점](https://map.naver.com/p/entry/place/1962894342) · 서울 마포구 노고산동 · 음식점
+- [죠티레스토랑](https://map.naver.com/p/entry/place/13519042) · 서울 마포구 노고산동 · 음식점
+- [대흥손칼국수](https://map.naver.com/p/entry/place/1727049575) · 서울 마포구 대흥동 · 음식점
+- [순이네바지락칼국수](https://map.naver.com/p/entry/place/20929090) · 서울 마포구 대흥동 · 음식점
+- [요수정](https://map.naver.com/p/entry/place/33359571) · 서울 마포구 대흥동 · 음식점
+- [정든그릇 본점](https://map.naver.com/p/entry/place/1288392698) · 서울 마포구 대흥동 · 음식점
+- [정정](https://map.naver.com/p/entry/place/1715333409) · 서울 마포구 대흥동 · 음식점
+- [불이아 홍대본점](https://map.naver.com/p/entry/place/11679294) · 서울 마포구 동교동 · 음식점
+- [중화복춘](https://map.naver.com/p/entry/place/38301272) · 서울 마포구 동교동 · 음식점
+- [티엔미미 홍대점](https://map.naver.com/p/entry/place/1477750254) · 서울 마포구 동교동 · 음식점
+- [타코닷 망원시장본점](https://map.naver.com/p/entry/place/1703442977) · 서울 마포구 망원동 · 음식점
+- [구스토타코](https://map.naver.com/p/entry/place/33237660) · 서울 마포구 상수동 · 음식점
+- [슬런치 팩토리 홍대점](https://map.naver.com/p/entry/place/20139601) · 서울 마포구 상수동 · 음식점
+- [도마 홍대본점](https://map.naver.com/p/entry/place/13291366) · 서울 마포구 서교동 · 음식점
+- [멧커피 홍대점](https://map.naver.com/p/entry/place/1345284209) · 서울 마포구 서교동 · 카페
+- [서교동 진향](https://map.naver.com/p/entry/place/37812777) · 서울 마포구 서교동 · 음식점
+- [옥동식](https://map.naver.com/p/entry/place/859857359) · 서울 마포구 서교동 · 음식점
+- [진진](https://map.naver.com/p/entry/place/36202928) · 서울 마포구 서교동 · 음식점
+- [천이오겹살 합정본점](https://map.naver.com/p/entry/place/13110509) · 서울 마포구 서교동 · 음식점
+- [PITC](https://map.naver.com/p/entry/place/1403632278) · 서울 마포구 성산동 · 카페
+- [리치몬드 과자점 성산본점](https://map.naver.com/p/entry/place/31583489) · 서울 마포구 성산동 · 카페
+- [김숙성 대흥본점](https://map.naver.com/p/entry/place/1946722948) · 서울 마포구 신수동 · 음식점
+- [비로소커피](https://map.naver.com/p/entry/place/37918824) · 서울 마포구 신수동 · 카페
+- [고든베넷](https://map.naver.com/p/entry/place/1348757366) · 서울 마포구 염리동 · 카페
+- [리틀방콕 공덕경의선숲길점](https://map.naver.com/p/entry/place/1082977780) · 서울 마포구 염리동 · 음식점
+- [마포육감식당](https://map.naver.com/p/entry/place/1284115735) · 서울 마포구 염리동 · 음식점
+- [교다이야](https://map.naver.com/p/entry/place/36864685) · 서울 마포구 합정동 · 음식점
+- [뉴욕아파트먼트](https://map.naver.com/p/entry/place/19594124) · 서울 마포구 합정동 · 음식점
+- [스파카나폴리 합정](https://map.naver.com/p/entry/place/20136283) · 서울 마포구 합정동 · 음식점
+- [오스테리아샘킴](https://map.naver.com/p/entry/place/993990809) · 서울 마포구 합정동 · 음식점
+- [고냉지](https://map.naver.com/p/entry/place/18744652) · 서울 서대문구 · 음식점
+- [담솥 신촌점](https://map.naver.com/p/entry/place/1554115552) · 서울 서대문구 · 음식점
+- [렛미얼론](https://map.naver.com/p/entry/place/1618419604) · 서울 서대문구 · 카페
+- [비플러스](https://map.naver.com/p/entry/place/1166690499) · 서울 서대문구 · 카페
+- [소바연구소 메밀칼국수](https://map.naver.com/p/entry/place/1005767268) · 서울 서대문구 · 음식점
+- [스웨이커피스테이션](https://map.naver.com/p/entry/place/1826959498) · 서울 서대문구 · 카페
+- [식물가 테라스](https://map.naver.com/p/entry/place/2002469829) · 서울 서대문구 · 카페
+- [신촌수제비](https://map.naver.com/p/entry/place/19878436) · 서울 서대문구 · 음식점
+- [우리는 모두 친구 연희](https://map.naver.com/p/entry/place/2052244827) · 서울 서대문구 · 음식점
+- [카페페라](https://map.naver.com/p/entry/place/11591020) · 서울 서대문구 · 카페
+- [카페페라유니크](https://map.naver.com/p/entry/place/36631076) · 서울 서대문구 · 카페
+- [카페폭포](https://map.naver.com/p/entry/place/1472283292) · 서울 서대문구 · 카페
+- [MAILLET](https://map.naver.com/p/entry/place/35581494) · 서울 서초구 · 카페
+- [MOTT 32 SEOUL](https://map.naver.com/p/entry/place/1389562845) · 서울 서초구 · 음식점
+- [가온가옥 서초점](https://map.naver.com/p/entry/place/2002414735) · 서울 서초구 · 음식점
+- [강남역 흑백 셀프사진관 데이트코스 오디티모드](https://map.naver.com/p/entry/place/1958758393) · 서울 서초구 · 생활/문화
+- [고에몬 강남점](https://map.naver.com/p/entry/place/31413936) · 서울 서초구 · 음식점
+- [김수사 신세계 강남점](https://map.naver.com/p/entry/place/1634155507) · 서울 서초구 · 음식점
+- [김영모과자점 서초성당점](https://map.naver.com/p/entry/place/19886404) · 서울 서초구 · 카페
+- [담장옆에국화꽃 파미에점](https://map.naver.com/p/entry/place/36165988) · 서울 서초구 · 카페
+- [디어밀](https://map.naver.com/p/entry/place/1161783312) · 서울 서초구 · 음식점
+- [딘타이펑 강남점](https://map.naver.com/p/entry/place/11845459) · 서울 서초구 · 음식점
+- [마음은콩밭에](https://map.naver.com/p/entry/place/19927989) · 서울 서초구 · 음식점
+- [메가박스 강남](https://map.naver.com/p/entry/place/11678189) · 서울 서초구 · 생활/문화
+- [미나미 서초점](https://map.naver.com/p/entry/place/37891352) · 서울 서초구 · 음식점
+- [미도한우함박](https://map.naver.com/p/entry/place/1203365459) · 서울 서초구 · 음식점
+- [서관면옥 교대본점](https://map.naver.com/p/entry/place/1438690191) · 서울 서초구 · 음식점
+- [서래곱창 본점](https://map.naver.com/p/entry/place/1445731583) · 서울 서초구 · 음식점
+- [서울붕어베이커리 서초](https://map.naver.com/p/entry/place/1984477255) · 서울 서초구 · 카페
+- [송탄부대찌개와보쌈 강남역점](https://map.naver.com/p/entry/place/1957331294) · 서울 서초구 · 음식점
+- [쉐프조 신세계백화점 강남점](https://map.naver.com/p/entry/place/2144583594) · 서울 서초구 · 카페
+- [스시마이우 본점](https://map.naver.com/p/entry/place/31315462) · 서울 서초구 · 음식점
+- [스시쇼우](https://map.naver.com/p/entry/place/1388115676) · 서울 서초구 · 음식점
+- [스타벅스 서울웨이브아트센터점](https://map.naver.com/p/entry/place/1264577661) · 서울 서초구 · 카페
+- [시래향](https://map.naver.com/p/entry/place/232086677) · 서울 서초구 · 음식점
+- [신숙](https://map.naver.com/p/entry/place/19873038) · 서울 서초구 · 음식점
+- [엔트런스](https://map.naver.com/p/entry/place/1500419851) · 서울 서초구 · 카페
+- [오디움](https://map.naver.com/p/entry/place/1538888364) · 서울 서초구 · 여행
+- [오뗄두스 강남더인피닛스퀘어점](https://map.naver.com/p/entry/place/2005392099) · 서울 서초구 · 카페
+- [오뗄두스 서래점](https://map.naver.com/p/entry/place/13568813) · 서울 서초구 · 카페
+- [오티티관 강남본점 OTT](https://map.naver.com/p/entry/place/2080576873) · 서울 서초구 · 일반
+- [우나기 욘다이메 키쿠카와 고속터미널점](https://map.naver.com/p/entry/place/1950634551) · 서울 서초구 · 음식점
+- [원베일리 인바이트 스카이 11 카페](https://map.naver.com/p/entry/place/1402467329) · 서울 서초구 · 생활/문화
+- [웰니스하우스 서울](https://map.naver.com/p/entry/place/2022541717) · 서울 서초구 · 쇼핑
+- [이디야커피 로얄마리나한강점](https://map.naver.com/p/entry/place/2038222038) · 서울 서초구 · 카페
+- [자카페](https://map.naver.com/p/entry/place/2074059524) · 서울 서초구 · 카페
+- [잭슨피자 서초점](https://map.naver.com/p/entry/place/1860689042) · 서울 서초구 · 음식점
+- [점핑배틀 강남1호점](https://map.naver.com/p/entry/place/1851855599) · 서울 서초구 · 여가
+- [청류벽](https://map.naver.com/p/entry/place/1486575735) · 서울 서초구 · 음식점
+- [타치바나 하우스오브신세계 강남](https://map.naver.com/p/entry/place/1359587797) · 서울 서초구 · 음식점
+- [피양옥 강남역점](https://map.naver.com/p/entry/place/1655094810) · 서울 서초구 · 음식점
+- [피자페이스오프 교대점](https://map.naver.com/p/entry/place/1663980405) · 서울 서초구 · 음식점
+- [데이지크 성수 플래그십스토어](https://map.naver.com/p/entry/place/1309503561) · 서울 성동구 · 쇼핑
+- [만두전빵](https://map.naver.com/p/entry/place/21900266) · 서울 성동구 · 음식점
+- [아무튼겨울](https://map.naver.com/p/entry/place/1212462460) · 서울 성동구 · 카페
+- [죠죠 성수점](https://map.naver.com/p/entry/place/1006460400) · 서울 성동구 · 음식점
+- [소요재](https://map.naver.com/p/entry/place/2022705908) · 서울 성북구 · 카페
+- [전통만두국이상조](https://map.naver.com/p/entry/place/33876124) · 서울 성북구 · 음식점
+- [케이브 료칸 호텔 바이 아늑 성신여대점](https://map.naver.com/p/entry/place/2053893267) · 서울 성북구 · 숙박
+- [그래픽 바이 대신](https://map.naver.com/p/entry/place/1706923553) · 서울 송파구 · 교육
+- [노티드 잠실롯데월드몰점](https://map.naver.com/p/entry/place/1278544659) · 서울 송파구 · 카페
+- [단디](https://map.naver.com/p/entry/place/1511415207) · 서울 송파구 · 음식점
+- [롯데월드 어드벤처](https://map.naver.com/p/entry/place/11583235) · 서울 송파구 · 여행
+- [릭더스푼](https://map.naver.com/p/entry/place/3024616189) · 서울 송파구 · 카페
+- [시스스시 송리단길점](https://map.naver.com/p/entry/place/1520825852) · 서울 송파구 · 음식점
+- [아쿠아가든카페 롯데월드몰점](https://map.naver.com/p/entry/place/1289070154) · 서울 송파구 · 카페
+- [올림픽공원 나홀로나무](https://map.naver.com/p/entry/place/35966637) · 서울 송파구 · 여행
+- [크레뮤 클럽](https://map.naver.com/p/entry/place/1728515790) · 서울 송파구 · 카페
+- [강변서재](https://map.naver.com/p/entry/place/1489831691) · 서울 영등포구 · 카페
+- [글래드 여의도](https://map.naver.com/p/entry/place/35877451) · 서울 영등포구 · 숙박
+- [다미](https://map.naver.com/p/entry/place/1784522100) · 서울 영등포구 · 음식점
+- [대관원](https://map.naver.com/p/entry/place/37236664) · 서울 영등포구 · 음식점
+- [레이어드 여의도](https://map.naver.com/p/entry/place/1429020741) · 서울 영등포구 · 카페
+- [르뵈프](https://map.naver.com/p/entry/place/1097678832) · 서울 영등포구 · 음식점
+- [리스닝룸 바이 오드 더현대 서울](https://map.naver.com/p/entry/place/1057223924) · 서울 영등포구 · 쇼핑
+- [마사비스 더현대서울 팝업](https://map.naver.com/p/entry/place/1796129798) · 서울 영등포구 · 카페
+- [비틀스타코 현대백화점 더현대 서울](https://map.naver.com/p/entry/place/2142954588) · 서울 영등포구 · 음식점
+- [솔솥 여의도점](https://map.naver.com/p/entry/place/1022336274) · 서울 영등포구 · 음식점
+- [스테이 패스포트 익스프레스 스파 당산점](https://map.naver.com/p/entry/place/1188442592) · 서울 영등포구 · 숙박
+- [아루히](https://map.naver.com/p/entry/place/1251024640) · 서울 영등포구 · 음식점
+- [아루히 니와](https://map.naver.com/p/entry/place/1675324155) · 서울 영등포구 · 음식점
+- [아오리의행방불명 여의도점](https://map.naver.com/p/entry/place/1630008325) · 서울 영등포구 · 음식점
+- [아크앤북 TP타워여의도점](https://map.naver.com/p/entry/place/1958615614) · 서울 영등포구 · 쇼핑
+- [예빈당 여의도한강공원점](https://map.naver.com/p/entry/place/2002270613) · 서울 영등포구 · 카페
+- [오니기리 고리짱 더현대서울점](https://map.naver.com/p/entry/place/3676604062) · 서울 영등포구 · 음식점
+- [오리지널팬케이크하우스 여의도IFC몰점](https://map.naver.com/p/entry/place/3212707794) · 서울 영등포구 · 음식점
+- [우니도 더현대 서울](https://map.naver.com/p/entry/place/1903073669) · 서울 영등포구 · 음식점
+- [이쿠라 더현대서울점](https://map.naver.com/p/entry/place/2015780233) · 서울 영등포구 · 음식점
+- [진스키야키 여의도점](https://map.naver.com/p/entry/place/1738615422) · 서울 영등포구 · 음식점
+- [진주집](https://map.naver.com/p/entry/place/11678773) · 서울 영등포구 · 음식점
+- [진진만두 국회점](https://map.naver.com/p/entry/place/19896117) · 서울 영등포구 · 음식점
+- [카페꼼마 여의도신영증권점](https://map.naver.com/p/entry/place/1086967954) · 서울 영등포구 · 카페
+- [켄싱턴호텔 여의도 뉴욕뉴욕](https://map.naver.com/p/entry/place/32800178) · 서울 영등포구 · 음식점
+- [콘래드 서울 10G](https://map.naver.com/p/entry/place/38010193) · 서울 영등포구 · 카페
+- [하얀과자점](https://map.naver.com/p/entry/place/38704048) · 서울 영등포구 · 카페
+- [후라토식당 여의도직영점](https://map.naver.com/p/entry/place/1483440401) · 서울 영등포구 · 음식점
+- [조선빙고](https://map.naver.com/p/entry/place/2026284264) · 서울 영등포구 여의도동 · 카페
+- [호우섬 더현대서울점](https://map.naver.com/p/entry/place/1918327325) · 서울 영등포구 여의도동 · 음식점
+- [SAAN 1](https://map.naver.com/p/entry/place/2040490893) · 서울 용산구 · 카페
+- [cafe heulg 카페 흙](https://map.naver.com/p/entry/place/1888379309) · 서울 용산구 · 카페
+- [갯마을 한강로점](https://map.naver.com/p/entry/place/18164147) · 서울 용산구 · 음식점
+- [능동미나리 신용산점](https://map.naver.com/p/entry/place/1036043935) · 서울 용산구 · 음식점
+- [더미쓰리](https://map.naver.com/p/entry/place/1732037807) · 서울 용산구 · 카페
+- [디거이즈디깅](https://map.naver.com/p/entry/place/1196717317) · 서울 용산구 · BAR
+- [르몽블랑](https://map.naver.com/p/entry/place/1193666985) · 서울 용산구 · 카페
+- [무니](https://map.naver.com/p/entry/place/1013996143) · 서울 용산구 · 카페
+- [보니스피자펍](https://map.naver.com/p/entry/place/31608396) · 서울 용산구 · 음식점
+- [쉘터 해방촌](https://map.naver.com/p/entry/place/1338307128) · 서울 용산구 · 카페
+- [스테이 패스포트 이태원 호텔 앤 스파](https://map.naver.com/p/entry/place/2050185907) · 서울 용산구 · 숙박
+- [양복점 용산점](https://map.naver.com/p/entry/place/340299965) · 서울 용산구 · 음식점
+- [어반플랜트 한강대교점](https://map.naver.com/p/entry/place/1985330916) · 서울 용산구 · 카페
+- [온택](https://map.naver.com/p/entry/place/1081573647) · 서울 용산구 · 음식점
+- [용산삼계탕](https://map.naver.com/p/entry/place/18160853) · 서울 용산구 · 음식점
+- [죠죠 용산점](https://map.naver.com/p/entry/place/1688894617) · 서울 용산구 · 음식점
+- [콤포타블 커피 남산](https://map.naver.com/p/entry/place/1487216698) · 서울 용산구 · 카페
+- [피롤츠커피하우스 숙대입구역점](https://map.naver.com/p/entry/place/2073841361) · 서울 용산구 · 카페
+- [현대카드 뮤직 라이브러리](https://map.naver.com/p/entry/place/36665677) · 서울 용산구 · 교육
+- [히츠지야 용산점](https://map.naver.com/p/entry/place/1030391273) · 서울 용산구 · 음식점
+- [도토리 용산점](https://map.naver.com/p/entry/place/1072787710) · 서울 용산구 한강로1가 · 카페
+- [꺼거](https://map.naver.com/p/entry/place/1610612866) · 서울 용산구 한강로2가 · 음식점
+- [미미옥 신용산점](https://map.naver.com/p/entry/place/1565282758) · 서울 용산구 한강로3가 · 음식점
+- [감도 동묘본점](https://map.naver.com/p/entry/place/1637576558) · 서울 종로구 · 음식점
+- [개뿔](https://map.naver.com/p/entry/place/92673530) · 서울 종로구 · 카페
+- [거처](https://map.naver.com/p/entry/place/1983288140) · 서울 종로구 · 카페
+- [고량주관 종로 본점](https://map.naver.com/p/entry/place/1283974234) · 서울 종로구 · 음식점
+- [깡통만두](https://map.naver.com/p/entry/place/11863403) · 서울 종로구 · 음식점
+- [꿰레](https://map.naver.com/p/entry/place/1022307715) · 서울 종로구 · 음식점
+- [노우즈 창덕](https://map.naver.com/p/entry/place/1586160930) · 서울 종로구 · 카페
+- [더박스 멀티룸카페](https://map.naver.com/p/entry/place/30925797) · 서울 종로구 · 여가
+- [도넛정수 창신](https://map.naver.com/p/entry/place/1347553376) · 서울 종로구 · 카페
+- [도량](https://map.naver.com/p/entry/place/1817207066) · 서울 종로구 · 음식점
+- [도미인 EXPRESS 서울 인사동](https://map.naver.com/p/entry/place/1692713015) · 서울 종로구 · 숙박
+- [독립밀방 익선](https://map.naver.com/p/entry/place/1021505576) · 서울 종로구 · 음식점
+- [동묘가라지](https://map.naver.com/p/entry/place/36798141) · 서울 종로구 · 음식점
+- [동묘마케트](https://map.naver.com/p/entry/place/1525575912) · 서울 종로구 · BAR
+- [동묘문 동묘](https://map.naver.com/p/entry/place/1822847822) · 서울 종로구 · 음식점
+- [동묘집](https://map.naver.com/p/entry/place/1707224049) · 서울 종로구 · 음식점
+- [명란식당](https://map.naver.com/p/entry/place/1951818854) · 서울 종로구 · 음식점
+- [반쥴](https://map.naver.com/p/entry/place/31197772) · 서울 종로구 · 카페
+- [배불 BAEBOOL](https://map.naver.com/p/entry/place/1310072667) · 서울 종로구 · 음식점
+- [복이네](https://map.naver.com/p/entry/place/2147334287) · 서울 종로구 · 음식점
+- [빠리가옥](https://map.naver.com/p/entry/place/310755957) · 서울 종로구 · 음식점
+- [산마루 놀이터](https://map.naver.com/p/entry/place/18680478) · 서울 종로구 · 여행
+- [서라방](https://map.naver.com/p/entry/place/2035733390) · 서울 종로구 · 카페
+- [소하염전](https://map.naver.com/p/entry/place/1910405811) · 서울 종로구 · 카페
+- [식물](https://map.naver.com/p/entry/place/1067925517) · 서울 종로구 · 카페
+- [아마츄어작업실 청계점](https://map.naver.com/p/entry/place/1634513138) · 서울 종로구 · 카페
+- [아트만](https://map.naver.com/p/entry/place/1569772373) · 서울 종로구 · BAR
+- [오뉴 창덕궁](https://map.naver.com/p/entry/place/1023593348) · 서울 종로구 · 카페
+- [올덴브라운 동묘점](https://map.naver.com/p/entry/place/1835648458) · 서울 종로구 · 카페
+- [우뮬 혜화](https://map.naver.com/p/entry/place/2022900899) · 서울 종로구 · 음식점
+- [우치야](https://map.naver.com/p/entry/place/2029371902) · 서울 종로구 · 음식점
+- [익선애뜻](https://map.naver.com/p/entry/place/1573446526) · 서울 종로구 · 음식점
+- [일미식당](https://map.naver.com/p/entry/place/21054743) · 서울 종로구 · 음식점
+- [자하손만두](https://map.naver.com/p/entry/place/11688084) · 서울 종로구 · 음식점
+- [잘빠진메밀 서순라길점](https://map.naver.com/p/entry/place/800663301) · 서울 종로구 · 음식점
+- [존앤마크 동묘](https://map.naver.com/p/entry/place/1184812287) · 서울 종로구 · 음식점
+- [진중 우육면관 광화문점](https://map.naver.com/p/entry/place/1349236740) · 서울 종로구 · 음식점
+- [차차티클럽 창신한옥](https://map.naver.com/p/entry/place/37542108) · 서울 종로구 · 카페
+- [창창](https://map.naver.com/p/entry/place/1903257210) · 서울 종로구 · 음식점
+- [테르트르](https://map.naver.com/p/entry/place/1248044853) · 서울 종로구 · 카페
+- [트마리](https://map.naver.com/p/entry/place/1625747243) · 서울 종로구 · 카페
+- [파이키](https://map.naver.com/p/entry/place/1415091445) · 서울 종로구 · 카페
+- [펠트커피 서촌점](https://map.naver.com/p/entry/place/2025980268) · 서울 종로구 · 카페
+- [한국통닭 숭인동본점](https://map.naver.com/p/entry/place/37677141) · 서울 종로구 · 음식점
+- [헤리티지클럽](https://map.naver.com/p/entry/place/1851933753) · 서울 종로구 · 카페
+- [금돼지식당](https://map.naver.com/p/entry/place/37869877) · 서울 중구 · 음식점
+- [산청숯불가든 을지로](https://map.naver.com/p/entry/place/1850187827) · 서울 중구 · 음식점
+- [스타벅스 장충라운지R점](https://map.naver.com/p/entry/place/1499240819) · 서울 중구 · 카페
+- [알렉스룸](https://map.naver.com/p/entry/place/1489745174) · 서울 중구 · 카페
+- [우래옥](https://map.naver.com/p/entry/place/11679381) · 서울 중구 · 음식점
+- [초류향](https://map.naver.com/p/entry/place/11618393) · 서울 중구 · 음식점
+- [트웰브 남산점](https://map.naver.com/p/entry/place/1255402522) · 서울 중구 · 카페
+- [피뽀](https://map.naver.com/p/entry/place/2048356196) · 서울 중구 · 카페
+- [서령 본점](https://map.naver.com/p/entry/place/1304551192) · 서울 중구 남대문로5가 · 음식점
+- [소과당 강남본점](https://map.naver.com/p/entry/place/1689410898) · 서울특별시 강남구 · 카페
+- [램랜드](https://map.naver.com/p/entry/place/11476441) · 서울특별시 마포구 · 음식점
+- [청진동해장국 신촌점](https://map.naver.com/p/entry/place/37089885) · 서울특별시 마포구 노고산동 · 음식점
+- [쿠라](https://map.naver.com/p/entry/place/38507307) · 서울특별시 마포구 노고산동 · BAR
+- [홍두깨칼국수](https://map.naver.com/p/entry/place/13051635) · 서울특별시 마포구 노고산동 · 음식점
+- [개성손만두 마포점](https://map.naver.com/p/entry/place/1460473462) · 서울특별시 마포구 대흥동 · 음식점
+- [고등어김치찜전문점군자네](https://map.naver.com/p/entry/place/37525493) · 서울특별시 마포구 대흥동 · 음식점
+- [숲길해장](https://map.naver.com/p/entry/place/1998832713) · 서울특별시 마포구 대흥동 · 음식점
+- [스키당 대흥점](https://map.naver.com/p/entry/place/1906658246) · 서울특별시 마포구 대흥동 · 음식점
+- [포도원삼계탕](https://map.naver.com/p/entry/place/1192417712) · 서울특별시 마포구 대흥동 · 음식점
+- [로쏘 1924 나폴리 화덕피자 홍대점](https://map.naver.com/p/entry/place/1017474885) · 서울특별시 마포구 서교동 · 음식점
+- [서강곱창](https://map.naver.com/p/entry/place/1841110864) · 서울특별시 마포구 신수동 · 음식점
+- [포옹남](https://map.naver.com/p/entry/place/1225539791) · 서울특별시 마포구 신수동 · 음식점
+- [매일스시횟집](https://map.naver.com/p/entry/place/11881502) · 서울특별시 마포구 염리동 · 음식점
+- [미가](https://map.naver.com/p/entry/place/1706452151) · 서울특별시 마포구 염리동 · 음식점
+- [옥면가](https://map.naver.com/p/entry/place/1773162927) · 서울특별시 마포구 염리동 · 음식점
+- [을밀대 평양냉면](https://map.naver.com/p/entry/place/11679611) · 서울특별시 마포구 염리동 · 음식점
+- [찌마기 공덕점](https://map.naver.com/p/entry/place/1974899656) · 서울특별시 마포구 염리동 · 음식점
+- [최고집 염리점](https://map.naver.com/p/entry/place/1041077031) · 서울특별시 마포구 염리동 · 음식점
+- [인스파이어 엔터테인먼트 리조트](https://map.naver.com/p/entry/place/1351366993) · 인천 영종구 · 숙박
+- [해어름](https://map.naver.com/p/entry/place/35150086) · 충남 당진시 · 카페
+- [베이커리카페 공간](https://map.naver.com/p/entry/place/1538262872) · 충북 청주시 상당구 · 카페
