@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.error import URLError
 from urllib.request import urlopen
 
-URL = "https://raw.githubusercontent.com/june-oh/preferred-places/main/data/places.json"
+URL = "https://raw.githubusercontent.com/june-oh/preferred-places/refs/heads/main/data/places.json"
 
 
 def normalize(text):
