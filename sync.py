@@ -44,6 +44,7 @@ def main():
     if len(set(sources)) != 3 or not all(re.fullmatch("[0-9a-f]{32}", s) for s in sources):
         raise SystemExit("Expected three distinct shared-folder identifiers.")
     places = {}
+    operating_info = json.loads((ROOT / "operating-info.json").read_text(encoding="utf-8"))
     for source in sources:
         for row in fetch(source):
             sid = str(row.get("sid", ""))
@@ -51,6 +52,8 @@ def main():
                 raise SystemExit("Unsupported bookmark; retaining published snapshot.")
             places[sid] = dict(name=row["name"], region=region(row.get("address")),
                                category=row.get("mcidName") or "", url=f"https://map.naver.com/p/entry/place/{sid}")
+            if sid in operating_info:
+                places[sid]["operating_info"] = operating_info[sid]
     ordered = sorted(places.values(), key=lambda p: (p["region"], p["name"], p["url"]))
     output = ROOT / "data"
     output.mkdir(exist_ok=True)
@@ -59,6 +62,11 @@ def main():
     for p in ordered:
         values = [html.escape(" ".join(p[k].split())).replace("[", "&#91;").replace("]", "&#93;") for k in ("name", "region", "category")]
         lines.append(f"- [{values[0]}]({p['url']}) · {values[1]} · {values[2]}")
+        if info := p.get("operating_info"):
+            for key, label in (("hours", "운영시간"), ("closed", "휴무"), ("last_entry", "입장 마감")):
+                if key in info:
+                    lines.append(f"  - {label} · {info[key]}")
+            lines.append(f"  - [출처]({info['source']}) · 확인일 {info['checked_on']}")
     (output / "places.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"Verified all three sources; {len(ordered)} distinct places.")
 

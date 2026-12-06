@@ -1,0 +1,36 @@
+{
+  "12115604": {
+    "hours": "동물원·테마가든 09:00 개장. 11–2월 17:00, 3–4월·9–10월 18:00, 5–8월 19:00 폐장.",
+    "closed": "동물원·테마가든 연중무휴",
+    "last_entry": "동물원·테마가든 폐장 1시간 전",
+    "source": "https://grandpark.seoul.go.kr/conts/contsView.do?lang=ko&menu_id=S001001001001",
+    "checked_on": "2026-12-06"
+  },
+  "1292569783": {
+    "hours": "수–일 12:00–20:00 (강남구 2026 가이드북 기준)",
+    "source": "https://visitgangnam.net/images/guidebooks/gangnam-guide-2026.pdf#page=28",
+    "checked_on": "2026-12-06"
+  },
+  "1363801518": {
+    "hours": "성인 자료실 화–금 09:00–22:00, 토·일 09:00–18:00. 어린이 자료실 화–일 09:00–18:00.",
+    "closed": "월요일 및 일요일을 제외한 법정공휴일. 별도 임시휴관 가능.",
+    "source": "https://library.gangnam.go.kr/nmmlib/41489/contents.do",
+    "checked_on": "2026-12-06"
+  },
+  "1555184750": {
+    "hours": "지점 전용 안내 기준 찜질스파 10:00–22:00, 실내 루프탑풀 10:00–19:00. 방문 전 당일 운영 공지 확인.",
+    "source": "https://www.starfield.co.kr/goyang/entertainment/aquafield.do",
+    "checked_on": "2026-12-06"
+  },
+  "1770967295": {
+    "hours": "매일 08:00–24:00 (강남구 2026 가이드북 기준)",
+    "source": "https://visitgangnam.net/images/guidebooks/gangnam-guide-2026.pdf#page=28",
+    "checked_on": "2026-12-06"
+  },
+  "1942078677": {
+    "hours": "매일 10:00–22:00",
+    "closed": "연중무휴",
+    "source": "https://www.forestoutings.co.kr/default/store/sub01.php",
+    "checked_on": "2026-12-06"
+  }
+}
