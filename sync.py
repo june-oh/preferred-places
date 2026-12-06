@@ -63,7 +63,7 @@ def main():
         values = [html.escape(" ".join(p[k].split())).replace("[", "&#91;").replace("]", "&#93;") for k in ("name", "region", "category")]
         lines.append(f"- [{values[0]}]({p['url']}) · {values[1]} · {values[2]}")
         if info := p.get("operating_info"):
-            for key, label in (("hours", "운영시간"), ("closed", "휴무"), ("last_entry", "입장 마감")):
+            for key, label in (("hours", "운영시간"), ("closed", "휴무"), ("last_entry", "입장 마감"), ("last_order", "주문 마감")):
                 if key in info:
                     lines.append(f"  - {label} · {info[key]}")
             lines.append(f"  - [출처]({info['source']}) · 확인일 {info['checked_on']}")

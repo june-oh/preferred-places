@@ -92,6 +92,8 @@
   - [출처](https://visitgangnam.net/images/guidebooks/gangnam-guide-2026.pdf#page=28) · 확인일 2026-12-06
 - [그래픽 한강](https://map.naver.com/p/entry/place/2088072182) · 서울 강남구 · 쇼핑
 - [그랜드 머큐어 임피리얼 팰리스 서울 강남 카페 델마르](https://map.naver.com/p/entry/place/33879607) · 서울 강남구 · 카페
+  - 운영시간 · 일–목 09:00–22:00, 금·토 09:00–23:00 (통상 일정, 시즌별 변경 가능)
+  - [출처](https://www.grandmercureimperialpalace.com/dining/cafe-delmar/) · 확인일 2026-12-07
 - [논현문화마루도서관](https://map.naver.com/p/entry/place/1363801518) · 서울 강남구 · 교육
   - 운영시간 · 성인 자료실 화–금 09:00–22:00, 토·일 09:00–18:00. 어린이 자료실 화–일 09:00–18:00.
   - 휴무 · 월요일 및 일요일을 제외한 법정공휴일. 별도 임시휴관 가능.
@@ -137,7 +139,13 @@
 - [쿄코코 신논현점](https://map.naver.com/p/entry/place/1581701475) · 서울 강남구 · 음식점
 - [테라로사 역삼역점](https://map.naver.com/p/entry/place/2009789449) · 서울 강남구 · 카페
 - [테라로사 코엑스점](https://map.naver.com/p/entry/place/36779618) · 서울 강남구 · 카페
+  - 운영시간 · 매일 08:00–22:00
+  - 주문 마감 · 21:30
+  - [출처](https://and.terarosa.com/store/10/detail) · 확인일 2026-12-07
 - [테라로사 포스코센터점](https://map.naver.com/p/entry/place/1542149931) · 서울 강남구 · 카페
+  - 운영시간 · 평일 07:30–21:00, 주말·공휴일 08:30–21:00
+  - 주문 마감 · 20:30
+  - [출처](https://renew.terarosa.com/store/6/detail) · 확인일 2026-12-07
 - [텐쇼2018](https://map.naver.com/p/entry/place/2003159516) · 서울 강남구 · 음식점
 - [팀호완 강남역점](https://map.naver.com/p/entry/place/1010110129) · 서울 강남구 · 음식점
 - [파파야리프 강남점](https://map.naver.com/p/entry/place/20815303) · 서울 강남구 · 음식점
@@ -161,6 +169,8 @@
 - [아부라소바](https://map.naver.com/p/entry/place/1344390184) · 서울 강남구 논현동 · 음식점
 - [원 디그리 노스 강남점](https://map.naver.com/p/entry/place/1287899904) · 서울 강남구 논현동 · 음식점
 - [이디야커피랩](https://map.naver.com/p/entry/place/12107143) · 서울 강남구 논현동 · 카페
+  - 운영시간 · 브랜드 소개에는 07:30–익일 02:00로 기재. 다른 안내와 마감 시각이 달라 심야 방문은 지점 재확인 필요.
+  - [출처](https://ediya.com/C/contents/lab_menu.html) · 확인일 2026-12-07
 - [타카이 청담점](https://map.naver.com/p/entry/place/1124306075) · 서울 강남구 논현동 · 음식점
 - [로코하우스](https://map.naver.com/p/entry/place/1516935010) · 서울 강남구 대치동 · 카페
 - [봉화전](https://map.naver.com/p/entry/place/2014936892) · 서울 강남구 대치동 · 음식점
