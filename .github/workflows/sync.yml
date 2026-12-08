@@ -1,6 +1,8 @@
 name: Sync places
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '23 20 * * *'
 permissions:
   contents: write
 concurrency:
