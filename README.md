@@ -1,6 +1,6 @@
 # 저장 장소 우선 검색
 
-매일 한국시간 05:23에 GitHub Actions가 세 공유 목록을 조회합니다. 실행 시각은 GitHub 상황에 따라 늦어질 수 있습니다. 세 곳의 조회가 모두 끝나면 네이버 장소 ID로 중복을 제거하고 변경분을 반영합니다. 수집 실패 시 직전 공개본을 유지합니다. 마지막 확인 시점은 [실행 기록](https://github.com/june-oh/preferred-places/actions/workflows/sync.yml)에서 확인할 수 있습니다.
+관리 PC의 Windows 작업 스케줄러가 매일 한국시간 05:23에 세 공유 목록을 조회합니다. PC가 꺼져 있거나 사용자가 로그아웃한 동안에는 실행이 지연될 수 있습니다. 세 목록을 모두 읽으면 네이버 장소 ID로 중복을 제거하고 변경된 결과를 게시합니다. 수집 실패 시 직전 공개본을 유지합니다. GitHub Actions는 [수동 실행](https://github.com/june-oh/preferred-places/actions/workflows/sync.yml)용입니다.
 
 ## 로컬 에이전트
 
