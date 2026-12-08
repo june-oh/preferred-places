@@ -294,6 +294,18 @@
     "url": "https://map.naver.com/p/entry/place/21714501"
   },
   {
+    "name": "콩치노 콩크리트",
+    "region": "경기 파주시",
+    "category": "쇼핑",
+    "url": "https://map.naver.com/p/entry/place/1209333754"
+  },
+  {
+    "name": "신북 온심재",
+    "region": "경기 포천시",
+    "category": "숙박",
+    "url": "https://map.naver.com/p/entry/place/2016457639"
+  },
+  {
     "name": "한화리조트 산정호수 안시",
     "region": "경기 포천시",
     "category": "숙박",
@@ -312,6 +324,12 @@
     "url": "https://map.naver.com/p/entry/place/4379536846"
   },
   {
+    "name": "당근료칸풀빌라 경주",
+    "region": "경북 경주시",
+    "category": "숙박",
+    "url": "https://map.naver.com/p/entry/place/1993313265"
+  },
+  {
     "name": "명퉤 경주 플래그십스토어",
     "region": "경북 경주시",
     "category": "쇼핑",
@@ -322,6 +340,12 @@
     "region": "경북 경주시",
     "category": "숙박",
     "url": "https://map.naver.com/p/entry/place/11728135"
+  },
+  {
+    "name": "유온",
+    "region": "경북 경주시",
+    "category": "숙박",
+    "url": "https://map.naver.com/p/entry/place/1366671213"
   },
   {
     "name": "슈슈모아",
@@ -462,6 +486,12 @@
     "url": "https://map.naver.com/p/entry/place/993043508"
   },
   {
+    "name": "게방식당",
+    "region": "서울 강남구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/793407871"
+  },
+  {
     "name": "고수닭갈비",
     "region": "서울 강남구",
     "category": "음식점",
@@ -512,6 +542,12 @@
       "hours": "성인 자료실 화–금 09:00–22:00, 토·일 09:00–18:00. 어린이 자료실 화–일 09:00–18:00.",
       "source": "https://library.gangnam.go.kr/nmmlib/41489/contents.do"
     }
+  },
+  {
+    "name": "뉴만두집",
+    "region": "서울 강남구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/11724463"
   },
   {
     "name": "다크그림 신논현역점",
@@ -578,6 +614,12 @@
     "region": "서울 강남구",
     "category": "음식점",
     "url": "https://map.naver.com/p/entry/place/38261837"
+  },
+  {
+    "name": "박서방순대국밥 삼성본점",
+    "region": "서울 강남구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/11721161"
   },
   {
     "name": "백가향",
@@ -723,6 +765,12 @@
     "url": "https://map.naver.com/p/entry/place/2046981460"
   },
   {
+    "name": "진미평양냉면",
+    "region": "서울 강남구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/37912785"
+  },
+  {
     "name": "청와옥 본사직영학동점",
     "region": "서울 강남구",
     "category": "음식점",
@@ -733,6 +781,12 @@
     "region": "서울 강남구",
     "category": "음식점",
     "url": "https://map.naver.com/p/entry/place/1451989342"
+  },
+  {
+    "name": "커먼이츠 강남역점",
+    "region": "서울 강남구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/3285856672"
   },
   {
     "name": "쿄코코 신논현점",
@@ -823,6 +877,12 @@
     "region": "서울 강남구",
     "category": "카페",
     "url": "https://map.naver.com/p/entry/place/1245126161"
+  },
+  {
+    "name": "한성칼국수 논현본점",
+    "region": "서울 강남구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/12915620"
   },
   {
     "name": "해달스파",
@@ -1196,6 +1256,12 @@
     "url": "https://map.naver.com/p/entry/place/1794723744"
   },
   {
+    "name": "끼리끼리멘션",
+    "region": "서울 마포구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/2074374170"
+  },
+  {
     "name": "나래함박 홍대 연남동 본점",
     "region": "서울 마포구",
     "category": "음식점",
@@ -1326,6 +1392,12 @@
     "region": "서울 마포구",
     "category": "카페",
     "url": "https://map.naver.com/p/entry/place/1493242469"
+  },
+  {
+    "name": "마사비스 카페 연남점",
+    "region": "서울 마포구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1873058136"
   },
   {
     "name": "마포닭곰탕 본점",
@@ -1496,6 +1568,12 @@
     "url": "https://map.naver.com/p/entry/place/19942726"
   },
   {
+    "name": "서음",
+    "region": "서울 마포구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/3640013015"
+  },
+  {
     "name": "성산왕갈비",
     "region": "서울 마포구",
     "category": "음식점",
@@ -1530,6 +1608,12 @@
     "region": "서울 마포구",
     "category": "음식점",
     "url": "https://map.naver.com/p/entry/place/2067534125"
+  },
+  {
+    "name": "스케줄합정",
+    "region": "서울 마포구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1836765337"
   },
   {
     "name": "시바야시키",
@@ -1670,6 +1754,12 @@
     "url": "https://map.naver.com/p/entry/place/1542231124"
   },
   {
+    "name": "익익",
+    "region": "서울 마포구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/2024994997"
+  },
+  {
     "name": "일체마부시",
     "region": "서울 마포구",
     "category": "음식점",
@@ -1686,6 +1776,12 @@
     "region": "서울 마포구",
     "category": "여가",
     "url": "https://map.naver.com/p/entry/place/1316849608"
+  },
+  {
+    "name": "조앤도슨 연남본점",
+    "region": "서울 마포구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1143889950"
   },
   {
     "name": "지로우 라멘",
@@ -1710,6 +1806,12 @@
     "region": "서울 마포구",
     "category": "카페",
     "url": "https://map.naver.com/p/entry/place/1168064769"
+  },
+  {
+    "name": "최강금돈까스",
+    "region": "서울 마포구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1508260607"
   },
   {
     "name": "치쿠린 서울",
@@ -1856,6 +1958,12 @@
     "url": "https://map.naver.com/p/entry/place/1750433763"
   },
   {
+    "name": "팽페르뒤",
+    "region": "서울 마포구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1300378937"
+  },
+  {
     "name": "페트리코",
     "region": "서울 마포구",
     "category": "카페",
@@ -1866,6 +1974,12 @@
     "region": "서울 마포구",
     "category": "생활/문화",
     "url": "https://map.naver.com/p/entry/place/1090502439"
+  },
+  {
+    "name": "포트레이트커피바",
+    "region": "서울 마포구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1813667950"
   },
   {
     "name": "폴리 합정",
@@ -2156,6 +2270,12 @@
     "url": "https://map.naver.com/p/entry/place/1618419604"
   },
   {
+    "name": "미도파",
+    "region": "서울 서대문구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1056913162"
+  },
+  {
     "name": "비플러스",
     "region": "서울 서대문구",
     "category": "카페",
@@ -2234,6 +2354,12 @@
     "url": "https://map.naver.com/p/entry/place/2002414735"
   },
   {
+    "name": "강남교자 본점",
+    "region": "서울 서초구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/13073102"
+  },
+  {
     "name": "강남역 흑백 셀프사진관 데이트코스 오디티모드",
     "region": "서울 서초구",
     "category": "생활/문화",
@@ -2258,6 +2384,12 @@
     "url": "https://map.naver.com/p/entry/place/19886404"
   },
   {
+    "name": "김인복의광평 강남직영점",
+    "region": "서울 서초구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1745222116"
+  },
+  {
     "name": "담장옆에국화꽃 파미에점",
     "region": "서울 서초구",
     "category": "카페",
@@ -2274,6 +2406,12 @@
     "region": "서울 서초구",
     "category": "음식점",
     "url": "https://map.naver.com/p/entry/place/11845459"
+  },
+  {
+    "name": "리샨 삼성타운점",
+    "region": "서울 서초구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/13159767"
   },
   {
     "name": "마음은콩밭에",
@@ -2432,6 +2570,12 @@
     "url": "https://map.naver.com/p/entry/place/2074059524"
   },
   {
+    "name": "장꼬방",
+    "region": "서울 서초구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/31991940"
+  },
+  {
     "name": "잭슨피자 서초점",
     "region": "서울 서초구",
     "category": "음식점",
@@ -2442,6 +2586,12 @@
     "region": "서울 서초구",
     "category": "여가",
     "url": "https://map.naver.com/p/entry/place/1851855599"
+  },
+  {
+    "name": "조양관한정식 강남본점",
+    "region": "서울 서초구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/11702941"
   },
   {
     "name": "청류벽",
@@ -2468,6 +2618,18 @@
     "url": "https://map.naver.com/p/entry/place/1663980405"
   },
   {
+    "name": "T 팩토리 성수",
+    "region": "서울 성동구",
+    "category": "생활/문화",
+    "url": "https://map.naver.com/p/entry/place/1254555460"
+  },
+  {
+    "name": "UGG 성수 팝업",
+    "region": "서울 성동구",
+    "category": "기타",
+    "url": "https://map.naver.com/p/entry/place/3003753978"
+  },
+  {
     "name": "데이지크 성수 플래그십스토어",
     "region": "서울 성동구",
     "category": "쇼핑",
@@ -2480,10 +2642,28 @@
     "url": "https://map.naver.com/p/entry/place/21900266"
   },
   {
+    "name": "샤넬 홀리데이 팝업",
+    "region": "서울 성동구",
+    "category": "쇼핑",
+    "url": "https://map.naver.com/p/entry/place/2085382511"
+  },
+  {
+    "name": "스케줄 성수",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1481829719"
+  },
+  {
     "name": "아무튼겨울",
     "region": "서울 성동구",
     "category": "카페",
     "url": "https://map.naver.com/p/entry/place/1212462460"
+  },
+  {
+    "name": "언라인",
+    "region": "서울 성동구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/2016958964"
   },
   {
     "name": "죠죠 성수점",
@@ -2544,6 +2724,18 @@
     "region": "서울 송파구",
     "category": "카페",
     "url": "https://map.naver.com/p/entry/place/3024616189"
+  },
+  {
+    "name": "밸런티 송파 본점",
+    "region": "서울 송파구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/968875804"
+  },
+  {
+    "name": "비터솔트",
+    "region": "서울 송파구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1749434719"
   },
   {
     "name": "시스스시 송리단길점",
@@ -2684,6 +2876,12 @@
     "url": "https://map.naver.com/p/entry/place/1903073669"
   },
   {
+    "name": "이나니와요스케",
+    "region": "서울 영등포구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1127569416"
+  },
+  {
     "name": "이쿠라 더현대서울점",
     "region": "서울 영등포구",
     "category": "음식점",
@@ -2792,10 +2990,22 @@
     "url": "https://map.naver.com/p/entry/place/1196717317"
   },
   {
+    "name": "로씨",
+    "region": "서울 용산구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/3415002822"
+  },
+  {
     "name": "르몽블랑",
     "region": "서울 용산구",
     "category": "카페",
     "url": "https://map.naver.com/p/entry/place/1193666985"
+  },
+  {
+    "name": "리버힐스파 웰니스센터",
+    "region": "서울 용산구",
+    "category": "생활/문화",
+    "url": "https://map.naver.com/p/entry/place/1605948446"
   },
   {
     "name": "리움미술관",
@@ -2820,6 +3030,12 @@
     "region": "서울 용산구",
     "category": "카페",
     "url": "https://map.naver.com/p/entry/place/1338307128"
+  },
+  {
+    "name": "스타벅스 더남산서울타워점",
+    "region": "서울 용산구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1933949321"
   },
   {
     "name": "스테이 패스포트 이태원 호텔 앤 스파",
@@ -3110,6 +3326,12 @@
     "url": "https://map.naver.com/p/entry/place/800663301"
   },
   {
+    "name": "조앤도슨 광화문점",
+    "region": "서울 종로구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/2077817507"
+  },
+  {
     "name": "존앤마크 동묘",
     "region": "서울 종로구",
     "category": "음식점",
@@ -3174,6 +3396,12 @@
     "region": "서울 중구",
     "category": "음식점",
     "url": "https://map.naver.com/p/entry/place/37869877"
+  },
+  {
+    "name": "다케오 호르몬 데판야끼",
+    "region": "서울 중구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1077544597"
   },
   {
     "name": "산청숯불가든 을지로",
@@ -3338,10 +3566,22 @@
     "url": "https://map.naver.com/p/entry/place/1041077031"
   },
   {
+    "name": "오션블리스",
+    "region": "울산 울주군",
+    "category": "숙박",
+    "url": "https://map.naver.com/p/entry/place/2048518401"
+  },
+  {
     "name": "인스파이어 엔터테인먼트 리조트",
     "region": "인천 영종구",
     "category": "숙박",
     "url": "https://map.naver.com/p/entry/place/1351366993"
+  },
+  {
+    "name": "헤이, 서귀포",
+    "region": "제주 서귀포시",
+    "category": "숙박",
+    "url": "https://map.naver.com/p/entry/place/1639869302"
   },
   {
     "name": "해어름",
