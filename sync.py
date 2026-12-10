@@ -24,7 +24,7 @@ def fetch(source, position, snapshot_size):
             rows = data["bookmarkList"]
             expected = data["folder"]["bookmarkCount"]
             if len(rows) == expected:
-                return rows
+                return data
             reason = f"received {len(rows)} of {expected} bookmarks"
             minimum = expected
             if expected > limit:
@@ -58,26 +58,45 @@ def main():
     if len(set(sources)) != 3 or not all(re.fullmatch("[0-9a-f]{32}", s) for s in sources):
         raise SystemExit("Expected three distinct shared-folder identifiers.")
     places = {}
+    folders = []
     snapshot_path = ROOT / "data" / "places.json"
     snapshot_size = len(json.loads(snapshot_path.read_text(encoding="utf-8"))) if snapshot_path.exists() else 500
     operating_info = json.loads((ROOT / "operating-info.json").read_text(encoding="utf-8"))
     for position, source in enumerate(sources, 1):
-        for row in fetch(source, position, snapshot_size):
+        data = fetch(source, position, snapshot_size)
+        folders.append(data)
+        for row in data["bookmarkList"]:
             sid = str(row.get("sid", ""))
             if not (row.get("type") == "place" and sid.isascii() and sid.isdigit() and row.get("name")):
                 raise SystemExit("Unsupported bookmark; retaining published snapshot.")
-            places[sid] = dict(name=row["name"], region=region(row.get("address")),
-                               category=row.get("mcidName") or "", url=f"https://map.naver.com/p/entry/place/{sid}")
+            place = places.setdefault(sid, dict(name=row["name"], region=region(row.get("address")),
+                category=row.get("mcidName") or "", url=f"https://map.naver.com/p/entry/place/{sid}", sid=sid, sources=[]))
+            for key in ("address", "px", "py", "type", "mcid", "rcode", "cidPath", "available", "isIndoor"):
+                if row.get(key) is not None:
+                    place[key] = row[key]
+            membership = {"folder": data["folder"]["name"]}
+            for key in ("creationTime", "lastUpdateTime", "useTime", "order"):
+                if row.get(key) is not None:
+                    membership[key] = row[key]
+            place["sources"].append(membership)
             if sid in operating_info:
                 places[sid]["operating_info"] = operating_info[sid]
     ordered = sorted(places.values(), key=lambda p: (p["region"], p["name"], p["url"]))
+    if private_path := os.environ.get("PLACE_PRIVATE_SNAPSHOT"):
+        target = Path(private_path).resolve()
+        if target.is_relative_to(ROOT):
+            raise SystemExit("Keep the private snapshot outside the public repository.")
+        temporary = target.with_suffix(".tmp")
+        temporary.write_text(json.dumps(folders, ensure_ascii=False), encoding="utf-8")
+        temporary.replace(target)
     output = ROOT / "data"
     output.mkdir(exist_ok=True)
     (output / "places.json").write_text(json.dumps(ordered, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     lines = ["# 저장 장소", "", f"중복 제거 후 {len(ordered)}곳", ""]
     for p in ordered:
-        values = [html.escape(" ".join(p[k].split())).replace("[", "&#91;").replace("]", "&#93;") for k in ("name", "region", "category")]
-        lines.append(f"- [{values[0]}]({p['url']}) · {values[1]} · {values[2]}")
+        labels = (p["name"], p.get("address") or p["region"], p["category"], ", ".join(s["folder"] for s in p["sources"]))
+        values = [html.escape(" ".join(label.split())).replace("[", "&#91;").replace("]", "&#93;") for label in labels]
+        lines.append(f"- [{values[0]}]({p['url']}) · {values[1]} · {values[2]} · {values[3]}")
         if info := p.get("operating_info"):
             for key, label in (("hours", "운영시간"), ("closed", "휴무"), ("last_entry", "입장 마감"), ("last_order", "주문 마감")):
                 if key in info:

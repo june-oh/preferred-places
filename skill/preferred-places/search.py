@@ -41,7 +41,8 @@ def main():
     for place in places:
         if target_url and place["url"] != target_url:
             continue
-        fields = [normalize(place[key]) for key in ("name", "region", "category")]
+        fields = [normalize(place.get(key, "")) for key in ("name", "region", "category", "address", "sid")]
+        fields.extend(normalize(source["folder"]) for source in place.get("sources", []))
         if all(any(normalize(term) in field for field in fields) for term in args.terms):
             matches.append(place)
     sys.stdout.reconfigure(encoding="utf-8")

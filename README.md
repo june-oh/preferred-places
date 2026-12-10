@@ -21,7 +21,7 @@ python skill/preferred-places/search.py --place-url https://map.naver.com/p/entr
 
 ## 수집 설정
 
-저장소 Actions secret `PLACE_SOURCE_IDS`에 네이버 공유 폴더 식별자 3개를 공백으로 구분해 설정합니다. 이 값과 원본 API 응답은 커밋하지 않습니다. 저장목록에서 장소명, 행정지역, 업종, 장소 링크를 가져옵니다. 네이버 지도 웹의 내부 조회 경로가 바뀌면 수집기를 수정해야 합니다.
+저장소 Actions secret `PLACE_SOURCE_IDS`에 네이버 공유 폴더 식별자 3개를 공백으로 구분해 설정합니다. 이 값과 원본 API 응답은 커밋하지 않습니다. 공개 JSON에는 장소명, 원본 주소, 행정지역, 좌표(px 경도·py 위도), 업종·지역 코드, 장소 ID·링크, 네이버의 available·isIndoor 값과 소속 목록별 저장 시각·순서를 기록합니다. available은 영업 여부로 해석하지 않습니다. 개인 메모와 계정 식별자를 포함한 전체 응답은 로컬 실행 시 PLACE_PRIVATE_SNAPSHOT에 저장소 밖 파일 경로를 지정하면 보관할 수 있습니다. 네이버 지도 웹의 내부 조회 경로가 바뀌면 수집기를 수정해야 합니다.
 
 ## 운영정보
 
