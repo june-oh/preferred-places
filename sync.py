@@ -13,8 +13,9 @@ API = "https://pages.map.naver.com/save-pages/api/maps-bookmark/v3/shares"
 
 
 def fetch(source, position):
-    limits = [5000, 100, 1000, 4999, 4998]
-    for attempt, limit in enumerate(limits):
+    limit = 100
+    for attempt in range(5):
+        next_limit = limit + 1
         try:
             with urlopen(f"{API}/{source}/bookmarks?limit={limit}", timeout=30) as response:
                 data = json.load(response)
@@ -23,15 +24,16 @@ def fetch(source, position):
             if len(rows) == expected:
                 return rows
             reason = f"received {len(rows)} of {expected} bookmarks"
-            if expected > limit and attempt + 1 < len(limits):
-                limits[attempt + 1] = max(expected, limits[attempt + 1])
+            next_limit = max(expected, next_limit)
         except HTTPError as error:
             reason = f"HTTP {error.code}"
         except (OSError, ValueError, KeyError) as error:
             reason = type(error).__name__
         print(f"Folder {position}, attempt {attempt + 1}, limit {limit}: {reason}", flush=True)
-        if attempt + 1 < len(limits):
-            time.sleep(2 ** attempt)
+        if attempt < 4:
+            if next_limit == limit + 1:
+                time.sleep(2 ** attempt)
+            limit = next_limit
     raise SystemExit("Source unavailable or incomplete; retaining published snapshot.")
 
 
