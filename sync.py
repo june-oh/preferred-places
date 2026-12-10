@@ -5,26 +5,34 @@ import os
 import re
 import time
 from pathlib import Path
-from urllib.error import HTTPError, URLError
+from urllib.error import HTTPError
 from urllib.request import urlopen
 
 ROOT = Path(__file__).resolve().parent
 API = "https://pages.map.naver.com/save-pages/api/maps-bookmark/v3/shares"
 
 
-def fetch(source):
-    for attempt, limit in enumerate((5000, 4999, 4998)):
+def fetch(source, position):
+    limits = [5000, 100, 1000, 4999, 4998]
+    for attempt, limit in enumerate(limits):
         try:
             with urlopen(f"{API}/{source}/bookmarks?limit={limit}", timeout=30) as response:
                 data = json.load(response)
             rows = data["bookmarkList"]
-            if len(rows) != data["folder"]["bookmarkCount"]:
-                raise ValueError("incomplete source")
-            return rows
-        except (HTTPError, URLError, TimeoutError, ValueError, KeyError):
-            if attempt == 2:
-                raise SystemExit("Source unavailable or incomplete; retaining published snapshot.") from None
+            expected = data["folder"]["bookmarkCount"]
+            if len(rows) == expected:
+                return rows
+            reason = f"received {len(rows)} of {expected} bookmarks"
+            if expected > limit and attempt + 1 < len(limits):
+                limits[attempt + 1] = max(expected, limits[attempt + 1])
+        except HTTPError as error:
+            reason = f"HTTP {error.code}"
+        except (OSError, ValueError, KeyError) as error:
+            reason = type(error).__name__
+        print(f"Folder {position}, attempt {attempt + 1}, limit {limit}: {reason}", flush=True)
+        if attempt + 1 < len(limits):
             time.sleep(2 ** attempt)
+    raise SystemExit("Source unavailable or incomplete; retaining published snapshot.")
 
 
 def region(address):
@@ -45,8 +53,8 @@ def main():
         raise SystemExit("Expected three distinct shared-folder identifiers.")
     places = {}
     operating_info = json.loads((ROOT / "operating-info.json").read_text(encoding="utf-8"))
-    for source in sources:
-        for row in fetch(source):
+    for position, source in enumerate(sources, 1):
+        for row in fetch(source, position):
             sid = str(row.get("sid", ""))
             if not (row.get("type") == "place" and sid.isascii() and sid.isdigit() and row.get("name")):
                 raise SystemExit("Unsupported bookmark; retaining published snapshot.")
