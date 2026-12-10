@@ -12,10 +12,12 @@ ROOT = Path(__file__).resolve().parent
 API = "https://pages.map.naver.com/save-pages/api/maps-bookmark/v3/shares"
 
 
-def fetch(source, position):
+def fetch(source, position, snapshot_size):
     limit = 100
-    for attempt in range(5):
-        next_limit = limit + 1
+    # Some folders return HTTP 500 instead of a partial first page.
+    fallback_limits = [snapshot_size, 1000, 5000, 4999]
+    minimum = 1
+    for attempt in range(len(fallback_limits) + 1):
         try:
             with urlopen(f"{API}/{source}/bookmarks?limit={limit}", timeout=30) as response:
                 data = json.load(response)
@@ -24,16 +26,18 @@ def fetch(source, position):
             if len(rows) == expected:
                 return rows
             reason = f"received {len(rows)} of {expected} bookmarks"
-            next_limit = max(expected, next_limit)
+            minimum = expected
+            if expected > limit:
+                limit = expected
+                continue
         except HTTPError as error:
             reason = f"HTTP {error.code}"
         except (OSError, ValueError, KeyError) as error:
             reason = type(error).__name__
         print(f"Folder {position}, attempt {attempt + 1}, limit {limit}: {reason}", flush=True)
-        if attempt < 4:
-            if next_limit == limit + 1:
-                time.sleep(2 ** attempt)
-            limit = next_limit
+        if attempt < len(fallback_limits):
+            limit = max(minimum, fallback_limits[attempt])
+            time.sleep(2 ** attempt)
     raise SystemExit("Source unavailable or incomplete; retaining published snapshot.")
 
 
@@ -54,9 +58,11 @@ def main():
     if len(set(sources)) != 3 or not all(re.fullmatch("[0-9a-f]{32}", s) for s in sources):
         raise SystemExit("Expected three distinct shared-folder identifiers.")
     places = {}
+    snapshot_path = ROOT / "data" / "places.json"
+    snapshot_size = len(json.loads(snapshot_path.read_text(encoding="utf-8"))) if snapshot_path.exists() else 500
     operating_info = json.loads((ROOT / "operating-info.json").read_text(encoding="utf-8"))
     for position, source in enumerate(sources, 1):
-        for row in fetch(source, position):
+        for row in fetch(source, position, snapshot_size):
             sid = str(row.get("sid", ""))
             if not (row.get("type") == "place" and sid.isascii() and sid.isdigit() and row.get("name")):
                 raise SystemExit("Unsupported bookmark; retaining published snapshot.")
