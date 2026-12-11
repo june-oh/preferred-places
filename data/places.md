@@ -1,6 +1,6 @@
 # 저장 장소
 
-중복 제거 후 665곳
+중복 제거 후 671곳
 
 - [지소림 한옥스테이](https://map.naver.com/p/entry/place/1178766796) · 강원 강릉시 정동등명길 21 · 숙박 · ㅇㅈ
 - [델피노 더엠브로시아](https://map.naver.com/p/entry/place/1738635586) · 강원 고성군 미시령옛길 1153 · 카페 · ㅇㅈ
@@ -8,10 +8,12 @@
 - [켄싱턴호텔 설악](https://map.naver.com/p/entry/place/11555552) · 강원 속초시 설악산로 998 · 숙박 · ㅇㅈ
 - [남이섬](https://map.naver.com/p/entry/place/11491866) · 강원 춘천시 남이섬길 1 · 여행 · ㅇㅈ
 - [로드스테이](https://map.naver.com/p/entry/place/2053365152) · 강원 춘천시 남면 후동리 299-5 · 숙박 · ㅇㅈ
+- [시작](https://map.naver.com/p/entry/place/2093423968) · 강원 평창군 장암동길 172 · 숙박 · ㅇㅈ
 - [골든트리 가평](https://map.naver.com/p/entry/place/1048977605) · 경기 가평군 북한강변로 326-124 · 카페 · ㅇㅈ
 - [꼬끼옥닭갈비 가평본점](https://map.naver.com/p/entry/place/13496037) · 경기 가평군 북한강변로 1078-19 · 음식점 · ㅇㅈ
 - [네자매 평강막국수](https://map.naver.com/p/entry/place/13134451) · 경기 가평군 한서로 87 · 음식점 · ㅇㅈ
 - [리버레인](https://map.naver.com/p/entry/place/1455239517) · 경기 가평군 북한강로 2141-2 · 카페 · ㅇㅈ
+- [메종드글램](https://map.naver.com/p/entry/place/2067501329) · 경기 가평군 양방가루재길 196-1 · 숙박 · ㅇㅈ
 - [별그랑베이커리카페 남이섬점](https://map.naver.com/p/entry/place/2011431719) · 경기 가평군 북한강변로 1062-26 · 카페 · ㅇㅈ
 - [송원막국수](https://map.naver.com/p/entry/place/13482816) · 경기 가평군 가화로 76-1 · 음식점 · ㅇㅈ
 - [스카이라인 짚와이어](https://map.naver.com/p/entry/place/13583902) · 경기 가평군 북한강변로 1024 · 여행 · ㅇㅈ
@@ -144,6 +146,7 @@
 - [스머프 매직 포레스트 강남점](https://map.naver.com/p/entry/place/1716057332) · 서울 강남구 강남대로106길 29 · 여행 · ㅇㅈ
 - [스시도손 현대백화점 무역센터점](https://map.naver.com/p/entry/place/1650576095) · 서울 강남구 테헤란로 517 · 음식점 · ㅇㅈ
 - [스시츠카무 파르나스몰점](https://map.naver.com/p/entry/place/1385409016) · 서울 강남구 테헤란로 521 · 음식점 · ㅇㅈ
+- [시글루 강남역](https://map.naver.com/p/entry/place/2093093022) · 서울 강남구 테헤란로6길 45 · 생활/문화 · ㅇㅈ
 - [썸띵어바웃커피](https://map.naver.com/p/entry/place/1081873068) · 서울 강남구 강남대로102길 30 · 카페 · ㅇㅈ, 강남역
 - [알베르](https://map.naver.com/p/entry/place/34016603) · 서울 강남구 강남대로102길 34 · 카페 · ㅇㅈ, 강남역
 - [압구정공주떡](https://map.naver.com/p/entry/place/12963547) · 서울 강남구 논현로161길 10 · 쇼핑 · ㅇㅈ
@@ -296,6 +299,7 @@
 - [비캔드](https://map.naver.com/p/entry/place/1461786894) · 서울 마포구 망원로10길 11-12 · 카페 · ㅇㅈ
 - [비트포비아 홍대던전3](https://map.naver.com/p/entry/place/1620506538) · 서울 마포구 와우산로29길 21 · 카페 · ㅇㅈ
 - [비파티세리 공덕점](https://map.naver.com/p/entry/place/1469875009) · 서울 마포구 마포대로14길 4 · 카페 · ㅇㅈ
+- [비하인드](https://map.naver.com/p/entry/place/11712022) · 서울 마포구 어울마당로5길 18 · 카페 · ㅇㅈ
 - [빈브라더스 커피하우스 서울](https://map.naver.com/p/entry/place/1741225396) · 서울 마포구 토정로9길 2 · 카페 · ㅇㅈ
 - [뽀모 공덕점](https://map.naver.com/p/entry/place/2036324372) · 서울 마포구 백범로 132 · 음식점 · ㅇㅈ
 - [쁘띠브루통](https://map.naver.com/p/entry/place/1299254903) · 서울 마포구 백범로16안길 25 · 카페 · ㅇㅈ
@@ -313,6 +317,8 @@
 - [스이](https://map.naver.com/p/entry/place/2067534125) · 서울 마포구 연남로3길 70 · 음식점 · ㅇㅈ
 - [스케줄합정](https://map.naver.com/p/entry/place/1836765337) · 서울 마포구 양화로6길 33 · 음식점 · ㅇㅈ
 - [스테이 패스포트 삿포로 료칸 서울 홍대](https://map.naver.com/p/entry/place/2043847612) · 서울 마포구 홍익로 3-28 · 숙박 · ㅇㅈ
+- [시글루 연남](https://map.naver.com/p/entry/place/2051601233) · 서울 마포구 성미산로 195 · 생활/문화 · ㅇㅈ
+- [시글루 홍대](https://map.naver.com/p/entry/place/1625182925) · 서울 마포구 동교로22길 19 · 생활/문화 · ㅇㅈ
 - [시바야시키](https://map.naver.com/p/entry/place/2018976725) · 서울 마포구 어울마당로5길 47 · 카페 · ㅇㅈ
 - [씨네마포](https://map.naver.com/p/entry/place/1567524719) · 서울 마포구 독막로9길 3-3 · 쇼핑 · ㅇㅈ
 - [아이덴티티커피랩](https://map.naver.com/p/entry/place/1158294547) · 서울 마포구 동교로 139 · 카페 · ㅇㅈ

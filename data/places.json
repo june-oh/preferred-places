@@ -172,6 +172,34 @@
     "isIndoor": true
   },
   {
+    "name": "시작",
+    "region": "강원 평창군",
+    "category": "숙박",
+    "url": "https://map.naver.com/p/entry/place/2093423968",
+    "sid": "2093423968",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1796916588000,
+        "lastUpdateTime": 1796916589000,
+        "useTime": 1796916589000,
+        "order": 65535
+      }
+    ],
+    "address": "강원 평창군 장암동길 172",
+    "px": 128.421408,
+    "py": 37.3964035,
+    "type": "place",
+    "mcid": "ACCOMMODATION",
+    "rcode": "0176025044",
+    "cidPath": [
+      "221941",
+      "221947"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "골든트리 가평",
     "region": "경기 가평군",
     "category": "카페",
@@ -286,6 +314,34 @@
       "220036",
       "220052",
       "220563"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "메종드글램",
+    "region": "경기 가평군",
+    "category": "숙박",
+    "url": "https://map.naver.com/p/entry/place/2067501329",
+    "sid": "2067501329",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1796916625000,
+        "lastUpdateTime": 1796916625000,
+        "useTime": 1796916625000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 가평군 양방가루재길 196-1",
+    "px": 127.5100377,
+    "py": 37.6305494,
+    "type": "place",
+    "mcid": "ACCOMMODATION",
+    "rcode": "0282031030",
+    "cidPath": [
+      "221941",
+      "221950"
     ],
     "available": true,
     "isIndoor": true
@@ -1729,7 +1785,7 @@
       {
         "folder": "ㅇㅈ",
         "creationTime": 1791556626000,
-        "lastUpdateTime": 1791556627000,
+        "lastUpdateTime": 1796947847000,
         "useTime": 1791556627000,
         "order": 65535
       }
@@ -3762,6 +3818,36 @@
       "220038",
       "220089",
       "220850"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "시글루 강남역",
+    "region": "서울 강남구",
+    "category": "생활/문화",
+    "url": "https://map.naver.com/p/entry/place/2093093022",
+    "sid": "2093093022",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1796916117000,
+        "lastUpdateTime": 1796916117000,
+        "useTime": 1796916117000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 강남구 테헤란로6길 45",
+    "px": 127.0317851,
+    "py": 37.4957413,
+    "type": "place",
+    "mcid": "LIFE_CULTURE",
+    "rcode": "09680101",
+    "cidPath": [
+      "225111",
+      "225130",
+      "229970",
+      "229971"
     ],
     "available": true,
     "isIndoor": true
@@ -8132,6 +8218,36 @@
     "isIndoor": true
   },
   {
+    "name": "비하인드",
+    "region": "서울 마포구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/11712022",
+    "sid": "11712022",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1796957011000,
+        "lastUpdateTime": 1796957011000,
+        "useTime": 1796957011000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 마포구 어울마당로5길 18",
+    "px": 126.9196147,
+    "py": 37.5492595,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "09440120",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220576",
+      "221212"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "빈브라더스 커피하우스 서울",
     "region": "서울 마포구",
     "category": "카페",
@@ -8631,6 +8747,66 @@
     "cidPath": [
       "221941",
       "221948"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "시글루 연남",
+    "region": "서울 마포구",
+    "category": "생활/문화",
+    "url": "https://map.naver.com/p/entry/place/2051601233",
+    "sid": "2051601233",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1796916069000,
+        "lastUpdateTime": 1796916069000,
+        "useTime": 1796916069000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 마포구 성미산로 195",
+    "px": 126.9267393,
+    "py": 37.5627772,
+    "type": "place",
+    "mcid": "LIFE_CULTURE",
+    "rcode": "09440124",
+    "cidPath": [
+      "225111",
+      "225130",
+      "229970",
+      "229971"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "시글루 홍대",
+    "region": "서울 마포구",
+    "category": "생활/문화",
+    "url": "https://map.naver.com/p/entry/place/1625182925",
+    "sid": "1625182925",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1796916061000,
+        "lastUpdateTime": 1796916061000,
+        "useTime": 1796916061000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 마포구 동교로22길 19",
+    "px": 126.9188564,
+    "py": 37.5546612,
+    "type": "place",
+    "mcid": "LIFE_CULTURE",
+    "rcode": "09440120",
+    "cidPath": [
+      "225111",
+      "225130",
+      "229970",
+      "229971"
     ],
     "available": true,
     "isIndoor": true
