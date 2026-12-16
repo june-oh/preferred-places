@@ -2478,7 +2478,7 @@
     "isIndoor": true
   },
   {
-    "name": "아늑호텔 앤 스파 대전유성점",
+    "name": "아늑 호텔 앤드 스파 대전 유성",
     "region": "대전 유성구",
     "category": "숙박",
     "url": "https://map.naver.com/p/entry/place/2028786037",
@@ -3323,6 +3323,42 @@
       "220052",
       "220564",
       "221161"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "루프 사우나 강남1",
+    "region": "서울 강남구",
+    "category": "생활/문화",
+    "url": "https://map.naver.com/p/entry/place/2014548423",
+    "sid": "2014548423",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797332962000,
+        "lastUpdateTime": 1797332966000,
+        "useTime": 1797332966000,
+        "order": 65535
+      },
+      {
+        "folder": "강남역",
+        "creationTime": 1797332962000,
+        "lastUpdateTime": 1797332966000,
+        "useTime": 1797332966000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 강남구 테헤란로20길 34",
+    "px": 127.0349541,
+    "py": 37.4974849,
+    "type": "place",
+    "mcid": "LIFE_CULTURE",
+    "rcode": "09680101",
+    "cidPath": [
+      "223267",
+      "223269",
+      "223299"
     ],
     "available": true,
     "isIndoor": true
@@ -15046,7 +15082,7 @@
     "isIndoor": true
   },
   {
-    "name": "케이브 료칸 호텔 바이 아늑 성신여대점",
+    "name": "케이브 료칸 호텔 by 아늑 성신여대",
     "region": "서울 성북구",
     "category": "숙박",
     "url": "https://map.naver.com/p/entry/place/2053893267",

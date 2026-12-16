@@ -1,6 +1,6 @@
 # 저장 장소
 
-중복 제거 후 682곳
+중복 제거 후 683곳
 
 - [지소림 한옥스테이](https://map.naver.com/p/entry/place/1178766796) · 강원 강릉시 정동등명길 21 · 숙박 · ㅇㅈ
 - [델피노 더엠브로시아](https://map.naver.com/p/entry/place/1738635586) · 강원 고성군 미시령옛길 1153 · 카페 · ㅇㅈ
@@ -95,7 +95,7 @@
 - [따봉시래기 봉명점 본점](https://map.naver.com/p/entry/place/35957540) · 대전 유성구 계룡로113번길 75 · 음식점 · ㅇㅈ
 - [마인네하우스](https://map.naver.com/p/entry/place/13504446) · 대전 유성구 대학로145번길 25 · 음식점 · ㅇㅈ
 - [아늑 료칸 호텔 대전 유성점](https://map.naver.com/p/entry/place/2047313680) · 대전 유성구 계룡로74번길 13-1 · 숙박 · ㅇㅈ
-- [아늑호텔 앤 스파 대전유성점](https://map.naver.com/p/entry/place/2028786037) · 대전 유성구 장대로 16-18 · 숙박 · ㅇㅈ
+- [아늑 호텔 앤드 스파 대전 유성](https://map.naver.com/p/entry/place/2028786037) · 대전 유성구 장대로 16-18 · 숙박 · ㅇㅈ
 - [에이트](https://map.naver.com/p/entry/place/1165444233) · 대전 유성구 한밭대로 458 · 카페 · ㅇㅈ
 - [온천칼국수](https://map.naver.com/p/entry/place/20970380) · 대전 유성구 온천북로 61 · 음식점 · ㅇㅈ
 - [이관복 명장 냉면](https://map.naver.com/p/entry/place/1469902625) · 대전 유성구 온천동로65번길 51 · 음식점 · ㅇㅈ
@@ -129,6 +129,7 @@
 - [땀땀](https://map.naver.com/p/entry/place/1298530125) · 서울 강남구 강남대로98길 12-5 · 음식점 · 강남역
 - [라브리크 서울](https://map.naver.com/p/entry/place/1498934506) · 서울 강남구 봉은사로18길 66 · 음식점 · ㅇㅈ, 강남역
 - [레자미오네뜨](https://map.naver.com/p/entry/place/1643374390) · 서울 강남구 학동로5길 5 · 카페 · ㅇㅈ
+- [루프 사우나 강남1](https://map.naver.com/p/entry/place/2014548423) · 서울 강남구 테헤란로20길 34 · 생활/문화 · ㅇㅈ, 강남역
 - [만화카페도도 강남역점](https://map.naver.com/p/entry/place/2022196014) · 서울 강남구 강남대로94길 18 · 여가 · 강남역
 - [맷카페](https://map.naver.com/p/entry/place/1896940114) · 서울 강남구 학동로50길 42 · 카페 · ㅇㅈ, 강남역
 - [메리가든 강남점](https://map.naver.com/p/entry/place/1601317880) · 서울 강남구 봉은사로 113 · 음식점 · ㅇㅈ, 강남역
@@ -526,7 +527,7 @@
 - [플르서라구뜨](https://map.naver.com/p/entry/place/1133107813) · 서울 성동구 서울숲2길 16-8 · 음식점 · ㅇㅈ
 - [소요재](https://map.naver.com/p/entry/place/2022705908) · 서울 성북구 동소문로 37 · 카페 · ㅇㅈ
 - [전통만두국이상조](https://map.naver.com/p/entry/place/33876124) · 서울 성북구 고려대로8길 67 · 음식점 · ㅇㅈ
-- [케이브 료칸 호텔 바이 아늑 성신여대점](https://map.naver.com/p/entry/place/2053893267) · 서울 성북구 아리랑로2길 18 · 숙박 · ㅇㅈ
+- [케이브 료칸 호텔 by 아늑 성신여대](https://map.naver.com/p/entry/place/2053893267) · 서울 성북구 아리랑로2길 18 · 숙박 · ㅇㅈ
 - [푸에블로](https://map.naver.com/p/entry/place/1908412987) · 서울 성북구 고려대로6길 80 · 카페 · ㅇㅈ
 - [그래픽 바이 대신](https://map.naver.com/p/entry/place/1706923553) · 서울 송파구 위례순환로 387 · 교육 · ㅇㅈ
 - [노티드 잠실롯데월드몰점](https://map.naver.com/p/entry/place/1278544659) · 서울 송파구 올림픽로 300 · 카페 · ㅇㅈ
