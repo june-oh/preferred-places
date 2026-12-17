@@ -7866,36 +7866,6 @@
     "isIndoor": true
   },
   {
-    "name": "만화카페 카툰플러스",
-    "region": "서울 마포구",
-    "category": "여가",
-    "url": "https://map.naver.com/p/entry/place/1709158833",
-    "sid": "1709158833",
-    "sources": [
-      {
-        "folder": "ㅇㅈ",
-        "creationTime": 1790348590000,
-        "lastUpdateTime": 1790348590000,
-        "useTime": 1790348590000,
-        "order": 65535
-      }
-    ],
-    "address": "서울 마포구 양화로16길 29",
-    "px": 126.9211864,
-    "py": 37.5531991,
-    "type": "place",
-    "mcid": "ENTERTAINMENT",
-    "rcode": "09440120",
-    "cidPath": [
-      "221986",
-      "221989",
-      "222043",
-      "1000227"
-    ],
-    "available": true,
-    "isIndoor": true
-  },
-  {
     "name": "망깍지",
     "region": "서울 마포구",
     "category": "카페",
@@ -10298,6 +10268,36 @@
     "isIndoor": true
   },
   {
+    "name": "카툰플러스 홍대점",
+    "region": "서울 마포구",
+    "category": "여가",
+    "url": "https://map.naver.com/p/entry/place/1709158833",
+    "sid": "1709158833",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1790348590000,
+        "lastUpdateTime": 1790348590000,
+        "useTime": 1790348590000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 마포구 양화로16길 29",
+    "px": 126.9211864,
+    "py": 37.5531991,
+    "type": "place",
+    "mcid": "ENTERTAINMENT",
+    "rcode": "09440120",
+    "cidPath": [
+      "221986",
+      "221989",
+      "222043",
+      "1000227"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "카페 공명 망원책빵",
     "region": "서울 마포구",
     "category": "카페",
@@ -11831,7 +11831,7 @@
     "isIndoor": true
   },
   {
-    "name": "정정",
+    "name": "정정 공덕점",
     "region": "서울 마포구 대흥동",
     "category": "음식점",
     "url": "https://map.naver.com/p/entry/place/1715333409",
@@ -15846,7 +15846,7 @@
     "isIndoor": true
   },
   {
-    "name": "스테이 패스포트 익스프레스 스파 당산점",
+    "name": "스테이 패스포트 익스프레스 스파 당산",
     "region": "서울 영등포구",
     "category": "숙박",
     "url": "https://map.naver.com/p/entry/place/1188442592",

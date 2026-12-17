@@ -287,7 +287,6 @@
 - [마포양지설렁탕](https://map.naver.com/p/entry/place/37365482) · 서울 마포구 새창로 6 · 음식점 · ㅇㅈ
 - [만월다방 시네마](https://map.naver.com/p/entry/place/2082860637) · 서울 마포구 와우산로 76 · 카페 · ㅇㅈ
 - [만월다방 한강점](https://map.naver.com/p/entry/place/2046381834) · 서울 마포구 토정로 130 · 카페 · ㅇㅈ
-- [만화카페 카툰플러스](https://map.naver.com/p/entry/place/1709158833) · 서울 마포구 양화로16길 29 · 여가 · ㅇㅈ
 - [망깍지](https://map.naver.com/p/entry/place/2071447623) · 서울 마포구 망원로 67 · 카페 · ㅇㅈ
 - [맥코이 연남본점](https://map.naver.com/p/entry/place/1567157005) · 서울 마포구 성미산로 147 · 카페 · ㅇㅈ
 - [머씨커피](https://map.naver.com/p/entry/place/1519042097) · 서울 마포구 양화로8길 32-10 · 카페 · ㅇㅈ
@@ -369,6 +368,7 @@
 - [카미야](https://map.naver.com/p/entry/place/19535343) · 서울 마포구 와우산로21길 28-6 · 음식점 · ㅇㅈ
 - [카밀드](https://map.naver.com/p/entry/place/1077748184) · 서울 마포구 광성로 42-1 1층 · 음식점 · ㅇㅈ
 - [카에식탁](https://map.naver.com/p/entry/place/1881151122) · 서울 마포구 연희로1길 46 · 음식점 · ㅇㅈ
+- [카툰플러스 홍대점](https://map.naver.com/p/entry/place/1709158833) · 서울 마포구 양화로16길 29 · 여가 · ㅇㅈ
 - [카페 공명 망원책빵](https://map.naver.com/p/entry/place/1735439216) · 서울 마포구 월드컵로13길 22-3 · 카페 · ㅇㅈ
 - [카페 공명 홍대점](https://map.naver.com/p/entry/place/1403773455) · 서울 마포구 와우산로17길 11-8 · 카페 · ㅇㅈ
 - [카페 살리다](https://map.naver.com/p/entry/place/1085550822) · 서울 마포구 신촌로12다길 8 · 카페 · ㅇㅈ
@@ -421,7 +421,7 @@
 - [순이네바지락칼국수](https://map.naver.com/p/entry/place/20929090) · 서울 마포구 대흥동 37-14 · 음식점 · ㅇㅈ
 - [요수정](https://map.naver.com/p/entry/place/33359571) · 서울 마포구 대흥동 248-9 상가 2층 요수정 · 음식점 · ㅇㅈ
 - [정든그릇 본점](https://map.naver.com/p/entry/place/1288392698) · 서울 마포구 대흥동 325-13 1층 101호 · 음식점 · ㅇㅈ
-- [정정](https://map.naver.com/p/entry/place/1715333409) · 서울 마포구 대흥동 466-5 · 음식점 · ㅇㅈ
+- [정정 공덕점](https://map.naver.com/p/entry/place/1715333409) · 서울 마포구 대흥동 466-5 · 음식점 · ㅇㅈ
 - [불이아 홍대본점](https://map.naver.com/p/entry/place/11679294) · 서울 마포구 동교동 161-14 · 음식점 · ㅇㅈ
 - [비포블루밍](https://map.naver.com/p/entry/place/1958246365) · 서울 마포구 동교동 148-9 3층 · 카페 · ㅇㅈ
 - [중화복춘](https://map.naver.com/p/entry/place/38301272) · 서울 마포구 동교동 152-11 101호 · 음식점 · ㅇㅈ
@@ -553,7 +553,7 @@
 - [마사비스 더현대서울 팝업](https://map.naver.com/p/entry/place/1796129798) · 서울 영등포구 여의대로 108 · 카페 · ㅇㅈ
 - [비틀스타코 현대백화점 더현대 서울](https://map.naver.com/p/entry/place/2142954588) · 서울 영등포구 여의대로 108 · 음식점 · ㅇㅈ
 - [솔솥 여의도점](https://map.naver.com/p/entry/place/1022336274) · 서울 영등포구 여의대로 66 · 음식점 · ㅇㅈ
-- [스테이 패스포트 익스프레스 스파 당산점](https://map.naver.com/p/entry/place/1188442592) · 서울 영등포구 양평로 92-1 · 숙박 · ㅇㅈ
+- [스테이 패스포트 익스프레스 스파 당산](https://map.naver.com/p/entry/place/1188442592) · 서울 영등포구 양평로 92-1 · 숙박 · ㅇㅈ
 - [아루히](https://map.naver.com/p/entry/place/1251024640) · 서울 영등포구 여의나루로 42 · 음식점 · ㅇㅈ
 - [아루히 니와](https://map.naver.com/p/entry/place/1675324155) · 서울 영등포구 여의나루로 42 · 음식점 · ㅇㅈ
 - [아오리의행방불명 여의도점](https://map.naver.com/p/entry/place/1630008325) · 서울 영등포구 여의대방로67길 22 · 음식점 · ㅇㅈ
