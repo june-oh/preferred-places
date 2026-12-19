@@ -174,6 +174,36 @@
     "isIndoor": true
   },
   {
+    "name": "남경막국수 본점",
+    "region": "강원 속초시",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1693104612",
+    "sid": "1693104612",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667029000,
+        "lastUpdateTime": 1797667029000,
+        "useTime": 1797667029000,
+        "order": 65535
+      }
+    ],
+    "address": "강원 속초시 대포항희망길 47",
+    "px": 128.6064127,
+    "py": 38.1728444,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "01210110",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220064",
+      "220656"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "켄싱턴호텔 설악",
     "region": "강원 속초시",
     "category": "숙박",
@@ -373,6 +403,35 @@
       "220037",
       "220064",
       "220656"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "더스테이힐링파크",
+    "region": "경기 가평군",
+    "category": "숙박",
+    "url": "https://map.naver.com/p/entry/place/38477833",
+    "sid": "38477833",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797588482000,
+        "lastUpdateTime": 1797588483000,
+        "useTime": 1797588483000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 가평군 한서로268번길 157",
+    "px": 127.5243652,
+    "py": 37.6617742,
+    "type": "place",
+    "mcid": "ACCOMMODATION",
+    "rcode": "0282031027",
+    "cidPath": [
+      "221941",
+      "221943",
+      "221963"
     ],
     "available": true,
     "isIndoor": true
@@ -1396,6 +1455,35 @@
     "isIndoor": true
   },
   {
+    "name": "미리내힐빙클럽",
+    "region": "경기 양평군",
+    "category": "생활/문화",
+    "url": "https://map.naver.com/p/entry/place/37182984",
+    "sid": "37182984",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797588025000,
+        "lastUpdateTime": 1797588025000,
+        "useTime": 1797588025000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 월산저수지길 21",
+    "px": 127.6493785,
+    "py": 37.4812253,
+    "type": "place",
+    "mcid": "LIFE_CULTURE",
+    "rcode": "0283039523",
+    "cidPath": [
+      "223267",
+      "223269",
+      "223300"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "사각하늘",
     "region": "경기 양평군",
     "category": "음식점",
@@ -1716,6 +1804,35 @@
     "isIndoor": true
   },
   {
+    "name": "로만바스",
+    "region": "경기 용인시 처인구",
+    "category": "생활/문화",
+    "url": "https://map.naver.com/p/entry/place/31510549",
+    "sid": "31510549",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797590712000,
+        "lastUpdateTime": 1797590713000,
+        "useTime": 1797590713000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 용인시 처인구 지삼로 470-3",
+    "px": 127.1570396,
+    "py": 37.2331163,
+    "type": "place",
+    "mcid": "LIFE_CULTURE",
+    "rcode": "02461103",
+    "cidPath": [
+      "223267",
+      "223269",
+      "223300"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "묵리459",
     "region": "경기 용인시 처인구",
     "category": "카페",
@@ -1769,6 +1886,36 @@
       "221941",
       "221942",
       "222293"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "이천 테르메덴",
+    "region": "경기 이천시",
+    "category": "여행",
+    "url": "https://map.naver.com/p/entry/place/11701945",
+    "sid": "11701945",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797588775000,
+        "lastUpdateTime": 1797588775000,
+        "useTime": 1797588775000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 이천시 사실로 984",
+    "px": 127.4460406,
+    "py": 37.1950683,
+    "type": "place",
+    "mcid": "TRAVEL",
+    "rcode": "0250036029",
+    "cidPath": [
+      "222117",
+      "222121",
+      "222160",
+      "232110"
     ],
     "available": true,
     "isIndoor": true
@@ -1945,6 +2092,36 @@
       "221941",
       "221943",
       "221965"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "주렁주렁 동물원 동탄점",
+    "region": "경기 화성시 동탄구",
+    "category": "여행",
+    "url": "https://map.naver.com/p/entry/place/1487924989",
+    "sid": "1487924989",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797590476000,
+        "lastUpdateTime": 1797590476000,
+        "useTime": 1797590476000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 화성시 동탄구 동탄대로5길 21",
+    "px": 127.1051005,
+    "py": 37.1665187,
+    "type": "place",
+    "mcid": "TRAVEL",
+    "rcode": "02597112",
+    "cidPath": [
+      "222117",
+      "222120",
+      "222148",
+      "1006511"
     ],
     "available": true,
     "isIndoor": true
@@ -2745,6 +2922,65 @@
     "isIndoor": false
   },
   {
+    "name": "바닷마을과자점",
+    "region": "부산 수영구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1758898685",
+    "sid": "1758898685",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667080000,
+        "lastUpdateTime": 1797667081000,
+        "useTime": 1797667081000,
+        "order": 65535
+      }
+    ],
+    "address": "부산 수영구 광남로48번길 43",
+    "px": 129.1141143,
+    "py": 35.1460407,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "08500105",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "서가돼지국밥",
+    "region": "부산 해운대구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/2055052131",
+    "sid": "2055052131",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667107000,
+        "lastUpdateTime": 1797667107000,
+        "useTime": 1797667107000,
+        "order": 65535
+      }
+    ],
+    "address": "부산 해운대구 대천로106번길 7",
+    "px": 129.1743447,
+    "py": 35.1745793,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "08350107",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220061",
+      "220623"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "The november 라운지 강남역KG타워점",
     "region": "서울 강남구",
     "category": "카페",
@@ -2931,6 +3167,43 @@
     "isIndoor": true
   },
   {
+    "name": "곰탕LAB",
+    "region": "서울 강남구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1376511832",
+    "sid": "1376511832",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667179000,
+        "lastUpdateTime": 1797667180000,
+        "useTime": 1797667180000,
+        "order": 65535
+      },
+      {
+        "folder": "강남역",
+        "creationTime": 1797667179000,
+        "lastUpdateTime": 1797667180000,
+        "useTime": 1797667180000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 강남구 테헤란로 517",
+    "px": 127.0599466,
+    "py": 37.5084944,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09680105",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220069",
+      "220696"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "구테로이테 본점",
     "region": "서울 강남구",
     "category": "카페",
@@ -3065,6 +3338,42 @@
     "isIndoor": true
   },
   {
+    "name": "노뜨르",
+    "region": "서울 강남구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/2078649255",
+    "sid": "2078649255",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667122000,
+        "lastUpdateTime": 1797667122000,
+        "useTime": 1797667122000,
+        "order": 65535
+      },
+      {
+        "folder": "강남역",
+        "creationTime": 1797667122000,
+        "lastUpdateTime": 1797667122000,
+        "useTime": 1797667122000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 강남구 선릉로155길 13",
+    "px": 127.0385888,
+    "py": 37.5253306,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09680107",
+    "cidPath": [
+      "220036",
+      "220044",
+      "220129"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "논현문화마루도서관",
     "region": "서울 강남구",
     "category": "교육",
@@ -3105,6 +3414,43 @@
       "hours": "성인 자료실 화–금 09:00–22:00, 토·일 09:00–18:00. 어린이 자료실 화–일 09:00–18:00.",
       "source": "https://library.gangnam.go.kr/nmmlib/41489/contents.do"
     }
+  },
+  {
+    "name": "논현손칼국수",
+    "region": "서울 강남구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/33238438",
+    "sid": "33238438",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666987000,
+        "lastUpdateTime": 1797666988000,
+        "useTime": 1797666988000,
+        "order": 65535
+      },
+      {
+        "folder": "강남역",
+        "creationTime": 1797666987000,
+        "lastUpdateTime": 1797666988000,
+        "useTime": 1797666988000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 강남구 논현로111길 16",
+    "px": 127.0322367,
+    "py": 37.5076062,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09680108",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220073",
+      "220712"
+    ],
+    "available": true,
+    "isIndoor": true
   },
   {
     "name": "뉴만두집",
@@ -3167,6 +3513,64 @@
       "220036",
       "220052",
       "220563"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "더프리마스파",
+    "region": "서울 강남구",
+    "category": "생활/문화",
+    "url": "https://map.naver.com/p/entry/place/1432696933",
+    "sid": "1432696933",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797588123000,
+        "lastUpdateTime": 1797588124000,
+        "useTime": 1797588124000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 강남구 도산대로102길 10",
+    "px": 127.0529789,
+    "py": 37.523927,
+    "type": "place",
+    "mcid": "LIFE_CULTURE",
+    "rcode": "09680104",
+    "cidPath": [
+      "223267",
+      "223269",
+      "223299"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "도미인 서울 강남",
+    "region": "서울 강남구",
+    "category": "숙박",
+    "url": "https://map.naver.com/p/entry/place/578893981",
+    "sid": "578893981",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797588075000,
+        "lastUpdateTime": 1797588076000,
+        "useTime": 1797588076000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 강남구 봉은사로 134",
+    "px": 127.0294946,
+    "py": 37.50563,
+    "type": "place",
+    "mcid": "ACCOMMODATION",
+    "rcode": "09680101",
+    "cidPath": [
+      "221941",
+      "221942",
+      "100152"
     ],
     "available": true,
     "isIndoor": true
@@ -3496,6 +3900,42 @@
     "isIndoor": true
   },
   {
+    "name": "면서울",
+    "region": "서울 강남구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1881172296",
+    "sid": "1881172296",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667166000,
+        "lastUpdateTime": 1797667167000,
+        "useTime": 1797667167000,
+        "order": 65535
+      },
+      {
+        "folder": "강남역",
+        "creationTime": 1797667166000,
+        "lastUpdateTime": 1797667167000,
+        "useTime": 1797667167000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 강남구 선릉로 805",
+    "px": 127.0390649,
+    "py": 37.5241152,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09680107",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220053"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "무월식탁",
     "region": "서울 강남구",
     "category": "음식점",
@@ -3520,6 +3960,36 @@
       "220036",
       "220037",
       "220053"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "미미면가 가로수길점",
+    "region": "서울 강남구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/21693586",
+    "sid": "21693586",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667693000,
+        "lastUpdateTime": 1797667694000,
+        "useTime": 1797667694000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 강남구 강남대로160길 29",
+    "px": 127.0211102,
+    "py": 37.5200428,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09680107",
+    "cidPath": [
+      "220036",
+      "220038",
+      "220081",
+      "220804"
     ],
     "available": true,
     "isIndoor": true
@@ -3754,6 +4224,42 @@
     "isIndoor": false
   },
   {
+    "name": "부베트",
+    "region": "서울 강남구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1790431579",
+    "sid": "1790431579",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666738000,
+        "lastUpdateTime": 1797666739000,
+        "useTime": 1797666739000,
+        "order": 65535
+      },
+      {
+        "folder": "강남역",
+        "creationTime": 1797666738000,
+        "lastUpdateTime": 1797666739000,
+        "useTime": 1797666739000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 강남구 논현로 854",
+    "px": 127.0288584,
+    "py": 37.5248979,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09680107",
+    "cidPath": [
+      "220036",
+      "220044",
+      "220129"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "북앤레스트",
     "region": "서울 강남구",
     "category": "카페",
@@ -3813,6 +4319,42 @@
     "isIndoor": true
   },
   {
+    "name": "산월수제비",
+    "region": "서울 강남구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/11885058",
+    "sid": "11885058",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666968000,
+        "lastUpdateTime": 1797666969000,
+        "useTime": 1797666969000,
+        "order": 65535
+      },
+      {
+        "folder": "강남역",
+        "creationTime": 1797666968000,
+        "lastUpdateTime": 1797666969000,
+        "useTime": 1797666969000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 강남구 삼성로 212-2",
+    "px": 127.063733,
+    "py": 37.495325,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09680106",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220053"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "상무초밥 신논현 강남점",
     "region": "서울 강남구",
     "category": "음식점",
@@ -3838,6 +4380,36 @@
       "220038",
       "220089",
       "1001429"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "소바쥬",
+    "region": "서울 강남구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1521412149",
+    "sid": "1521412149",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666529000,
+        "lastUpdateTime": 1797666529000,
+        "useTime": 1797666529000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 강남구 강남대로152길 65",
+    "px": 127.024333,
+    "py": 37.5189623,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09680107",
+    "cidPath": [
+      "220036",
+      "220038",
+      "220081",
+      "220804"
     ],
     "available": true,
     "isIndoor": true
@@ -4093,6 +4665,36 @@
     "isIndoor": true
   },
   {
+    "name": "시추안하우스 삼성점",
+    "region": "서울 강남구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/13179957",
+    "sid": "13179957",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666723000,
+        "lastUpdateTime": 1797666724000,
+        "useTime": 1797666724000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 강남구 테헤란로87길 29",
+    "px": 127.0581771,
+    "py": 37.5095978,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09680105",
+    "cidPath": [
+      "220036",
+      "220039",
+      "220091",
+      "220861"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "썸띵어바웃커피",
     "region": "서울 강남구",
     "category": "카페",
@@ -4293,6 +4895,43 @@
     "isIndoor": true
   },
   {
+    "name": "중화요리 남경",
+    "region": "서울 강남구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1886933849",
+    "sid": "1886933849",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667917000,
+        "lastUpdateTime": 1797667917000,
+        "useTime": 1797667917000,
+        "order": 65535
+      },
+      {
+        "folder": "강남역",
+        "creationTime": 1797667917000,
+        "lastUpdateTime": 1797667917000,
+        "useTime": 1797667917000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 강남구 논현로64길 22",
+    "px": 127.0422731,
+    "py": 37.493567,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09680101",
+    "cidPath": [
+      "220036",
+      "220039",
+      "220091",
+      "220861"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "진남관",
     "region": "서울 강남구",
     "category": "음식점",
@@ -4354,6 +4993,43 @@
       "220037",
       "220063",
       "220645"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "진성칼국수보쌈",
+    "region": "서울 강남구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/2082194925",
+    "sid": "2082194925",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667954000,
+        "lastUpdateTime": 1797667954000,
+        "useTime": 1797667954000,
+        "order": 65535
+      },
+      {
+        "folder": "강남역",
+        "creationTime": 1797667954000,
+        "lastUpdateTime": 1797667954000,
+        "useTime": 1797667954000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 강남구 삼성로133길 3",
+    "px": 127.0492254,
+    "py": 37.5196472,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09680104",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220073",
+      "220712"
     ],
     "available": true,
     "isIndoor": true
@@ -4648,10 +5324,17 @@
     "sid": "1010110129",
     "sources": [
       {
+        "folder": "ㅇㅈ",
+        "creationTime": 1794969181000,
+        "lastUpdateTime": 1797667740000,
+        "useTime": 1797667740000,
+        "order": 65535
+      },
+      {
         "folder": "강남역",
         "creationTime": 1794969181000,
-        "lastUpdateTime": 1794969181000,
-        "useTime": 1794969181000,
+        "lastUpdateTime": 1797667740000,
+        "useTime": 1797667740000,
         "order": 65535
       }
     ],
@@ -6155,7 +6838,7 @@
     "isIndoor": true
   },
   {
-    "name": "스테이 패스포트 도쿄 료칸 서울사당",
+    "name": "스테이 패스포트 도쿄 료칸 서울 사당",
     "region": "서울 관악구",
     "category": "숙박",
     "url": "https://map.naver.com/p/entry/place/2019482066",
@@ -7630,6 +8313,35 @@
     "isIndoor": true
   },
   {
+    "name": "런포트 마포",
+    "region": "서울 마포구",
+    "category": "여가",
+    "url": "https://map.naver.com/p/entry/place/2095443486",
+    "sid": "2095443486",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797588424000,
+        "lastUpdateTime": 1797588424000,
+        "useTime": 1797588424000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 마포구 토정로 282",
+    "px": 126.9407616,
+    "py": 37.5415642,
+    "type": "place",
+    "mcid": "ENTERTAINMENT",
+    "rcode": "09440105",
+    "cidPath": [
+      "221986",
+      "221987",
+      "221993"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "레끌라",
     "region": "서울 마포구",
     "category": "카페",
@@ -8131,6 +8843,35 @@
     "isIndoor": true
   },
   {
+    "name": "미필담",
+    "region": "서울 마포구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1006791410",
+    "sid": "1006791410",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667153000,
+        "lastUpdateTime": 1797667153000,
+        "useTime": 1797667153000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 마포구 성지3길 22",
+    "px": 126.9142537,
+    "py": 37.5466435,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09440122",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220053"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "바이앤드커피",
     "region": "서울 마포구",
     "category": "카페",
@@ -8185,6 +8926,35 @@
       "220038",
       "220087",
       "220844"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "버터앤쉘터 연남점",
+    "region": "서울 마포구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1518148646",
+    "sid": "1518148646",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797600441000,
+        "lastUpdateTime": 1797600441000,
+        "useTime": 1797600441000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 마포구 성미산로 170",
+    "px": 126.9245885,
+    "py": 37.5641718,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "09440124",
+    "cidPath": [
+      "220036",
+      "220052",
+      "1006454"
     ],
     "available": true,
     "isIndoor": true
@@ -8603,6 +9373,36 @@
       "220052",
       "1006039",
       "1006040"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "산동만두",
+    "region": "서울 마포구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/13477593",
+    "sid": "13477593",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797601073000,
+        "lastUpdateTime": 1797601073000,
+        "useTime": 1797601073000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 마포구 도화길 22-10",
+    "px": 126.9485369,
+    "py": 37.540027,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09440104",
+    "cidPath": [
+      "220036",
+      "220039",
+      "220091",
+      "220861"
     ],
     "available": true,
     "isIndoor": true
@@ -11266,6 +12066,65 @@
     "isIndoor": true
   },
   {
+    "name": "플로어 망원",
+    "region": "서울 마포구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/2073739457",
+    "sid": "2073739457",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666916000,
+        "lastUpdateTime": 1797666916000,
+        "useTime": 1797666916000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 마포구 월드컵로 165-4",
+    "px": 126.9040296,
+    "py": 37.5622852,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "09440123",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "피자네버슬립스 합정상수점",
+    "region": "서울 마포구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1554706925",
+    "sid": "1554706925",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797668079000,
+        "lastUpdateTime": 1797668079000,
+        "useTime": 1797668079000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 마포구 양화로6길 73",
+    "px": 126.9182982,
+    "py": 37.5486179,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09440120",
+    "cidPath": [
+      "220036",
+      "220044",
+      "220136",
+      "220944"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "필담",
     "region": "서울 마포구",
     "category": "카페",
@@ -11379,6 +12238,36 @@
       "220038",
       "220087",
       "220844"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "합정 미삼",
+    "region": "서울 마포구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1241375855",
+    "sid": "1241375855",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666692000,
+        "lastUpdateTime": 1797666693000,
+        "useTime": 1797666693000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 마포구 포은로 11",
+    "px": 126.9092937,
+    "py": 37.5492373,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09440122",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220075",
+      "220733"
     ],
     "available": true,
     "isIndoor": true
@@ -12690,6 +13579,35 @@
     "isIndoor": true
   },
   {
+    "name": "미스터서왕만두",
+    "region": "서울 서대문구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/36670196",
+    "sid": "36670196",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797600803000,
+        "lastUpdateTime": 1797600804000,
+        "useTime": 1797600804000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 서대문구 신촌역로 16",
+    "px": 126.943344,
+    "py": 37.5581397,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09410112",
+    "cidPath": [
+      "220036",
+      "220048",
+      "220189"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "비플러스",
     "region": "서울 서대문구",
     "category": "카페",
@@ -12773,6 +13691,35 @@
       "220038",
       "220086",
       "220838"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "숲속한방랜드",
+    "region": "서울 서대문구",
+    "category": "생활/문화",
+    "url": "https://map.naver.com/p/entry/place/11718253",
+    "sid": "11718253",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797588443000,
+        "lastUpdateTime": 1797588444000,
+        "useTime": 1797588444000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 서대문구 봉원사길 75-7",
+    "px": 126.945587,
+    "py": 37.5702256,
+    "type": "place",
+    "mcid": "LIFE_CULTURE",
+    "rcode": "09410115",
+    "cidPath": [
+      "223267",
+      "223269",
+      "223300"
     ],
     "available": true,
     "isIndoor": true
@@ -13009,6 +13956,36 @@
     ],
     "available": true,
     "isIndoor": false
+  },
+  {
+    "name": "파파노다이닝",
+    "region": "서울 서대문구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/36509239",
+    "sid": "36509239",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667632000,
+        "lastUpdateTime": 1797667632000,
+        "useTime": 1797667632000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 서대문구 이화여대길 88-14",
+    "px": 126.9441291,
+    "py": 37.5594385,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09410112",
+    "cidPath": [
+      "220036",
+      "220038",
+      "220081",
+      "220804"
+    ],
+    "available": true,
+    "isIndoor": true
   },
   {
     "name": "포크엔핑거스",
@@ -13432,6 +14409,35 @@
     "isIndoor": true
   },
   {
+    "name": "더호감",
+    "region": "서울 서초구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1642418585",
+    "sid": "1642418585",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797668261000,
+        "lastUpdateTime": 1797668261000,
+        "useTime": 1797668261000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 서초구 바우뫼로33길 7-12",
+    "px": 127.0370574,
+    "py": 37.4777996,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09650102",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220053"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "디어밀",
     "region": "서울 서초구",
     "category": "음식점",
@@ -13845,6 +14851,43 @@
       "220052",
       "220565",
       "221177"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "스바루",
+    "region": "서울 서초구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1106627412",
+    "sid": "1106627412",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667717000,
+        "lastUpdateTime": 1797667717000,
+        "useTime": 1797667717000,
+        "order": 65535
+      },
+      {
+        "folder": "강남역",
+        "creationTime": 1797667717000,
+        "lastUpdateTime": 1797667717000,
+        "useTime": 1797667717000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 서초구 방배중앙로21길 7",
+    "px": 126.9861405,
+    "py": 37.4924211,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09650101",
+    "cidPath": [
+      "220036",
+      "220038",
+      "220086",
+      "220838"
     ],
     "available": true,
     "isIndoor": true
@@ -14614,6 +15657,63 @@
     "isIndoor": true
   },
   {
+    "name": "하이디하우스",
+    "region": "서울 서초구",
+    "category": "여가",
+    "url": "https://map.naver.com/p/entry/place/1170565820",
+    "sid": "1170565820",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797588297000,
+        "lastUpdateTime": 1797588297000,
+        "useTime": 1797588297000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 서초구 성촌4길 11",
+    "px": 127.0218022,
+    "py": 37.4670041,
+    "type": "place",
+    "mcid": "ENTERTAINMENT",
+    "rcode": "09650103",
+    "cidPath": [
+      "221986",
+      "221987",
+      "222023"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "ChatGPT 닷생본부",
+    "region": "서울 성동구",
+    "category": "기타",
+    "url": "https://map.naver.com/p/entry/place/3035218383",
+    "sid": "3035218383",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797589836000,
+        "lastUpdateTime": 1797589836000,
+        "useTime": 1797589836000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 연무장5길 20",
+    "px": 127.0534542,
+    "py": 37.5448952,
+    "type": "place",
+    "mcid": "ETC",
+    "rcode": "09200115",
+    "cidPath": [
+      "1006683",
+      "1006684"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "T 팩토리 성수",
     "region": "서울 성동구",
     "category": "생활/문화",
@@ -14672,6 +15772,241 @@
     "isIndoor": true
   },
   {
+    "name": "고로고로 성수",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1838211811",
+    "sid": "1838211811",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666311000,
+        "lastUpdateTime": 1797666311000,
+        "useTime": 1797666311000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 아차산로13길 16",
+    "px": 127.0613559,
+    "py": 37.5447859,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220038",
+      "220081",
+      "220804"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "고우성수",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1416420416",
+    "sid": "1416420416",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667477000,
+        "lastUpdateTime": 1797667477000,
+        "useTime": 1797667477000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 연무장길 9-1",
+    "px": 127.0507245,
+    "py": 37.5439318,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220053"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "규카츠정 성수점",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1446879076",
+    "sid": "1446879076",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666371000,
+        "lastUpdateTime": 1797666371000,
+        "useTime": 1797666371000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 아차산로 96",
+    "px": 127.054961,
+    "py": 37.5445818,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220038",
+      "220081",
+      "1006018"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "금금 성수점",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1818902068",
+    "sid": "1818902068",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667516000,
+        "lastUpdateTime": 1797667516000,
+        "useTime": 1797667516000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 성수이로12길 11",
+    "px": 127.0566502,
+    "py": 37.5397955,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220053"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "능동미나리 성수지점",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1594044291",
+    "sid": "1594044291",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666592000,
+        "lastUpdateTime": 1797666592000,
+        "useTime": 1797666592000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 연무장길 42",
+    "px": 127.0539622,
+    "py": 37.5427551,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220053"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "달임막",
+    "region": "서울 성동구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1235013315",
+    "sid": "1235013315",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667285000,
+        "lastUpdateTime": 1797667285000,
+        "useTime": 1797667285000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 연무장길 38-2",
+    "px": 127.0537556,
+    "py": 37.5428147,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220564",
+      "221161"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "대엽 성수",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1502745185",
+    "sid": "1502745185",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667221000,
+        "lastUpdateTime": 1797667221000,
+        "useTime": 1797667221000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 왕십리로2길 36",
+    "px": 127.0485989,
+    "py": 37.5426468,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200114",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220053"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "데이릿 성수",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1658453351",
+    "sid": "1658453351",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666297000,
+        "lastUpdateTime": 1797666297000,
+        "useTime": 1797666297000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 상원1길 39",
+    "px": 127.0469913,
+    "py": 37.5469243,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200114",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220053"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "데이지크 성수 플래그십스토어",
     "region": "서울 성동구",
     "category": "쇼핑",
@@ -14696,6 +16031,185 @@
       "223563",
       "223569",
       "223669"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "도도한면 성수본점",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1207438102",
+    "sid": "1207438102",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667573000,
+        "lastUpdateTime": 1797667573000,
+        "useTime": 1797667573000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 연무장길 41-17",
+    "px": 127.0540527,
+    "py": 37.5433041,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220038",
+      "220086",
+      "220838"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "도믹스",
+    "region": "서울 성동구",
+    "category": "BAR",
+    "url": "https://map.naver.com/p/entry/place/1412858765",
+    "sid": "1412858765",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797668142000,
+        "lastUpdateTime": 1797668143000,
+        "useTime": 1797668143000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 둘레9가길 9",
+    "px": 127.0497969,
+    "py": 37.5367068,
+    "type": "place",
+    "mcid": "BAR",
+    "rcode": "09200114",
+    "cidPath": [
+      "220036",
+      "220051",
+      "220555",
+      "221119"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "디올 성수",
+    "region": "서울 성동구",
+    "category": "쇼핑",
+    "url": "https://map.naver.com/p/entry/place/1289759192",
+    "sid": "1289759192",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666501000,
+        "lastUpdateTime": 1797666501000,
+        "useTime": 1797666501000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 연무장5길 7",
+    "px": 127.0522633,
+    "py": 37.543883,
+    "type": "place",
+    "mcid": "SHOPPING",
+    "rcode": "09200115",
+    "cidPath": [
+      "223563",
+      "223567",
+      "223634",
+      "1003331"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "라무라 성수",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1989241430",
+    "sid": "1989241430",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667790000,
+        "lastUpdateTime": 1797667791000,
+        "useTime": 1797667791000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 성수이로12길 8",
+    "px": 127.0559804,
+    "py": 37.5398091,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220038",
+      "220087",
+      "220844"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "라성보석사우나",
+    "region": "서울 성동구",
+    "category": "생활/문화",
+    "url": "https://map.naver.com/p/entry/place/11820836",
+    "sid": "11820836",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797589068000,
+        "lastUpdateTime": 1797589068000,
+        "useTime": 1797589068000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 성수이로 118",
+    "px": 127.0578214,
+    "py": 37.5452082,
+    "type": "place",
+    "mcid": "LIFE_CULTURE",
+    "rcode": "09200115",
+    "cidPath": [
+      "223267",
+      "223269",
+      "223300"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "로우키 성수점",
+    "region": "서울 성동구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1393890643",
+    "sid": "1393890643",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667505000,
+        "lastUpdateTime": 1797667505000,
+        "useTime": 1797667505000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 연무장3길 6",
+    "px": 127.051585,
+    "py": 37.544222,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220576",
+      "221212"
     ],
     "available": true,
     "isIndoor": true
@@ -14759,6 +16273,96 @@
     "isIndoor": true
   },
   {
+    "name": "말방국밥 성수본점",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1312075789",
+    "sid": "1312075789",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797668134000,
+        "lastUpdateTime": 1797668134000,
+        "useTime": 1797668134000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 광나루로8길 9",
+    "px": 127.0637421,
+    "py": 37.5477617,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220061",
+      "220623"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "맷돌",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1243952614",
+    "sid": "1243952614",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667864000,
+        "lastUpdateTime": 1797667864000,
+        "useTime": 1797667864000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 성덕정길 63",
+    "px": 127.0506934,
+    "py": 37.5380324,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200114",
+    "cidPath": [
+      "220036",
+      "220044",
+      "220132",
+      "220930"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "메이타왕에그타르트스토어 성수본점",
+    "region": "서울 성동구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1783850491",
+    "sid": "1783850491",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666625000,
+        "lastUpdateTime": 1797666626000,
+        "useTime": 1797666626000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 연무장길 43-1",
+    "px": 127.0542012,
+    "py": 37.5428806,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220564",
+      "221161"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "버티샌드위치하우스",
     "region": "서울 성동구",
     "category": "음식점",
@@ -14784,6 +16388,35 @@
       "220044",
       "220137",
       "220994"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "벱",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1465603515",
+    "sid": "1465603515",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667274000,
+        "lastUpdateTime": 1797667275000,
+        "useTime": 1797667275000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 성수일로4가길 2",
+    "px": 127.0540044,
+    "py": 37.542102,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220041",
+      "220103"
     ],
     "available": true,
     "isIndoor": true
@@ -14818,6 +16451,243 @@
     "isIndoor": true
   },
   {
+    "name": "샤론 성수",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/2086079575",
+    "sid": "2086079575",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667203000,
+        "lastUpdateTime": 1797667203000,
+        "useTime": 1797667203000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 왕십리로4길 26-7",
+    "px": 127.0467175,
+    "py": 37.547026,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200114",
+    "cidPath": [
+      "220036",
+      "220048",
+      "220189"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "샤브인서울 성수점",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1584431166",
+    "sid": "1584431166",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667461000,
+        "lastUpdateTime": 1797667462000,
+        "useTime": 1797667462000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 성수일로6길 53",
+    "px": 127.0558185,
+    "py": 37.5440798,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220038",
+      "220083",
+      "220821"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "성수다락",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1241532707",
+    "sid": "1241532707",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666396000,
+        "lastUpdateTime": 1797666397000,
+        "useTime": 1797666397000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 뚝섬로9길 20",
+    "px": 127.0562588,
+    "py": 37.5398955,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220044",
+      "220126"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "성수동대림창고갤러리",
+    "region": "서울 성동구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/37910590",
+    "sid": "37910590",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667543000,
+        "lastUpdateTime": 1797667543000,
+        "useTime": 1797667543000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 성수이로 78",
+    "px": 127.0563952,
+    "py": 37.5417036,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "세스크멘슬",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1057225152",
+    "sid": "1057225152",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797668173000,
+        "lastUpdateTime": 1797668173000,
+        "useTime": 1797668173000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 성수이로14길 7",
+    "px": 127.056438,
+    "py": 37.5410221,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220044",
+      "220126"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "소문난성수감자탕",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/11721256",
+    "sid": "11721256",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666383000,
+        "lastUpdateTime": 1797666383000,
+        "useTime": 1797666383000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 연무장길 45",
+    "px": 127.054387,
+    "py": 37.542837,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220067",
+      "220681"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "소인수서울 성수 본점",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1888739852",
+    "sid": "1888739852",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667066000,
+        "lastUpdateTime": 1797667067000,
+        "useTime": 1797667067000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 왕십리로 136",
+    "px": 127.0445228,
+    "py": 37.5496893,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200114",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220075",
+      "220767",
+      "221540"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "스아게 성수점",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1483157653",
+    "sid": "1483157653",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666332000,
+        "lastUpdateTime": 1797666333000,
+        "useTime": 1797666333000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 왕십리로4길 28-2",
+    "px": 127.0466147,
+    "py": 37.5471329,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200114",
+    "cidPath": [
+      "220036",
+      "220038",
+      "220090",
+      "101208"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "스케줄 성수",
     "region": "서울 성동구",
     "category": "음식점",
@@ -14842,6 +16712,65 @@
       "220036",
       "220044",
       "220126"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "스탠다드브레드 성수",
+    "region": "서울 성동구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1720159258",
+    "sid": "1720159258",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666607000,
+        "lastUpdateTime": 1797666608000,
+        "useTime": 1797666608000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 성수이로18길 37",
+    "px": 127.0612036,
+    "py": 37.5416005,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "식당 오츠",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1864559823",
+    "sid": "1864559823",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666435000,
+        "lastUpdateTime": 1797666436000,
+        "useTime": 1797666436000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 왕십리로10길 21",
+    "px": 127.0469287,
+    "py": 37.5465514,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200114",
+    "cidPath": [
+      "220036",
+      "220038",
+      "220081",
+      "220804"
     ],
     "available": true,
     "isIndoor": true
@@ -14877,6 +16806,35 @@
     "isIndoor": true
   },
   {
+    "name": "어니언 성수",
+    "region": "서울 성동구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/38561949",
+    "sid": "38561949",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666657000,
+        "lastUpdateTime": 1797666658000,
+        "useTime": 1797666658000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 아차산로9길 8",
+    "px": 127.0581051,
+    "py": 37.5446909,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "언라인",
     "region": "서울 성동구",
     "category": "카페",
@@ -14901,6 +16859,189 @@
       "220036",
       "220052",
       "220563"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "오야 성수",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/2028839040",
+    "sid": "2028839040",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667235000,
+        "lastUpdateTime": 1797667236000,
+        "useTime": 1797667236000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 아차산로1길 12",
+    "px": 127.0459448,
+    "py": 37.5490403,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200114",
+    "cidPath": [
+      "220036",
+      "220038",
+      "220081",
+      "220804"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "우시야 성수점",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1906679871",
+    "sid": "1906679871",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667998000,
+        "lastUpdateTime": 1797667998000,
+        "useTime": 1797667998000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 뚝섬로9길 3",
+    "px": 127.0568195,
+    "py": 37.5385975,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220075",
+      "220764",
+      "1005669"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "이북집찹쌀순대",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/2007518802",
+    "sid": "2007518802",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797668158000,
+        "lastUpdateTime": 1797668158000,
+        "useTime": 1797668158000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 성수일로8길 39",
+    "px": 127.0548022,
+    "py": 37.5457827,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220075",
+      "220768",
+      "221546"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "자연도소금빵in 성수",
+    "region": "서울 성동구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1022429915",
+    "sid": "1022429915",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666488000,
+        "lastUpdateTime": 1797666488000,
+        "useTime": 1797666488000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 연무장길 56-1",
+    "px": 127.0555087,
+    "py": 37.542326,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220564",
+      "221161"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "잠수교집 성수 직영점",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1920277706",
+    "sid": "1920277706",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667449000,
+        "lastUpdateTime": 1797667449000,
+        "useTime": 1797667449000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 아차산로 137",
+    "px": 127.059245,
+    "py": 37.5438438,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220075",
+      "220765",
+      "1005530"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "조조칼국수 성수점",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1057264169",
+    "sid": "1057264169",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667382000,
+        "lastUpdateTime": 1797667382000,
+        "useTime": 1797667382000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 성수일로8길 55",
+    "px": 127.0567604,
+    "py": 37.5451733,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220073",
+      "1005887"
     ],
     "available": true,
     "isIndoor": true
@@ -14936,6 +17077,93 @@
     "isIndoor": true
   },
   {
+    "name": "천상가옥",
+    "region": "서울 성동구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1071830988",
+    "sid": "1071830988",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667410000,
+        "lastUpdateTime": 1797667410000,
+        "useTime": 1797667410000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 성수이로14길 14",
+    "px": 127.056862,
+    "py": 37.54166,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "천하제일 솥뚜껑",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1720610031",
+    "sid": "1720610031",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666278000,
+        "lastUpdateTime": 1797666279000,
+        "useTime": 1797666279000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 성수이로7길 27",
+    "px": 127.0537461,
+    "py": 37.5415662,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220053"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "쵸리상경",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1368783268",
+    "sid": "1368783268",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667777000,
+        "lastUpdateTime": 1797667781000,
+        "useTime": 1797667781000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 서울숲4길 18-8",
+    "px": 127.0427003,
+    "py": 37.54705,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200114",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220053"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "커피냅로스터스 성수",
     "region": "서울 성동구",
     "category": "카페",
@@ -14960,6 +17188,65 @@
       "220036",
       "220052",
       "220563"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "코치",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1933103682",
+    "sid": "1933103682",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797668203000,
+        "lastUpdateTime": 1797668203000,
+        "useTime": 1797668203000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 성덕정17길 11",
+    "px": 127.0551985,
+    "py": 37.5382184,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220038",
+      "220088",
+      "220847"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "쿠코",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1351385321",
+    "sid": "1351385321",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797668109000,
+        "lastUpdateTime": 1797668109000,
+        "useTime": 1797668109000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 아차산로11길 12",
+    "px": 127.0597268,
+    "py": 37.5448883,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220044",
+      "220126"
     ],
     "available": true,
     "isIndoor": true
@@ -14994,6 +17281,156 @@
     "isIndoor": true
   },
   {
+    "name": "키키노히호",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1098597671",
+    "sid": "1098597671",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667523000,
+        "lastUpdateTime": 1797667524000,
+        "useTime": 1797667524000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 연무장7가길 6-1",
+    "px": 127.0551111,
+    "py": 37.5429889,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220038",
+      "220087",
+      "220844"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "탐광",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1778707941",
+    "sid": "1778707941",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667306000,
+        "lastUpdateTime": 1797667307000,
+        "useTime": 1797667307000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 연무장5가길 26",
+    "px": 127.0554483,
+    "py": 37.5432134,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220038",
+      "220081",
+      "220804"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "틸테이블",
+    "region": "서울 성동구",
+    "category": "쇼핑",
+    "url": "https://map.naver.com/p/entry/place/32769234",
+    "sid": "32769234",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797590234000,
+        "lastUpdateTime": 1797590235000,
+        "useTime": 1797590235000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 아차산로 120",
+    "px": 127.057175,
+    "py": 37.5439043,
+    "type": "place",
+    "mcid": "SHOPPING",
+    "rcode": "09200115",
+    "cidPath": [
+      "223563",
+      "223573",
+      "223732",
+      "224443"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "팀홀튼 밴프 타운 성수점",
+    "region": "서울 성동구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/2092647336",
+    "sid": "2092647336",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666461000,
+        "lastUpdateTime": 1797666462000,
+        "useTime": 1797666462000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 아차산로9길 8",
+    "px": 127.0582071,
+    "py": 37.5447481,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220576",
+      "1006368"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "프레고클럽",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1365127531",
+    "sid": "1365127531",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666940000,
+        "lastUpdateTime": 1797666940000,
+        "useTime": 1797666940000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 상원2길 1-10",
+    "px": 127.0493305,
+    "py": 37.546212,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200114",
+    "cidPath": [
+      "220036",
+      "220044",
+      "220127",
+      "220913"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "플르서라구뜨",
     "region": "서울 성동구",
     "category": "음식점",
@@ -15018,6 +17455,65 @@
       "220036",
       "220044",
       "220126"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "할머니의 레시피",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/37366169",
+    "sid": "37366169",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666349000,
+        "lastUpdateTime": 1797666350000,
+        "useTime": 1797666350000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 서울숲2길 44-12",
+    "px": 127.0430745,
+    "py": 37.5461687,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200114",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220055",
+      "230043"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "행복한식당",
+    "region": "서울 성동구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1973621319",
+    "sid": "1973621319",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797668121000,
+        "lastUpdateTime": 1797668121000,
+        "useTime": 1797668121000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 아차산로9길 30",
+    "px": 127.0591309,
+    "py": 37.5466447,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220053"
     ],
     "available": true,
     "isIndoor": true
@@ -15229,6 +17725,35 @@
     "isIndoor": true
   },
   {
+    "name": "더빛남",
+    "region": "서울 송파구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1145587166",
+    "sid": "1145587166",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667093000,
+        "lastUpdateTime": 1797667093000,
+        "useTime": 1797667093000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 송파구 오금로18길 5",
+    "px": 127.1108632,
+    "py": 37.5102692,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09710104",
+    "cidPath": [
+      "220036",
+      "220041",
+      "220103"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "띰 카페 바이 원플레이 잠실점",
     "region": "서울 송파구",
     "category": "카페",
@@ -15313,6 +17838,36 @@
       "220052",
       "1006039",
       "1006040"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "모던눌랑 잠실점",
+    "region": "서울 송파구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1237824591",
+    "sid": "1237824591",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666854000,
+        "lastUpdateTime": 1797666854000,
+        "useTime": 1797666854000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 송파구 잠실로 209",
+    "px": 127.1063644,
+    "py": 37.513871,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09710102",
+    "cidPath": [
+      "220036",
+      "220039",
+      "220091",
+      "220861"
     ],
     "available": true,
     "isIndoor": true
@@ -15460,6 +18015,35 @@
       "222117",
       "222120",
       "222147"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "캐롤스",
+    "region": "서울 송파구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1186356107",
+    "sid": "1186356107",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666783000,
+        "lastUpdateTime": 1797666784000,
+        "useTime": 1797666784000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 송파구 올림픽로 300",
+    "px": 127.1037782,
+    "py": 37.5131688,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09710102",
+    "cidPath": [
+      "220036",
+      "220045",
+      "220141"
     ],
     "available": true,
     "isIndoor": true
@@ -16172,6 +18756,36 @@
     "isIndoor": true
   },
   {
+    "name": "주렁주렁 동물원 영등포점",
+    "region": "서울 영등포구",
+    "category": "여행",
+    "url": "https://map.naver.com/p/entry/place/1770068822",
+    "sid": "1770068822",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797590500000,
+        "lastUpdateTime": 1797590500000,
+        "useTime": 1797590500000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 영등포구 영중로 15",
+    "px": 126.9043973,
+    "py": 37.5170771,
+    "type": "place",
+    "mcid": "TRAVEL",
+    "rcode": "09560105",
+    "cidPath": [
+      "222117",
+      "222120",
+      "222148",
+      "1006511"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "진스키야키 여의도점",
     "region": "서울 영등포구",
     "category": "음식점",
@@ -16344,6 +18958,42 @@
       "220036",
       "220052",
       "220563"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "콩두50",
+    "region": "서울 영등포구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/2079825487",
+    "sid": "2079825487",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667338000,
+        "lastUpdateTime": 1797667339000,
+        "useTime": 1797667339000,
+        "order": 65535
+      },
+      {
+        "folder": "서프라이즈",
+        "creationTime": 1797667338000,
+        "lastUpdateTime": 1797667339000,
+        "useTime": 1797667339000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 영등포구 여의대로 24",
+    "px": 126.919944,
+    "py": 37.5221784,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09560110",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220053"
     ],
     "available": true,
     "isIndoor": true
@@ -16849,6 +19499,36 @@
     "isIndoor": true
   },
   {
+    "name": "몽탄",
+    "region": "서울 용산구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1810277002",
+    "sid": "1810277002",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667602000,
+        "lastUpdateTime": 1797667602000,
+        "useTime": 1797667602000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 용산구 백범로99길 50",
+    "px": 126.97225,
+    "py": 37.5360103,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09170124",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220075",
+      "220733"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "무니",
     "region": "서울 용산구",
     "category": "카페",
@@ -17171,6 +19851,66 @@
       "220036",
       "220052",
       "220563"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "크리스피포크타운",
+    "region": "서울 용산구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1761107804",
+    "sid": "1761107804",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797668055000,
+        "lastUpdateTime": 1797668055000,
+        "useTime": 1797668055000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 용산구 녹사평대로40길 47",
+    "px": 126.9884498,
+    "py": 37.5345147,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09170130",
+    "cidPath": [
+      "220036",
+      "220044",
+      "220132",
+      "220930"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "파티세리 뮤흐",
+    "region": "서울 용산구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1611331077",
+    "sid": "1611331077",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797667053000,
+        "lastUpdateTime": 1797667053000,
+        "useTime": 1797667053000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 용산구 대사관로31길 25-12",
+    "px": 127.0052443,
+    "py": 37.5346781,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "09170131",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220565",
+      "221177"
     ],
     "available": true,
     "isIndoor": true
@@ -18053,6 +20793,64 @@
     "isIndoor": true
   },
   {
+    "name": "띡",
+    "region": "서울 종로구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1997635160",
+    "sid": "1997635160",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797570315000,
+        "lastUpdateTime": 1797570315000,
+        "useTime": 1797570315000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 종로구 충신4나길 1",
+    "px": 127.0078209,
+    "py": 37.5758006,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09110167",
+    "cidPath": [
+      "220036",
+      "220044",
+      "220126"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "만리지화",
+    "region": "서울 종로구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1516342646",
+    "sid": "1516342646",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666758000,
+        "lastUpdateTime": 1797666759000,
+        "useTime": 1797666759000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 종로구 종로3길 17",
+    "px": 126.9789694,
+    "py": 37.5710184,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09110122",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220053"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "명란식당",
     "region": "서울 종로구",
     "category": "음식점",
@@ -18082,6 +20880,36 @@
     "isIndoor": true
   },
   {
+    "name": "모던샤브하우스 광화문D타워점",
+    "region": "서울 종로구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1838141891",
+    "sid": "1838141891",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797666770000,
+        "lastUpdateTime": 1797666771000,
+        "useTime": 1797666771000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 종로구 종로3길 17",
+    "px": 126.9789694,
+    "py": 37.5710184,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09110122",
+    "cidPath": [
+      "220036",
+      "220038",
+      "220083",
+      "220821"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "문향재",
     "region": "서울 종로구",
     "category": "숙박",
@@ -18105,6 +20933,35 @@
     "cidPath": [
       "221941",
       "221949"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "뭉치",
+    "region": "서울 종로구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/2026131046",
+    "sid": "2026131046",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797570447000,
+        "lastUpdateTime": 1797570447000,
+        "useTime": 1797570447000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 종로구 지봉로 78",
+    "px": 127.0156476,
+    "py": 37.5769513,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "09110175",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
     ],
     "available": true,
     "isIndoor": true
@@ -18197,6 +21054,35 @@
     "isIndoor": true
   },
   {
+    "name": "배오개 베이커리",
+    "region": "서울 종로구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1192190588",
+    "sid": "1192190588",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797570348000,
+        "lastUpdateTime": 1797570348000,
+        "useTime": 1797570348000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 종로구 낙산성곽서1길 18-26",
+    "px": 127.008153,
+    "py": 37.5779917,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "09110165",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "별하루",
     "region": "서울 종로구",
     "category": "숙박",
@@ -18254,6 +21140,35 @@
     "isIndoor": true
   },
   {
+    "name": "빠뜨로",
+    "region": "서울 종로구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/2070035914",
+    "sid": "2070035914",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797570418000,
+        "lastUpdateTime": 1797570418000,
+        "useTime": 1797570418000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 종로구 창신2길 8",
+    "px": 127.0103221,
+    "py": 37.5727223,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "09110174",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "빠리가옥",
     "region": "서울 종로구",
     "category": "음식점",
@@ -18278,6 +21193,35 @@
       "220036",
       "220044",
       "220129"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "산1-1",
+    "region": "서울 종로구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1007476698",
+    "sid": "1007476698",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797570327000,
+        "lastUpdateTime": 1797570328000,
+        "useTime": 1797570328000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 종로구 낙산성곽서1길 25",
+    "px": 127.0079121,
+    "py": 37.5780744,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "09110165",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
     ],
     "available": true,
     "isIndoor": true
@@ -18337,6 +21281,36 @@
       "220036",
       "220052",
       "220563"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "소울굴",
+    "region": "서울 종로구",
+    "category": "BAR",
+    "url": "https://map.naver.com/p/entry/place/1120244208",
+    "sid": "1120244208",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797570500000,
+        "lastUpdateTime": 1797570501000,
+        "useTime": 1797570501000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 종로구 창신11길 4",
+    "px": 127.0095068,
+    "py": 37.5793506,
+    "type": "place",
+    "mcid": "BAR",
+    "rcode": "09110174",
+    "cidPath": [
+      "220036",
+      "220051",
+      "220554",
+      "221116"
     ],
     "available": true,
     "isIndoor": true
@@ -18485,6 +21459,35 @@
     "isIndoor": true
   },
   {
+    "name": "아늑 호텔 앤 스파 서울 종로 안국 1호점",
+    "region": "서울 종로구",
+    "category": "숙박",
+    "url": "https://map.naver.com/p/entry/place/1747088442",
+    "sid": "1747088442",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797590782000,
+        "lastUpdateTime": 1797590783000,
+        "useTime": 1797590783000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 종로구 돈화문로11가길 89",
+    "px": 126.9898508,
+    "py": 37.576518,
+    "type": "place",
+    "mcid": "ACCOMMODATION",
+    "rcode": "09110132",
+    "cidPath": [
+      "221941",
+      "221942",
+      "222293"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "아마츄어작업실 청계점",
     "region": "서울 종로구",
     "category": "카페",
@@ -18545,7 +21548,7 @@
     "isIndoor": true
   },
   {
-    "name": "오뉴 창덕궁",
+    "name": "오뉴",
     "region": "서울 종로구",
     "category": "카페",
     "url": "https://map.naver.com/p/entry/place/1023593348",
@@ -18923,6 +21926,36 @@
     "isIndoor": true
   },
   {
+    "name": "창신동문구완구시장",
+    "region": "서울 종로구",
+    "category": "쇼핑",
+    "url": "https://map.naver.com/p/entry/place/13541949",
+    "sid": "13541949",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797570694000,
+        "lastUpdateTime": 1797570694000,
+        "useTime": 1797570694000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 종로구 종로52길 21-1",
+    "px": 127.0143224,
+    "py": 37.5714234,
+    "type": "place",
+    "mcid": "SHOPPING",
+    "rcode": "09110174",
+    "cidPath": [
+      "223563",
+      "223564",
+      "223600",
+      "229326"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "창창",
     "region": "서울 종로구",
     "category": "음식점",
@@ -19156,6 +22189,35 @@
     "isIndoor": true
   },
   {
+    "name": "할매집",
+    "region": "서울 종로구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/19489992",
+    "sid": "19489992",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797668035000,
+        "lastUpdateTime": 1797668035000,
+        "useTime": 1797668035000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 종로구 사직로12길 1-5",
+    "px": 126.9714754,
+    "py": 37.5756601,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "09110114",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220053"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
     "name": "헤리티지클럽",
     "region": "서울 종로구",
     "category": "카페",
@@ -19208,6 +22270,35 @@
     "cidPath": [
       "221941",
       "221949"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "호올스하우스",
+    "region": "서울 종로구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1784727196",
+    "sid": "1784727196",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797570523000,
+        "lastUpdateTime": 1797570523000,
+        "useTime": 1797570523000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 종로구 낙산성곽서길 91",
+    "px": 127.0083078,
+    "py": 37.5763724,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "09110167",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
     ],
     "available": true,
     "isIndoor": true
@@ -19471,6 +22562,35 @@
     "cidPath": [
       "221941",
       "221948"
+    ],
+    "available": true,
+    "isIndoor": true
+  },
+  {
+    "name": "스파렉스 굿모닝시티",
+    "region": "서울 중구",
+    "category": "생활/문화",
+    "url": "https://map.naver.com/p/entry/place/1394291379",
+    "sid": "1394291379",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797588890000,
+        "lastUpdateTime": 1797588891000,
+        "useTime": 1797588891000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 중구 장충단로 247",
+    "px": 127.0071691,
+    "py": 37.566935,
+    "type": "place",
+    "mcid": "LIFE_CULTURE",
+    "rcode": "09140148",
+    "cidPath": [
+      "223267",
+      "223269",
+      "223300"
     ],
     "available": true,
     "isIndoor": true
@@ -20337,6 +23457,36 @@
     ],
     "available": true,
     "isIndoor": false
+  },
+  {
+    "name": "파라다이스시티 씨메르",
+    "region": "인천 영종구",
+    "category": "여행",
+    "url": "https://map.naver.com/p/entry/place/1776546877",
+    "sid": "1776546877",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797588871000,
+        "lastUpdateTime": 1797588872000,
+        "useTime": 1797588872000,
+        "order": 65535
+      }
+    ],
+    "address": "인천 영종구 영종해안남로321번길 186",
+    "px": 126.4570723,
+    "py": 37.435628,
+    "type": "place",
+    "mcid": "TRAVEL",
+    "rcode": "11155103",
+    "cidPath": [
+      "222117",
+      "222121",
+      "222160",
+      "232110"
+    ],
+    "available": true,
+    "isIndoor": true
   },
   {
     "name": "전주한옥스테이 담길",
