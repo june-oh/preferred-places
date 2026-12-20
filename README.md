@@ -1,6 +1,6 @@
 # 저장 장소 우선 검색
 
-GitHub Actions가 매일 한국시간 05:23에 세 공유 목록을 조회하도록 예약되어 있습니다. 세 목록을 모두 읽으면 중복을 제거하고 변경분을 게시합니다. [갱신 실행 기록 및 수동 실행](https://github.com/june-oh/preferred-places/actions/workflows/sync.yml)
+GitHub Actions가 매일 한국시간 05:23과 12:23에 세 공유 목록을 100곳씩 나눠 조회합니다. 새 장소는 enrich.py가 네이버 세부업종(이자카야, 돼지고기구이 등)을 붙입니다(data/details.json). 세 목록을 모두 읽으면 중복을 제거하고 변경분을 게시합니다. [갱신 실행 기록 및 수동 실행](https://github.com/june-oh/preferred-places/actions/workflows/sync.yml)
 
 ## 로컬 에이전트
 

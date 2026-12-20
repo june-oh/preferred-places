@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '23 20 * * *'
+    - cron: '23 3 * * *'
 permissions:
   contents: write
 concurrency:
@@ -20,9 +21,12 @@ jobs:
         run: python3 sync.py
         env:
           PLACE_SOURCE_IDS: ${{ secrets.PLACE_SOURCE_IDS }}
+      - name: Add sub-categories for new places
+        continue-on-error: true
+        run: python3 enrich.py 200
       - name: Publish changed snapshot
         run: |
-          git add -- data/places.json data/places.md
+          git add -- data/places.json data/places.md data/details.json
           if ! git diff --cached --quiet; then
             git config user.name github-actions[bot]
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

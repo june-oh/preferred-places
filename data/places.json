@@ -25,7 +25,8 @@
       "221947"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "펜션"
   },
   {
     "name": "델피노 더엠브로시아",
@@ -54,7 +55,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "델피노 리조트",
@@ -83,7 +85,8 @@
       "221964"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "4성급"
   },
   {
     "name": "델피노 오션플레이",
@@ -113,7 +116,8 @@
       "232111"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "워터파크"
   },
   {
     "name": "소노벨 델피노",
@@ -142,7 +146,8 @@
       "221964"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "콘도,리조트"
   },
   {
     "name": "켄싱턴리조트 설악밸리",
@@ -171,7 +176,8 @@
       "1002026"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "4급"
   },
   {
     "name": "남경막국수 본점",
@@ -201,7 +207,8 @@
       "220656"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "막국수"
   },
   {
     "name": "켄싱턴호텔 설악",
@@ -230,7 +237,8 @@
       "1002026"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "4성급"
   },
   {
     "name": "남이섬",
@@ -259,7 +267,8 @@
       "222147"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "관람,체험"
   },
   {
     "name": "로드스테이",
@@ -287,7 +296,8 @@
       "221947"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "펜션"
   },
   {
     "name": "시작",
@@ -315,7 +325,8 @@
       "221947"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "펜션"
   },
   {
     "name": "골든트리 가평",
@@ -344,7 +355,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "꼬끼옥 본점",
@@ -375,7 +387,8 @@
       "221575"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "닭갈비"
   },
   {
     "name": "네자매 평강막국수",
@@ -405,7 +418,8 @@
       "220656"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "막국수"
   },
   {
     "name": "더스테이힐링파크",
@@ -434,7 +448,8 @@
       "221963"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "3급"
   },
   {
     "name": "리버레인",
@@ -463,7 +478,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "메종드글램",
@@ -491,7 +507,8 @@
       "221950"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "캠핑,야영장"
   },
   {
     "name": "별그랑베이커리카페 남이섬점",
@@ -520,7 +537,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "송원막국수",
@@ -550,7 +568,8 @@
       "220656"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "막국수"
   },
   {
     "name": "스카이라인 짚와이어",
@@ -579,7 +598,8 @@
       "1003364"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "짚라인"
   },
   {
     "name": "남이금강막국수",
@@ -610,7 +630,8 @@
       "221575"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "닭갈비"
   },
   {
     "name": "남이섬꼬꼬춘천닭갈비",
@@ -641,7 +662,8 @@
       "221575"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "닭갈비"
   },
   {
     "name": "디스케이프",
@@ -670,7 +692,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "배다골베이커리포레",
@@ -700,7 +723,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "아쿠아필드 고양",
@@ -735,7 +759,8 @@
       "checked_on": "2026-12-06",
       "hours": "지점 전용 안내 기준 찜질스파 10:00–22:00, 실내 루프탑풀 10:00–19:00. 방문 전 당일 운영 공지 확인.",
       "source": "https://www.starfield.co.kr/goyang/entertainment/aquafield.do"
-    }
+    },
+    "subcategory": "워터파크"
   },
   {
     "name": "오빠네 옛날떡볶이 웨스턴돔점",
@@ -764,7 +789,8 @@
       "220187"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "떡볶이"
   },
   {
     "name": "포레스트아웃팅스",
@@ -799,7 +825,8 @@
       "closed": "연중무휴",
       "hours": "매일 10:00–22:00",
       "source": "https://www.forestoutings.co.kr/default/store/sub01.php"
-    }
+    },
+    "subcategory": "카페,디저트"
   },
   {
     "name": "파르코니도",
@@ -829,7 +856,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "Apmadang",
@@ -859,7 +887,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "벤탄빌라 과천점",
@@ -888,7 +917,8 @@
       "220094"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "아시아음식"
   },
   {
     "name": "서울대공원",
@@ -925,7 +955,8 @@
       "hours": "동물원·테마가든 09:00 개장. 11–2월 17:00, 3–4월·9–10월 18:00, 5–8월 19:00 폐장.",
       "last_entry": "동물원·테마가든 폐장 1시간 전",
       "source": "https://grandpark.seoul.go.kr/conts/contsView.do?lang=ko&menu_id=S001001001001"
-    }
+    },
+    "subcategory": "동물원"
   },
   {
     "name": "알파룸",
@@ -954,7 +985,8 @@
       "221859"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "복합문화공간"
   },
   {
     "name": "가혜리",
@@ -983,7 +1015,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "자투라",
@@ -1012,7 +1045,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "다산킹찜질방",
@@ -1041,7 +1075,8 @@
       "223300"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "찜질방"
   },
   {
     "name": "한강632Street",
@@ -1071,7 +1106,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "후탄",
@@ -1100,7 +1136,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "레이드",
@@ -1129,7 +1166,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "윤밀원",
@@ -1160,7 +1198,8 @@
       "221504"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "족발,보쌈"
   },
   {
     "name": "스테이 패스포트 사우나시티 료칸 수원 정자",
@@ -1189,7 +1228,8 @@
       "222293"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "호텔"
   },
   {
     "name": "오랑주리",
@@ -1218,7 +1258,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "구벼울",
@@ -1247,7 +1288,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "길조호텔",
@@ -1275,7 +1317,8 @@
       "221947"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "펜션"
   },
   {
     "name": "더힐하우스",
@@ -1304,7 +1347,8 @@
       "222293"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "2급"
   },
   {
     "name": "데이지료칸펜션",
@@ -1332,7 +1376,8 @@
       "221947"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "펜션"
   },
   {
     "name": "르뺑카페 양평",
@@ -1362,7 +1407,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "리플부티크호텔",
@@ -1391,7 +1437,8 @@
       "222293"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "3급"
   },
   {
     "name": "모던클로이스터",
@@ -1421,7 +1468,8 @@
       "221883"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "문화,예술회관"
   },
   {
     "name": "문리버",
@@ -1452,7 +1500,8 @@
       "221553"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "오리요리"
   },
   {
     "name": "미리내힐빙클럽",
@@ -1481,7 +1530,8 @@
       "223300"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "찜질방"
   },
   {
     "name": "사각하늘",
@@ -1511,7 +1561,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "스테이 브리사",
@@ -1539,7 +1590,8 @@
       "221947"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "펜션"
   },
   {
     "name": "용문사",
@@ -1569,7 +1621,8 @@
       "221912"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "절,사찰"
   },
   {
     "name": "잔원유림 풀빌라",
@@ -1597,7 +1650,8 @@
       "221947"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "펜션"
   },
   {
     "name": "카페 페니키아",
@@ -1626,7 +1680,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "카페이연",
@@ -1655,7 +1710,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "카포레",
@@ -1684,7 +1740,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "칸트의마을",
@@ -1713,7 +1770,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "핏제리아 루카네",
@@ -1743,7 +1801,8 @@
       "220913"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "이탈리아음식"
   },
   {
     "name": "흑유재",
@@ -1772,7 +1831,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "바하리야",
@@ -1801,7 +1861,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "로만바스",
@@ -1830,7 +1891,8 @@
       "223300"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "찜질방"
   },
   {
     "name": "묵리459",
@@ -1859,7 +1921,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "에덴파라다이스호텔",
@@ -1888,7 +1951,8 @@
       "222293"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "3급"
   },
   {
     "name": "이천 테르메덴",
@@ -1918,7 +1982,8 @@
       "232110"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "워터파크"
   },
   {
     "name": "덕평자연휴게소(강릉방향)",
@@ -1948,7 +2013,8 @@
       "229116"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "고속도로휴게소"
   },
   {
     "name": "문지리535",
@@ -1977,7 +2043,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "사운즈오브선셋 스타필드빌리지 운정점",
@@ -2006,7 +2073,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "콩치노 콩크리트",
@@ -2036,7 +2104,8 @@
       "223982"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "영상,음향가전"
   },
   {
     "name": "신북 온심재",
@@ -2065,7 +2134,8 @@
       "222293"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "3급"
   },
   {
     "name": "한화리조트 산정호수 안시",
@@ -2094,7 +2164,8 @@
       "221965"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "4급"
   },
   {
     "name": "주렁주렁 동물원 동탄점",
@@ -2124,7 +2195,8 @@
       "1006511"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "동물원"
   },
   {
     "name": "하피랜드",
@@ -2154,7 +2226,8 @@
       "232110"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "온천,스파"
   },
   {
     "name": "한우산별천지",
@@ -2182,7 +2255,8 @@
       "221958"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "기타숙박업"
   },
   {
     "name": "당근료칸풀빌라 경주",
@@ -2210,7 +2284,8 @@
       "221947"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "펜션"
   },
   {
     "name": "명퉤 경주 플래그십스토어",
@@ -2240,7 +2315,8 @@
       "224187"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "패션잡화"
   },
   {
     "name": "소노캄 경주",
@@ -2269,7 +2345,8 @@
       "221964"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "4급"
   },
   {
     "name": "유온",
@@ -2298,7 +2375,8 @@
       "222293"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "3급"
   },
   {
     "name": "스테이시소",
@@ -2326,7 +2404,8 @@
       "221949"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "전통숙소"
   },
   {
     "name": "슈슈모아",
@@ -2356,7 +2435,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "대전역 (고속철도)",
@@ -2386,7 +2466,8 @@
       "226213"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "KTX정차역"
   },
   {
     "name": "신도칼국수 본점",
@@ -2416,7 +2497,8 @@
       "220712"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "칼국수,만두"
   },
   {
     "name": "오씨칼국수",
@@ -2446,7 +2528,8 @@
       "220712"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "칼국수,만두"
   },
   {
     "name": "성심당 롯데백화점 대전점",
@@ -2476,7 +2559,8 @@
       "1005227"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "오씨칼국수 둔산점",
@@ -2506,7 +2590,8 @@
       "220712"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "칼국수,만두"
   },
   {
     "name": "ATO",
@@ -2536,7 +2621,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "글리하우스",
@@ -2565,7 +2651,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "따봉시래기 봉명점 본점",
@@ -2594,7 +2681,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "마인네하우스",
@@ -2623,7 +2711,8 @@
       "221731"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "퓨전음식"
   },
   {
     "name": "아늑 료칸 호텔 대전 유성점",
@@ -2652,7 +2741,8 @@
       "222293"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "3급"
   },
   {
     "name": "아늑 호텔 앤드 스파 대전 유성",
@@ -2681,7 +2771,8 @@
       "222293"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "2급"
   },
   {
     "name": "에이트",
@@ -2710,7 +2801,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "온천칼국수",
@@ -2740,7 +2832,8 @@
       "220712"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "칼국수,만두"
   },
   {
     "name": "이관복 명장 냉면",
@@ -2770,7 +2863,8 @@
       "220645"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "냉면"
   },
   {
     "name": "태평소국밥",
@@ -2800,7 +2894,8 @@
       "220623"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "국밥"
   },
   {
     "name": "권영철콩짬뽕",
@@ -2830,7 +2925,8 @@
       "220861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "서대전역 (고속철도)",
@@ -2860,7 +2956,8 @@
       "226213"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "KTX정차역"
   },
   {
     "name": "성심당 본점",
@@ -2890,7 +2987,8 @@
       "1005227"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "베이커리"
   },
   {
     "name": "카페 모습",
@@ -2919,7 +3017,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "바닷마을과자점",
@@ -2948,7 +3047,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "서가돼지국밥",
@@ -2978,7 +3078,8 @@
       "220623"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "국밥"
   },
   {
     "name": "The november 라운지 강남역KG타워점",
@@ -3007,7 +3108,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "U+일상비일상의틈",
@@ -3037,7 +3139,8 @@
       "229126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "미술관"
   },
   {
     "name": "강남진해장",
@@ -3066,7 +3169,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "게방식당",
@@ -3102,7 +3206,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "고수닭갈비",
@@ -3133,7 +3238,8 @@
       "221575"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "닭갈비"
   },
   {
     "name": "고양이 카페 모카 강남점",
@@ -3164,7 +3270,8 @@
       "230800"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "고양이카페"
   },
   {
     "name": "곰탕LAB",
@@ -3201,7 +3308,8 @@
       "220696"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "곰탕,설렁탕"
   },
   {
     "name": "구테로이테 본점",
@@ -3242,7 +3350,8 @@
       "checked_on": "2026-12-06",
       "hours": "매일 08:00–24:00 (강남구 2026 가이드북 기준)",
       "source": "https://visitgangnam.net/images/guidebooks/gangnam-guide-2026.pdf#page=28"
-    }
+    },
+    "subcategory": "카페,디저트"
   },
   {
     "name": "그래픽 한강",
@@ -3271,7 +3380,8 @@
       "223591"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "복합문화공간"
   },
   {
     "name": "그랜드 머큐어 임피리얼 팰리스 서울 강남 카페 델마르",
@@ -3306,7 +3416,8 @@
       "checked_on": "2026-12-07",
       "hours": "일–목 09:00–22:00, 금·토 09:00–23:00 (통상 일정, 시즌별 변경 가능)",
       "source": "https://www.grandmercureimperialpalace.com/dining/cafe-delmar/"
-    }
+    },
+    "subcategory": "카페"
   },
   {
     "name": "까르띠에 메종 청담",
@@ -3335,7 +3446,8 @@
       "226639"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "귀금속,시계"
   },
   {
     "name": "노뜨르",
@@ -3371,7 +3483,8 @@
       "220129"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "프랑스음식"
   },
   {
     "name": "논현문화마루도서관",
@@ -3413,7 +3526,8 @@
       "closed": "월요일 및 일요일을 제외한 법정공휴일. 별도 임시휴관 가능.",
       "hours": "성인 자료실 화–금 09:00–22:00, 토·일 09:00–18:00. 어린이 자료실 화–일 09:00–18:00.",
       "source": "https://library.gangnam.go.kr/nmmlib/41489/contents.do"
-    }
+    },
+    "subcategory": "도서관"
   },
   {
     "name": "논현손칼국수",
@@ -3450,7 +3564,8 @@
       "220712"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "칼국수,만두"
   },
   {
     "name": "뉴만두집",
@@ -3486,7 +3601,8 @@
       "220189"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "만두"
   },
   {
     "name": "다크그림 신논현역점",
@@ -3515,7 +3631,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "더프리마스파",
@@ -3544,7 +3661,8 @@
       "223299"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "목욕탕,사우나"
   },
   {
     "name": "도미인 서울 강남",
@@ -3573,7 +3691,8 @@
       "100152"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "3성급"
   },
   {
     "name": "도수향",
@@ -3604,7 +3723,8 @@
       "221207"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "떡,한과"
   },
   {
     "name": "딤딤섬 파르나스몰점",
@@ -3634,7 +3754,8 @@
       "1005630"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "땀땀",
@@ -3663,7 +3784,8 @@
       "1005624"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베트남음식"
   },
   {
     "name": "라브리크 서울",
@@ -3699,7 +3821,8 @@
       "220126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "레자미오네뜨",
@@ -3729,7 +3852,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "루프 사우나 강남1",
@@ -3765,7 +3889,8 @@
       "223299"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "목욕탕,사우나"
   },
   {
     "name": "만화카페도도 강남역점",
@@ -3795,7 +3920,8 @@
       "1000227"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "만화방"
   },
   {
     "name": "맷카페",
@@ -3831,7 +3957,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "메리가든 강남점",
@@ -3867,7 +3994,8 @@
       "220126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "메종키츠네 가로수길점",
@@ -3897,7 +4025,8 @@
       "1004873"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "캐주얼웨어"
   },
   {
     "name": "면서울",
@@ -3933,7 +4062,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "무월식탁",
@@ -3962,7 +4092,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "미미면가 가로수길점",
@@ -3992,7 +4123,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "박서방순대국밥 삼성본점",
@@ -4030,7 +4162,8 @@
       "221546"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "순대,순댓국"
   },
   {
     "name": "백가향",
@@ -4060,7 +4193,8 @@
       "220861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "백화몽글",
@@ -4090,7 +4224,8 @@
       "220705"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "두부요리"
   },
   {
     "name": "버터앤쉘터 강남신사점",
@@ -4119,7 +4254,8 @@
       "1006454"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "벌툰 몽유도원 신논현점",
@@ -4149,7 +4285,8 @@
       "1000228"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "만화방"
   },
   {
     "name": "벙커616",
@@ -4185,7 +4322,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "베이커스트 브라운",
@@ -4221,7 +4359,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "부베트",
@@ -4257,7 +4396,8 @@
       "220129"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "프랑스음식"
   },
   {
     "name": "북앤레스트",
@@ -4287,7 +4427,8 @@
       "231392"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "북카페"
   },
   {
     "name": "빠니드 엠 무니",
@@ -4316,7 +4457,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "산월수제비",
@@ -4352,7 +4494,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "상무초밥 신논현 강남점",
@@ -4382,7 +4525,8 @@
       "1001429"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "초밥,롤"
   },
   {
     "name": "소바쥬",
@@ -4412,7 +4556,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "쇼토",
@@ -4446,7 +4591,8 @@
       "checked_on": "2026-12-06",
       "hours": "수–일 12:00–20:00 (강남구 2026 가이드북 기준)",
       "source": "https://visitgangnam.net/images/guidebooks/gangnam-guide-2026.pdf#page=28"
-    }
+    },
+    "subcategory": "카페,디저트"
   },
   {
     "name": "수목금토 카페",
@@ -4482,7 +4628,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "쉼라운지 강남점",
@@ -4512,7 +4659,8 @@
       "229971"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "장소대여"
   },
   {
     "name": "쉼스토리",
@@ -4542,7 +4690,8 @@
       "1003001"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "힐링카페"
   },
   {
     "name": "스머프 매직 포레스트 강남점",
@@ -4572,7 +4721,8 @@
       "1000210"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "테마파크"
   },
   {
     "name": "스시도손 현대백화점 무역센터점",
@@ -4602,7 +4752,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "스시츠카무 파르나스몰점",
@@ -4632,7 +4783,8 @@
       "220850"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "초밥,롤"
   },
   {
     "name": "시글루 강남역",
@@ -4662,7 +4814,8 @@
       "229971"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "장소대여"
   },
   {
     "name": "시추안하우스 삼성점",
@@ -4692,7 +4845,8 @@
       "220861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "썸띵어바웃커피",
@@ -4728,7 +4882,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "알베르",
@@ -4765,7 +4920,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "카페"
   },
   {
     "name": "압구정공주떡",
@@ -4796,7 +4952,8 @@
       "221207"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "떡,한과"
   },
   {
     "name": "어굽당 현대백화점 무역센터점",
@@ -4825,7 +4982,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "우동명가 기리야마본진",
@@ -4862,7 +5020,8 @@
       "220838"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "우동,소바"
   },
   {
     "name": "을밀대 강남점",
@@ -4892,7 +5051,8 @@
       "1000610"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "냉면"
   },
   {
     "name": "중화요리 남경",
@@ -4929,7 +5089,8 @@
       "220861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "진남관",
@@ -4958,7 +5119,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "진미평양냉면",
@@ -4995,7 +5157,8 @@
       "220645"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "냉면"
   },
   {
     "name": "진성칼국수보쌈",
@@ -5032,7 +5195,8 @@
       "220712"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "칼국수,만두"
   },
   {
     "name": "천장지구 카페",
@@ -5061,7 +5225,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "청와옥 본사직영학동점",
@@ -5092,7 +5257,8 @@
       "1005241"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "순대,순댓국"
   },
   {
     "name": "칸나칼국수 강남역본점",
@@ -5122,7 +5288,8 @@
       "220712"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "칼국수,만두"
   },
   {
     "name": "커먼이츠 강남역점",
@@ -5152,7 +5319,8 @@
       "220994"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "샌드위치"
   },
   {
     "name": "쿄코코 신논현점",
@@ -5182,7 +5350,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "테라로사 역삼역점",
@@ -5212,7 +5381,8 @@
       "221742"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "테라로사 코엑스점",
@@ -5248,7 +5418,8 @@
       "hours": "매일 08:00–22:00",
       "last_order": "21:30",
       "source": "https://and.terarosa.com/store/10/detail"
-    }
+    },
+    "subcategory": "카페"
   },
   {
     "name": "테라로사 포스코센터점",
@@ -5284,7 +5455,8 @@
       "hours": "평일 07:30–21:00, 주말·공휴일 08:30–21:00",
       "last_order": "20:30",
       "source": "https://renew.terarosa.com/store/6/detail"
-    }
+    },
+    "subcategory": "카페"
   },
   {
     "name": "텐쇼2018",
@@ -5314,7 +5486,8 @@
       "220847"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식튀김,꼬치"
   },
   {
     "name": "팀호완 강남역점",
@@ -5350,7 +5523,8 @@
       "220092"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "딤섬,중식만두"
   },
   {
     "name": "파파야리프 강남점",
@@ -5379,7 +5553,8 @@
       "220094"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "아시아음식"
   },
   {
     "name": "파퓰러 커피",
@@ -5415,7 +5590,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "퍼시픽 스탠다드",
@@ -5444,7 +5620,8 @@
       "220126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "포스톤즈 삼성본점",
@@ -5473,7 +5650,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "풍월당",
@@ -5503,7 +5681,8 @@
       "224329"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "음반,CD"
   },
   {
     "name": "프리미엄스파엘 강남본점",
@@ -5540,7 +5719,8 @@
       "223466"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "피부,체형관리"
   },
   {
     "name": "플랫폼엘",
@@ -5577,7 +5757,8 @@
       "229126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "미술관"
   },
   {
     "name": "한과와락",
@@ -5606,7 +5787,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "한성칼국수 논현본점",
@@ -5642,7 +5824,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "해달스파",
@@ -5671,7 +5854,8 @@
       "223299"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "목욕탕,사우나"
   },
   {
     "name": "향동가",
@@ -5707,7 +5891,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "현대 모터스튜디오 서울",
@@ -5743,7 +5928,8 @@
       "221858"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "체험,홍보관"
   },
   {
     "name": "호랑가시",
@@ -5779,7 +5965,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "홍보각",
@@ -5816,7 +6003,8 @@
       "220861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "힉스커피",
@@ -5845,7 +6033,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "가람국시 논현점",
@@ -5875,7 +6064,8 @@
       "220628"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "국수"
   },
   {
     "name": "공리",
@@ -5905,7 +6095,8 @@
       "220861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "맛짱조개",
@@ -5934,7 +6125,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "미래옥",
@@ -5963,7 +6155,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "빈호",
@@ -5992,7 +6185,8 @@
       "221731"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "퓨전음식"
   },
   {
     "name": "솔밤",
@@ -6021,7 +6215,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "아부라소바",
@@ -6051,7 +6246,8 @@
       "220844"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일본식라면"
   },
   {
     "name": "원 디그리 노스 강남점",
@@ -6080,7 +6276,8 @@
       "220094"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "아시아음식"
   },
   {
     "name": "이디야커피랩",
@@ -6115,7 +6312,8 @@
       "checked_on": "2026-12-07",
       "hours": "브랜드 소개에는 07:30–익일 02:00로 기재. 다른 안내와 마감 시각이 달라 심야 방문은 지점 재확인 필요.",
       "source": "https://ediya.com/C/contents/lab_menu.html"
-    }
+    },
+    "subcategory": "카페"
   },
   {
     "name": "타카이 청담점",
@@ -6145,7 +6343,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "로코하우스",
@@ -6175,7 +6374,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "봉화전",
@@ -6204,7 +6404,8 @@
       "220080"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "이북음식"
   },
   {
     "name": "피양콩할마니",
@@ -6233,7 +6434,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "가배도 코엑스점",
@@ -6263,7 +6465,8 @@
       "1004982"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "미사리밀빛초계국수 삼성코엑스몰점",
@@ -6293,7 +6496,8 @@
       "220720"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "칼국수,만두"
   },
   {
     "name": "치즈룸 X 멜팅샵 파르나스몰",
@@ -6323,7 +6527,8 @@
       "220913"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "이탈리아음식"
   },
   {
     "name": "포스톤즈 삼성파르나스몰점",
@@ -6352,7 +6557,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "VIEW376",
@@ -6382,7 +6588,8 @@
       "1006040"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "브런치카페"
   },
   {
     "name": "카페 아란로빈 강남역점",
@@ -6418,7 +6625,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "뭉스벨리",
@@ -6448,7 +6656,8 @@
       "220588"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "애견카페"
   },
   {
     "name": "더숲아카데미하우스",
@@ -6477,7 +6686,8 @@
       "221859"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "복합문화공간"
   },
   {
     "name": "선운각",
@@ -6507,7 +6717,8 @@
       "229169"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "예식장"
   },
   {
     "name": "로마옥 마곡",
@@ -6536,7 +6747,8 @@
       "220126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "서울식물원",
@@ -6565,7 +6777,8 @@
       "222149"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "식물원,수목원"
   },
   {
     "name": "송쭈집 마곡",
@@ -6596,7 +6809,8 @@
       "221677"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "주꾸미요리"
   },
   {
     "name": "어나더사이드",
@@ -6625,7 +6839,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "오르노 마곡점",
@@ -6654,7 +6869,8 @@
       "220126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "오제제 마곡코엑스점",
@@ -6684,7 +6900,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "우나 마곡",
@@ -6714,7 +6931,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "우나기 욘다이메 키쿠카와 원그로브점",
@@ -6744,7 +6962,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "통나무집닭갈비 마곡점",
@@ -6775,7 +6994,8 @@
       "100197"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "닭갈비"
   },
   {
     "name": "플라워플로우",
@@ -6805,7 +7025,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "혼키 마곡점",
@@ -6835,7 +7056,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "스테이 패스포트 도쿄 료칸 서울 사당",
@@ -6863,7 +7085,8 @@
       "221948"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "민박"
   },
   {
     "name": "원플레이 신림점",
@@ -6892,7 +7115,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "멕시칼리",
@@ -6922,7 +7146,8 @@
       "220930"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "멕시코,남미음식"
   },
   {
     "name": "바이닐 한강점",
@@ -6952,7 +7177,8 @@
       "221431"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "테마카페"
   },
   {
     "name": "세인트41",
@@ -6981,7 +7207,8 @@
       "220126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "경춘스테이션북앤커피",
@@ -7010,7 +7237,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "익스프레스노원바이미라쥬",
@@ -7039,7 +7267,8 @@
       "220126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "점프",
@@ -7069,7 +7298,8 @@
       "1000210"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "테마파크"
   },
   {
     "name": "스테이넉넉",
@@ -7097,7 +7327,8 @@
       "221958"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "기타숙박업"
   },
   {
     "name": "영화장",
@@ -7127,7 +7358,8 @@
       "220861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "스페이스노들케이",
@@ -7156,7 +7388,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "24시사우나 네이버한방스파",
@@ -7185,7 +7418,8 @@
       "223298"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "목욕,찜질"
   },
   {
     "name": "HHSS HOUSE",
@@ -7214,7 +7448,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "Liebhaber",
@@ -7243,7 +7478,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "TYPE 한강점",
@@ -7272,7 +7508,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "Uig",
@@ -7301,7 +7538,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "겐로쿠우동 홍대본점",
@@ -7331,7 +7569,8 @@
       "220839"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "우동,소바"
   },
   {
     "name": "겨울이 머무는 집",
@@ -7361,7 +7600,8 @@
       "220588"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "애견카페"
   },
   {
     "name": "겸사서울",
@@ -7390,7 +7630,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "계고기집",
@@ -7421,7 +7662,8 @@
       "221569"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "닭요리"
   },
   {
     "name": "고타이",
@@ -7450,7 +7692,8 @@
       "220124"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "태국음식"
   },
   {
     "name": "과자방",
@@ -7479,7 +7722,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "괄호",
@@ -7508,7 +7752,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "구우움 베이커리 홍대점",
@@ -7538,7 +7783,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "그로토",
@@ -7568,7 +7814,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "그림서재",
@@ -7598,7 +7845,8 @@
       "231392"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "북카페"
   },
   {
     "name": "그믐달셀프스튜디오 합정점",
@@ -7627,7 +7875,8 @@
       "223305"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "셀프,대여스튜디오"
   },
   {
     "name": "금수연남",
@@ -7656,7 +7905,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "기요한",
@@ -7686,7 +7936,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "끼리끼리멘션",
@@ -7716,7 +7967,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "나래함박 홍대 연남동 본점",
@@ -7746,7 +7998,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "나이스워크투데이",
@@ -7775,7 +8028,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "너울 공덕직영점",
@@ -7806,7 +8060,8 @@
       "221629"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "생선회"
   },
   {
     "name": "니보시츄도쿠",
@@ -7836,7 +8091,8 @@
       "220844"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일본식라면"
   },
   {
     "name": "닝교초식당 홍대점",
@@ -7866,7 +8122,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "다다미크레페",
@@ -7895,7 +8152,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "다이닝늘 홍대점",
@@ -7925,7 +8183,8 @@
       "220913"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "이탈리아음식"
   },
   {
     "name": "담택",
@@ -7955,7 +8214,8 @@
       "220844"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일본식라면"
   },
   {
     "name": "더블유오앤",
@@ -7984,7 +8244,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "델리인디아",
@@ -8013,7 +8274,8 @@
       "220118"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "인도음식"
   },
   {
     "name": "도란도란 연남점",
@@ -8043,7 +8305,8 @@
       "221431"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "테마카페"
   },
   {
     "name": "돈토키",
@@ -8073,7 +8336,8 @@
       "220812"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "돈가스"
   },
   {
     "name": "두루미 해장집",
@@ -8103,7 +8367,8 @@
       "220693"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "해장국"
   },
   {
     "name": "디플리에",
@@ -8132,7 +8397,8 @@
       "223437"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "꽃집,꽃배달"
   },
   {
     "name": "딩굴딩굴 알타미라",
@@ -8162,7 +8428,8 @@
       "1000227"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "만화방"
   },
   {
     "name": "또보겠지떡볶이집 호호피크닉점",
@@ -8191,7 +8458,8 @@
       "230092"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "종합분식"
   },
   {
     "name": "라멘트럭 상수본점",
@@ -8221,7 +8489,8 @@
       "220844"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일본식라면"
   },
   {
     "name": "라무라 합정",
@@ -8251,7 +8520,8 @@
       "220844"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일본식라면"
   },
   {
     "name": "라바즈",
@@ -8281,7 +8551,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "라이스 캐비넷",
@@ -8310,7 +8581,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "런포트 마포",
@@ -8339,7 +8611,8 @@
       "221993"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "스포츠시설"
   },
   {
     "name": "레끌라",
@@ -8369,7 +8642,8 @@
       "221404"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "초콜릿전문점"
   },
   {
     "name": "루퍼 라운지 합정",
@@ -8398,7 +8672,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "마가렛 연남",
@@ -8427,7 +8702,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "마사비스 카페 연남점",
@@ -8456,7 +8732,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "마포닭곰탕 본점",
@@ -8487,7 +8764,8 @@
       "221569"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "닭요리"
   },
   {
     "name": "마포양지설렁탕",
@@ -8517,7 +8795,8 @@
       "220696"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "곰탕,설렁탕"
   },
   {
     "name": "만월다방 시네마",
@@ -8546,7 +8825,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "만월다방 한강점",
@@ -8575,7 +8855,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "망깍지",
@@ -8604,7 +8885,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "맥코이 연남본점",
@@ -8633,7 +8915,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "머씨커피",
@@ -8662,7 +8945,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "멘야산다이메 홍대본점",
@@ -8692,7 +8976,8 @@
       "1002568"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일본식라면"
   },
   {
     "name": "모닝캄커피랩 연남점",
@@ -8721,7 +9006,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "모우키",
@@ -8751,7 +9037,8 @@
       "221043"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "요리주점"
   },
   {
     "name": "무흐",
@@ -8780,7 +9067,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "미도인 홍대",
@@ -8809,7 +9097,8 @@
       "1005236"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "미어캣 프랜즈",
@@ -8840,7 +9129,8 @@
       "230800"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "고양이카페"
   },
   {
     "name": "미필담",
@@ -8869,7 +9159,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "바이앤드커피",
@@ -8898,7 +9189,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "반라이",
@@ -8928,7 +9220,8 @@
       "220844"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일본식라면"
   },
   {
     "name": "버터앤쉘터 연남점",
@@ -8957,7 +9250,8 @@
       "1006454"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "범골커피",
@@ -8987,7 +9281,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "베이커리 미노리",
@@ -9017,7 +9312,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "북티크",
@@ -9047,7 +9343,8 @@
       "231392"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "북카페"
   },
   {
     "name": "블러",
@@ -9076,7 +9373,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "비엔로",
@@ -9105,7 +9403,8 @@
       "220103"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베트남음식"
   },
   {
     "name": "비캔드",
@@ -9135,7 +9434,8 @@
       "1006040"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "브런치카페"
   },
   {
     "name": "비트포비아 홍대던전3",
@@ -9165,7 +9465,8 @@
       "1003320"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "방탈출카페"
   },
   {
     "name": "비파티세리 공덕점",
@@ -9195,7 +9496,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "비하인드",
@@ -9225,7 +9527,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "빈브라더스 커피하우스 서울",
@@ -9255,7 +9558,8 @@
       "230075"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "뽀모 공덕점",
@@ -9285,7 +9589,8 @@
       "220913"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "이탈리아음식"
   },
   {
     "name": "쁘띠브루통",
@@ -9315,7 +9620,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "사루카메",
@@ -9345,7 +9651,8 @@
       "220844"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일본식라면"
   },
   {
     "name": "사티커피바",
@@ -9375,7 +9682,8 @@
       "1006040"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "브런치카페"
   },
   {
     "name": "산동만두",
@@ -9405,7 +9713,8 @@
       "220861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "서강껍데기 합정 본점",
@@ -9435,7 +9744,8 @@
       "220733"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "육류,고기요리"
   },
   {
     "name": "서음",
@@ -9464,7 +9774,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "성산왕갈비",
@@ -9494,7 +9805,8 @@
       "220733"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "육류,고기요리"
   },
   {
     "name": "수더분",
@@ -9524,7 +9836,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "수록곡기록실",
@@ -9554,7 +9867,8 @@
       "231392"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "북카페"
   },
   {
     "name": "수록스튜디오 셀프사진관 홍대합정점",
@@ -9583,7 +9897,8 @@
       "223305"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "셀프,대여스튜디오"
   },
   {
     "name": "수상한베이글 홍대",
@@ -9613,7 +9928,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "숲길 holzwege",
@@ -9643,7 +9959,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "숲터 그로브 허브 망원",
@@ -9672,7 +9989,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "스이",
@@ -9702,7 +10020,8 @@
       "220913"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "이탈리아음식"
   },
   {
     "name": "스케줄합정",
@@ -9731,7 +10050,8 @@
       "1005918"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "스테이 패스포트 삿포로 료칸 서울 홍대",
@@ -9759,7 +10079,8 @@
       "221948"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "민박"
   },
   {
     "name": "시글루 연남",
@@ -9789,7 +10110,8 @@
       "229971"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "장소대여"
   },
   {
     "name": "시글루 홍대",
@@ -9819,7 +10141,8 @@
       "229971"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "장소대여"
   },
   {
     "name": "시바야시키",
@@ -9849,7 +10172,8 @@
       "220588"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "애견카페"
   },
   {
     "name": "씨네마포",
@@ -9878,7 +10202,8 @@
       "223716"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "도서,음반,문구"
   },
   {
     "name": "아이덴티티커피랩",
@@ -9907,7 +10232,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "아이오밀",
@@ -9937,7 +10263,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "아키바코믹스",
@@ -9967,7 +10294,8 @@
       "1000227"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "만화방"
   },
   {
     "name": "야닝",
@@ -9997,7 +10325,8 @@
       "221119"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "와인"
   },
   {
     "name": "어떤날",
@@ -10027,7 +10356,8 @@
       "221116"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "바(BAR)"
   },
   {
     "name": "어반플랜트 합정",
@@ -10057,7 +10387,8 @@
       "220932"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "언더글로우 연남",
@@ -10086,7 +10417,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "오늘애니",
@@ -10116,7 +10448,8 @@
       "224300"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "서점"
   },
   {
     "name": "오레노라멘 본점",
@@ -10146,7 +10479,8 @@
       "1005245"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일본식라면"
   },
   {
     "name": "오복솥뚜껑 홍대점",
@@ -10176,7 +10510,8 @@
       "100165"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "육류,고기요리"
   },
   {
     "name": "오얏키친",
@@ -10206,7 +10541,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "오전오시",
@@ -10236,7 +10572,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "오차야",
@@ -10266,7 +10603,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "오프더월 합정",
@@ -10295,7 +10633,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "온더저니클럽",
@@ -10325,7 +10664,8 @@
       "231392"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "북카페"
   },
   {
     "name": "올더어글리쿠키&트레몽",
@@ -10354,7 +10694,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "옹시미",
@@ -10384,7 +10725,8 @@
       "220712"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "칼국수,만두"
   },
   {
     "name": "우사나 사우나 하우스",
@@ -10413,7 +10755,8 @@
       "223299"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "목욕탕,사우나"
   },
   {
     "name": "우와 연남점",
@@ -10443,7 +10786,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "우와 홍대본점",
@@ -10473,7 +10817,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "위미세라믹스",
@@ -10502,7 +10847,8 @@
       "231955"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "공방"
   },
   {
     "name": "육림촌연탄구이",
@@ -10532,7 +10878,8 @@
       "220733"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "육류,고기요리"
   },
   {
     "name": "이상한 사진관 셀프스튜디오 홍대합정점",
@@ -10561,7 +10908,8 @@
       "223305"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "셀프,대여스튜디오"
   },
   {
     "name": "이원사물",
@@ -10590,7 +10938,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "이츠모라멘",
@@ -10620,7 +10969,8 @@
       "220844"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일본식라면"
   },
   {
     "name": "익익",
@@ -10649,7 +10999,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "일체마부시",
@@ -10679,7 +11030,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "저스티나",
@@ -10708,7 +11060,8 @@
       "220126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "점핑배틀 홍대점",
@@ -10737,7 +11090,8 @@
       "222040"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "오락시설"
   },
   {
     "name": "조앤도슨 연남본점",
@@ -10766,7 +11120,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "지로우 라멘",
@@ -10796,7 +11151,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "진미식당",
@@ -10827,7 +11183,8 @@
       "221642"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "게요리"
   },
   {
     "name": "채그로",
@@ -10857,7 +11214,8 @@
       "231392"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "북카페"
   },
   {
     "name": "철부지붕어빠",
@@ -10886,7 +11244,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "최강금돈까스",
@@ -10916,7 +11275,8 @@
       "220812"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "돈가스"
   },
   {
     "name": "치쿠린 서울",
@@ -10946,7 +11306,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "카레시 합정본점",
@@ -10976,7 +11337,8 @@
       "220856"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카레"
   },
   {
     "name": "카미야",
@@ -11006,7 +11368,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "카밀드",
@@ -11035,7 +11398,8 @@
       "220126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "카에식탁",
@@ -11065,7 +11429,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "카툰플러스 홍대점",
@@ -11095,7 +11460,8 @@
       "1000227"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "만화방"
   },
   {
     "name": "카페 공명 망원책빵",
@@ -11124,7 +11490,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "카페 공명 홍대점",
@@ -11153,7 +11520,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "카페 살리다",
@@ -11182,7 +11550,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "카페 장쌤",
@@ -11211,7 +11580,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "카페 호기심",
@@ -11240,7 +11610,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "카페꼼마 합정점",
@@ -11269,7 +11640,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "커네스브루잉스팟 연남점",
@@ -11299,7 +11671,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "커차그",
@@ -11328,7 +11701,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "커피냅로스터스 연남동",
@@ -11358,7 +11732,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "커피벌스데이",
@@ -11387,7 +11762,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "커피하우스마이샤",
@@ -11416,7 +11792,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "컴피",
@@ -11445,7 +11822,8 @@
       "220126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "코이토",
@@ -11475,7 +11853,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "코테츠",
@@ -11505,7 +11884,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "쿠로 대흥",
@@ -11535,7 +11915,8 @@
       "221129"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "오뎅,꼬치"
   },
   {
     "name": "쿠루리",
@@ -11564,7 +11945,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "쿠시쿠쉬 공덕경의선숲길점",
@@ -11593,7 +11975,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "케이크전문"
   },
   {
     "name": "크레이지카츠",
@@ -11623,7 +12006,8 @@
       "220812"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "돈가스"
   },
   {
     "name": "키친갈매기",
@@ -11653,7 +12037,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "타다이마",
@@ -11683,7 +12068,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "태광식당",
@@ -11712,7 +12098,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "터틀힙 연남",
@@ -11741,7 +12128,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "티노마드",
@@ -11770,7 +12158,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "티크닉",
@@ -11799,7 +12188,8 @@
       "220581"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "홍차전문점"
   },
   {
     "name": "파네트",
@@ -11829,7 +12219,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "팽페르뒤",
@@ -11858,7 +12249,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "페트리코",
@@ -11887,7 +12279,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "포그",
@@ -11917,7 +12310,8 @@
       "220944"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "피자"
   },
   {
     "name": "포토그레이 합정점",
@@ -11946,7 +12340,8 @@
       "223305"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "셀프,대여스튜디오"
   },
   {
     "name": "포트레이트커피바",
@@ -11975,7 +12370,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "폴리 합정",
@@ -12004,7 +12400,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "푸토",
@@ -12034,7 +12431,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "플러피 베이크샵",
@@ -12063,7 +12461,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "플로어 망원",
@@ -12092,7 +12491,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "피자네버슬립스 합정상수점",
@@ -12122,7 +12522,8 @@
       "220944"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "피자"
   },
   {
     "name": "필담",
@@ -12151,7 +12552,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "하루필름 합정점",
@@ -12180,7 +12582,8 @@
       "1005920"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "사진,스튜디오"
   },
   {
     "name": "하카타분코",
@@ -12210,7 +12613,8 @@
       "220844"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일본식라면"
   },
   {
     "name": "하쿠텐라멘",
@@ -12240,7 +12644,8 @@
       "220844"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일본식라면"
   },
   {
     "name": "합정 미삼",
@@ -12270,7 +12675,8 @@
       "220733"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "육류,고기요리"
   },
   {
     "name": "합정 풍윤",
@@ -12301,7 +12707,8 @@
       "1006317"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "장어,먹장어요리"
   },
   {
     "name": "합정옥",
@@ -12331,7 +12738,8 @@
       "220696"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "곰탕,설렁탕"
   },
   {
     "name": "행진",
@@ -12361,7 +12769,8 @@
       "220733"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "육류,고기요리"
   },
   {
     "name": "헤키",
@@ -12391,7 +12800,8 @@
       "220812"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "돈가스"
   },
   {
     "name": "홍대 카페 신이도가",
@@ -12420,7 +12830,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "홍대카페",
@@ -12449,7 +12860,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "홍대파티룸 알파카",
@@ -12479,7 +12891,8 @@
       "1004980"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "장소대여"
   },
   {
     "name": "홍익게장 홍대본점",
@@ -12510,7 +12923,8 @@
       "221642"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "게요리"
   },
   {
     "name": "김광석신촌칼국수 본점",
@@ -12540,7 +12954,8 @@
       "220712"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "칼국수,만두"
   },
   {
     "name": "서울호떡 신촌본점",
@@ -12569,7 +12984,8 @@
       "220191"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "호떡"
   },
   {
     "name": "죠티레스토랑",
@@ -12598,7 +13014,8 @@
       "220118"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "인도음식"
   },
   {
     "name": "대흥손칼국수",
@@ -12628,7 +13045,8 @@
       "220712"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "칼국수,만두"
   },
   {
     "name": "순이네바지락칼국수",
@@ -12658,7 +13076,8 @@
       "220712"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "칼국수,만두"
   },
   {
     "name": "요수정",
@@ -12687,7 +13106,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "정든그릇 본점",
@@ -12717,7 +13137,8 @@
       "220812"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "돈가스"
   },
   {
     "name": "정정 공덕점",
@@ -12746,7 +13167,8 @@
       "220092"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "딤섬,중식만두"
   },
   {
     "name": "불이아 홍대본점",
@@ -12776,7 +13198,8 @@
       "220879"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "비포블루밍",
@@ -12805,7 +13228,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "중화복춘",
@@ -12835,7 +13259,8 @@
       "220861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "티엔미미 홍대점",
@@ -12865,7 +13290,8 @@
       "220861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "타코닷 망원시장본점",
@@ -12895,7 +13321,8 @@
       "220930"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "멕시코,남미음식"
   },
   {
     "name": "구스토타코",
@@ -12925,7 +13352,8 @@
       "220930"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "멕시코,남미음식"
   },
   {
     "name": "슬런치 팩토리 홍대점",
@@ -12954,7 +13382,8 @@
       "220126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "도마 홍대본점",
@@ -12984,7 +13413,8 @@
       "220733"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "육류,고기요리"
   },
   {
     "name": "멧커피 홍대점",
@@ -13013,7 +13443,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "서교동 진향",
@@ -13043,7 +13474,8 @@
       "220861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "옥동식",
@@ -13073,7 +13505,8 @@
       "220623"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "국밥"
   },
   {
     "name": "진진",
@@ -13103,7 +13536,8 @@
       "220861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "천이오겹살 합정본점",
@@ -13133,7 +13567,8 @@
       "220733"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "육류,고기요리"
   },
   {
     "name": "PITC",
@@ -13162,7 +13597,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "리치몬드 과자점 성산본점",
@@ -13192,7 +13628,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "김숙성 대흥본점",
@@ -13223,7 +13660,8 @@
       "221458"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "돼지고기구이"
   },
   {
     "name": "비로소커피",
@@ -13252,7 +13690,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "고든베넷",
@@ -13281,7 +13720,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "리틀방콕 공덕경의선숲길점",
@@ -13310,7 +13750,8 @@
       "220124"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "태국음식"
   },
   {
     "name": "마포육감식당",
@@ -13341,7 +13782,8 @@
       "221458"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "돼지고기구이"
   },
   {
     "name": "교다이야",
@@ -13371,7 +13813,8 @@
       "220838"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "우동,소바"
   },
   {
     "name": "뉴욕아파트먼트",
@@ -13400,7 +13843,8 @@
       "220126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "스파카나폴리 합정",
@@ -13430,7 +13874,8 @@
       "220913"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "이탈리아음식"
   },
   {
     "name": "오스테리아샘킴",
@@ -13459,7 +13904,8 @@
       "220126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "고냉지",
@@ -13489,7 +13935,8 @@
       "220658"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "찌개,전골"
   },
   {
     "name": "담솥 신촌점",
@@ -13518,7 +13965,8 @@
       "1006416"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "렛미얼론",
@@ -13547,7 +13995,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "미도파",
@@ -13576,7 +14025,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "미스터서왕만두",
@@ -13605,7 +14055,8 @@
       "220189"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "만두"
   },
   {
     "name": "비플러스",
@@ -13634,7 +14085,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "새라울",
@@ -13663,7 +14115,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "소바연구소 메밀칼국수",
@@ -13693,7 +14146,8 @@
       "220838"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "우동,소바"
   },
   {
     "name": "숲속한방랜드",
@@ -13722,7 +14176,8 @@
       "223300"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "찜질방"
   },
   {
     "name": "스웨이커피스테이션",
@@ -13751,7 +14206,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "식물가 테라스",
@@ -13780,7 +14236,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "신촌브루스",
@@ -13809,7 +14266,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "신촌수제비",
@@ -13838,7 +14296,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "우리는 모두 친구 연희",
@@ -13868,7 +14327,8 @@
       "220850"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "초밥,롤"
   },
   {
     "name": "카페페라",
@@ -13897,7 +14357,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "카페페라유니크",
@@ -13926,7 +14387,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "카페폭포",
@@ -13955,7 +14417,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "파파노다이닝",
@@ -13985,7 +14448,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "포크엔핑거스",
@@ -14015,7 +14479,8 @@
       "220932"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "브런치"
   },
   {
     "name": "푸어링아웃 메라키",
@@ -14044,7 +14509,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "푸어링아웃 본점",
@@ -14073,7 +14539,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "MAILLET",
@@ -14109,7 +14576,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "MOTT 32 SEOUL",
@@ -14146,7 +14614,8 @@
       "220861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "가온가옥 서초점",
@@ -14176,7 +14645,8 @@
       "220696"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "곰탕,설렁탕"
   },
   {
     "name": "강남교자 본점",
@@ -14206,7 +14676,8 @@
       "220713"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "칼국수,만두"
   },
   {
     "name": "강남역 흑백 셀프사진관 데이트코스 오디티모드",
@@ -14235,7 +14706,8 @@
       "223305"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "셀프,대여스튜디오"
   },
   {
     "name": "고에몬 강남점",
@@ -14266,7 +14738,8 @@
       "230079"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "스파게티,파스타전문"
   },
   {
     "name": "김수사 신세계 강남점",
@@ -14303,7 +14776,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "김영모과자점 서초성당점",
@@ -14340,7 +14814,8 @@
       "230476"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "김인복의광평 강남직영점",
@@ -14370,7 +14845,8 @@
       "220733"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "육류,고기요리"
   },
   {
     "name": "담장옆에국화꽃 파미에점",
@@ -14406,7 +14882,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "더호감",
@@ -14435,7 +14912,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "디어밀",
@@ -14465,7 +14943,8 @@
       "230734"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "다이어트,샐러드"
   },
   {
     "name": "딘타이펑 강남점",
@@ -14495,7 +14974,8 @@
       "220870"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "리샨 삼성타운점",
@@ -14525,7 +15005,8 @@
       "220861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "마음은콩밭에",
@@ -14561,7 +15042,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "메가박스 강남",
@@ -14591,7 +15073,8 @@
       "221899"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "영화관"
   },
   {
     "name": "미나미 서초점",
@@ -14628,7 +15111,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "미도한우함박",
@@ -14665,7 +15149,8 @@
       "220934"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "스테이크,립"
   },
   {
     "name": "서관면옥 교대본점",
@@ -14695,7 +15180,8 @@
       "220594"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "육류,고기요리"
   },
   {
     "name": "서래곱창 본점",
@@ -14726,7 +15212,8 @@
       "221540"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "곱창,막창,양"
   },
   {
     "name": "서울붕어베이커리 서초",
@@ -14756,7 +15243,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "손수동",
@@ -14793,7 +15281,8 @@
       "220838"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "우동,소바"
   },
   {
     "name": "송탄부대찌개와보쌈 강남역점",
@@ -14823,7 +15312,8 @@
       "220660"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "찌개,전골"
   },
   {
     "name": "쉐프조 신세계백화점 강남점",
@@ -14853,7 +15343,8 @@
       "221177"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "케이크전문"
   },
   {
     "name": "스바루",
@@ -14890,7 +15381,8 @@
       "220838"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "우동,소바"
   },
   {
     "name": "스시마이우 본점",
@@ -14920,7 +15412,8 @@
       "1000354"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "초밥,롤"
   },
   {
     "name": "스시쇼우",
@@ -14957,7 +15450,8 @@
       "220850"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "초밥,롤"
   },
   {
     "name": "스타벅스 서울웨이브아트센터점",
@@ -14987,7 +15481,8 @@
       "221275"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "시래향",
@@ -15017,7 +15512,8 @@
       "220594"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한정식"
   },
   {
     "name": "신숙",
@@ -15054,7 +15550,8 @@
       "220712"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "칼국수,만두"
   },
   {
     "name": "엔트런스",
@@ -15091,7 +15588,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "오디움",
@@ -15121,7 +15619,8 @@
       "221884"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "박물관"
   },
   {
     "name": "오뗄두스 강남더인피닛스퀘어점",
@@ -15158,7 +15657,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "오뗄두스 서래점",
@@ -15195,7 +15695,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "오티티관 강남본점 OTT",
@@ -15225,7 +15726,8 @@
       "225861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "게임"
   },
   {
     "name": "우나기 욘다이메 키쿠카와 고속터미널점",
@@ -15255,7 +15757,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "원베일리 인바이트 스카이 11 카페",
@@ -15284,7 +15787,8 @@
       "221859"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "복합문화공간"
   },
   {
     "name": "웰니스하우스 서울",
@@ -15313,7 +15817,8 @@
       "223669"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "화장품,향수"
   },
   {
     "name": "이디야커피 로얄마리나한강점",
@@ -15343,7 +15848,8 @@
       "221288"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "임병주산동칼국수",
@@ -15373,7 +15879,8 @@
       "220712"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "칼국수,만두"
   },
   {
     "name": "자카페",
@@ -15402,7 +15909,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "장꼬방",
@@ -15439,7 +15947,8 @@
       "221393"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "빙수"
   },
   {
     "name": "잭슨피자 서초점",
@@ -15469,7 +15978,8 @@
       "1005511"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "피자"
   },
   {
     "name": "점핑배틀 강남1호점",
@@ -15498,7 +16008,8 @@
       "222040"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "오락시설"
   },
   {
     "name": "조양관한정식 강남본점",
@@ -15528,7 +16039,8 @@
       "220594"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한정식"
   },
   {
     "name": "청류벽",
@@ -15558,7 +16070,8 @@
       "220656"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "막국수"
   },
   {
     "name": "타치바나 하우스오브신세계 강남",
@@ -15595,7 +16108,8 @@
       "220844"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일본식라면"
   },
   {
     "name": "피양옥 강남역점",
@@ -15624,7 +16138,8 @@
       "220080"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "이북음식"
   },
   {
     "name": "피자페이스오프 교대점",
@@ -15654,7 +16169,8 @@
       "220944"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "피자"
   },
   {
     "name": "하이디하우스",
@@ -15683,7 +16199,8 @@
       "222023"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "스포츠센터"
   },
   {
     "name": "ChatGPT 닷생본부",
@@ -15711,7 +16228,8 @@
       "1006684"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "팝업스토어"
   },
   {
     "name": "T 팩토리 성수",
@@ -15740,7 +16258,8 @@
       "221859"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "복합문화공간"
   },
   {
     "name": "UGG 성수 팝업",
@@ -15769,7 +16288,8 @@
       "1006703"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "패션 팝업"
   },
   {
     "name": "고로고로 성수",
@@ -15799,7 +16319,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "고우성수",
@@ -15828,7 +16349,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "규카츠정 성수점",
@@ -15858,7 +16380,8 @@
       "1006018"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "금금 성수점",
@@ -15887,7 +16410,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "능동미나리 성수지점",
@@ -15916,7 +16440,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "달임막",
@@ -15946,7 +16471,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "대엽 성수",
@@ -15975,7 +16501,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "데이릿 성수",
@@ -16004,7 +16531,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "데이지크 성수 플래그십스토어",
@@ -16033,7 +16561,8 @@
       "223669"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "화장품,향수"
   },
   {
     "name": "도도한면 성수본점",
@@ -16063,7 +16592,8 @@
       "220838"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "우동,소바"
   },
   {
     "name": "도믹스",
@@ -16093,7 +16623,8 @@
       "221119"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "와인"
   },
   {
     "name": "디올 성수",
@@ -16123,7 +16654,8 @@
       "1003331"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "종합패션"
   },
   {
     "name": "라무라 성수",
@@ -16153,7 +16685,8 @@
       "220844"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일본식라면"
   },
   {
     "name": "라성보석사우나",
@@ -16182,7 +16715,8 @@
       "223300"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "찜질방"
   },
   {
     "name": "로우키 성수점",
@@ -16212,7 +16746,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "리브리에 블랙",
@@ -16241,7 +16776,8 @@
       "223302"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "사진,스튜디오"
   },
   {
     "name": "만두전빵",
@@ -16270,7 +16806,8 @@
       "220189"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "만두"
   },
   {
     "name": "말방국밥 성수본점",
@@ -16300,7 +16837,8 @@
       "220623"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "국밥"
   },
   {
     "name": "맷돌",
@@ -16330,7 +16868,8 @@
       "220930"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "멕시코,남미음식"
   },
   {
     "name": "메이타왕에그타르트스토어 성수본점",
@@ -16360,7 +16899,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "버티샌드위치하우스",
@@ -16390,7 +16930,8 @@
       "220994"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "샌드위치"
   },
   {
     "name": "벱",
@@ -16419,7 +16960,8 @@
       "220103"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베트남음식"
   },
   {
     "name": "샤넬 홀리데이 팝업",
@@ -16448,7 +16990,8 @@
       "231474"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "화장품,향수"
   },
   {
     "name": "샤론 성수",
@@ -16477,7 +17020,8 @@
       "220189"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "만두"
   },
   {
     "name": "샤브인서울 성수점",
@@ -16507,7 +17051,8 @@
       "220821"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "샤브샤브"
   },
   {
     "name": "성수다락",
@@ -16536,7 +17081,8 @@
       "220126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "성수동대림창고갤러리",
@@ -16565,7 +17111,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "세스크멘슬",
@@ -16594,7 +17141,8 @@
       "220126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "소문난성수감자탕",
@@ -16624,7 +17172,8 @@
       "220681"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "감자탕"
   },
   {
     "name": "소인수서울 성수 본점",
@@ -16655,7 +17204,8 @@
       "221540"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "곱창,막창,양"
   },
   {
     "name": "스아게 성수점",
@@ -16685,7 +17235,8 @@
       "101208"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카레"
   },
   {
     "name": "스케줄 성수",
@@ -16714,7 +17265,8 @@
       "220126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "스탠다드브레드 성수",
@@ -16743,7 +17295,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "식당 오츠",
@@ -16773,7 +17326,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "아무튼겨울",
@@ -16803,7 +17357,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "어니언 성수",
@@ -16832,7 +17387,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "언라인",
@@ -16861,7 +17417,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "오야 성수",
@@ -16891,7 +17448,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "우시야 성수점",
@@ -16922,7 +17480,8 @@
       "1005669"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "소고기구이"
   },
   {
     "name": "이북집찹쌀순대",
@@ -16953,7 +17512,8 @@
       "221546"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "순대,순댓국"
   },
   {
     "name": "자연도소금빵in 성수",
@@ -16983,7 +17543,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "잠수교집 성수 직영점",
@@ -17014,7 +17575,8 @@
       "1005530"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "돼지고기구이"
   },
   {
     "name": "조조칼국수 성수점",
@@ -17044,7 +17606,8 @@
       "1005887"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "칼국수,만두"
   },
   {
     "name": "죠죠 성수점",
@@ -17074,7 +17637,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "천상가옥",
@@ -17103,7 +17667,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "천하제일 솥뚜껑",
@@ -17132,7 +17697,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "쵸리상경",
@@ -17161,7 +17727,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "커피냅로스터스 성수",
@@ -17190,7 +17757,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "코치",
@@ -17220,7 +17788,8 @@
       "220847"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식튀김,꼬치"
   },
   {
     "name": "쿠코",
@@ -17249,7 +17818,8 @@
       "220126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "키스 서울",
@@ -17278,7 +17848,8 @@
       "223633"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "패션"
   },
   {
     "name": "키키노히호",
@@ -17308,7 +17879,8 @@
       "220844"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일본식라면"
   },
   {
     "name": "탐광",
@@ -17338,7 +17910,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "틸테이블",
@@ -17368,7 +17941,8 @@
       "224443"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "원예,화훼농원"
   },
   {
     "name": "팀홀튼 밴프 타운 성수점",
@@ -17398,7 +17972,8 @@
       "1006368"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "프레고클럽",
@@ -17428,7 +18003,8 @@
       "220913"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "이탈리아음식"
   },
   {
     "name": "플르서라구뜨",
@@ -17457,7 +18033,8 @@
       "220126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "할머니의 레시피",
@@ -17487,7 +18064,8 @@
       "230043"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "백반,가정식"
   },
   {
     "name": "행복한식당",
@@ -17516,7 +18094,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "소요재",
@@ -17545,7 +18124,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "전통만두국이상조",
@@ -17575,7 +18155,8 @@
       "220712"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "칼국수,만두"
   },
   {
     "name": "케이브 료칸 호텔 by 아늑 성신여대",
@@ -17604,7 +18185,8 @@
       "222293"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "2급"
   },
   {
     "name": "푸에블로",
@@ -17633,7 +18215,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "그래픽 바이 대신",
@@ -17662,7 +18245,8 @@
       "222438"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "도서관"
   },
   {
     "name": "노티드 잠실롯데월드몰점",
@@ -17692,7 +18276,8 @@
       "1005039"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "단디",
@@ -17722,7 +18307,8 @@
       "230615"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "더빛남",
@@ -17751,7 +18337,8 @@
       "220103"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베트남음식"
   },
   {
     "name": "띰 카페 바이 원플레이 잠실점",
@@ -17780,7 +18367,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "롯데월드 어드벤처",
@@ -17810,7 +18398,8 @@
       "1000210"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "테마파크"
   },
   {
     "name": "릭더스푼",
@@ -17840,7 +18429,8 @@
       "1006040"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "브런치카페"
   },
   {
     "name": "모던눌랑 잠실점",
@@ -17870,7 +18460,8 @@
       "220861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "밸런티 송파 본점",
@@ -17899,7 +18490,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "비터솔트",
@@ -17929,7 +18521,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "시스스시 송리단길점",
@@ -17959,7 +18552,8 @@
       "220850"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "초밥,롤"
   },
   {
     "name": "아쿠아가든카페 롯데월드몰점",
@@ -17988,7 +18582,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "올림픽공원 나홀로나무",
@@ -18017,7 +18612,8 @@
       "222147"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "관람,체험"
   },
   {
     "name": "캐롤스",
@@ -18046,7 +18642,8 @@
       "220141"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "패밀리레스토랑"
   },
   {
     "name": "크레뮤 클럽",
@@ -18075,7 +18672,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "티파니앤코 '하우스 오브 아이콘' 홀리데이 카페",
@@ -18104,7 +18702,8 @@
       "1006702"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "주얼리 팝업"
   },
   {
     "name": "강변서재",
@@ -18133,7 +18732,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "글래드 여의도",
@@ -18162,7 +18762,8 @@
       "100158"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "4성급"
   },
   {
     "name": "다미",
@@ -18191,7 +18792,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "대관원",
@@ -18221,7 +18823,8 @@
       "220861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "레이어드 여의도",
@@ -18250,7 +18853,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "로스톤",
@@ -18279,7 +18883,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "르뵈프",
@@ -18308,7 +18913,8 @@
       "220126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "리스닝룸 바이 오드 더현대 서울",
@@ -18338,7 +18944,8 @@
       "223985"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "영상,음향가전"
   },
   {
     "name": "마사비스 더현대서울 팝업",
@@ -18368,7 +18975,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "비틀스타코 현대백화점 더현대 서울",
@@ -18398,7 +19006,8 @@
       "220930"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "멕시코,남미음식"
   },
   {
     "name": "솔솥 여의도점",
@@ -18427,7 +19036,8 @@
       "1005097"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "스테이 패스포트 익스프레스 스파 당산",
@@ -18455,7 +19065,8 @@
       "221948"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "민박"
   },
   {
     "name": "아루히",
@@ -18485,7 +19096,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "아루히 니와",
@@ -18515,7 +19127,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "아오리의행방불명 여의도점",
@@ -18545,7 +19158,8 @@
       "1000264"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일본식라면"
   },
   {
     "name": "아크앤북 TP타워여의도점",
@@ -18575,7 +19189,8 @@
       "1005963"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "서점"
   },
   {
     "name": "예빈당 여의도한강공원점",
@@ -18604,7 +19219,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "오니기리 고리짱 더현대서울점",
@@ -18634,7 +19250,8 @@
       "220832"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "오니기리"
   },
   {
     "name": "오리지널팬케이크하우스 여의도IFC몰점",
@@ -18663,7 +19280,8 @@
       "1005465"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "우니도 더현대 서울",
@@ -18693,7 +19311,8 @@
       "230615"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "덮밥"
   },
   {
     "name": "이나니와요스케",
@@ -18723,7 +19342,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "이쿠라 더현대서울점",
@@ -18753,7 +19373,8 @@
       "220836"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "오므라이스"
   },
   {
     "name": "주렁주렁 동물원 영등포점",
@@ -18783,7 +19404,8 @@
       "1006511"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "동물원"
   },
   {
     "name": "진스키야키 여의도점",
@@ -18813,7 +19435,8 @@
       "220821"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "샤브샤브"
   },
   {
     "name": "진주집",
@@ -18843,7 +19466,8 @@
       "220628"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "국수"
   },
   {
     "name": "진진만두 국회점",
@@ -18872,7 +19496,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "카페꼼마 여의도신영증권점",
@@ -18901,7 +19526,8 @@
       "1005896"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "켄싱턴호텔 여의도 뉴욕뉴욕",
@@ -18931,7 +19557,8 @@
       "220934"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "스테이크,립"
   },
   {
     "name": "콘래드 서울 10G",
@@ -18960,7 +19587,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "콩두50",
@@ -18996,7 +19624,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "하얀과자점",
@@ -19025,7 +19654,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "후라토식당 여의도직영점",
@@ -19055,7 +19685,8 @@
       "1005305"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "조선빙고",
@@ -19084,7 +19715,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "호우섬 더현대서울점",
@@ -19114,7 +19746,8 @@
       "1005612"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "SAAN 1",
@@ -19143,7 +19776,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "cafe heulg 카페 흙",
@@ -19173,7 +19807,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "mtl 효창",
@@ -19202,7 +19837,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "갯마을 한강로점",
@@ -19232,7 +19868,8 @@
       "220712"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "칼국수,만두"
   },
   {
     "name": "그라운드시소 한남",
@@ -19261,7 +19898,8 @@
       "221852"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "전시관"
   },
   {
     "name": "능동미나리 신용산점",
@@ -19290,7 +19928,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "더미쓰리",
@@ -19319,7 +19958,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "디거이즈디깅",
@@ -19349,7 +19989,8 @@
       "221116"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "바(BAR)"
   },
   {
     "name": "레인리포트 경리단",
@@ -19378,7 +20019,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "로씨",
@@ -19407,7 +20049,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "르몽블랑",
@@ -19436,7 +20079,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "리버힐스파 웰니스센터",
@@ -19466,7 +20110,8 @@
       "223466"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "피부,체형관리"
   },
   {
     "name": "리움미술관",
@@ -19496,7 +20141,8 @@
       "229126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "미술관"
   },
   {
     "name": "몽탄",
@@ -19526,7 +20172,8 @@
       "220733"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "육류,고기요리"
   },
   {
     "name": "무니",
@@ -19555,7 +20202,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "보니스피자펍",
@@ -19585,7 +20233,8 @@
       "220944"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "피자"
   },
   {
     "name": "쉘터 해방촌",
@@ -19615,7 +20264,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "스타벅스 더남산서울타워점",
@@ -19645,7 +20295,8 @@
       "221275"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "스테이 패스포트 이태원 호텔 앤 스파",
@@ -19673,7 +20324,8 @@
       "221948"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "민박"
   },
   {
     "name": "양복점 용산점",
@@ -19703,7 +20355,8 @@
       "230767"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양꼬치"
   },
   {
     "name": "어반플랜트 한강대교점",
@@ -19733,7 +20386,8 @@
       "1006040"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "브런치카페"
   },
   {
     "name": "온택",
@@ -19763,7 +20417,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "용산삼계탕",
@@ -19794,7 +20449,8 @@
       "221606"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "백숙,삼계탕"
   },
   {
     "name": "죠죠 용산점",
@@ -19824,7 +20480,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "콤포타블 커피 남산",
@@ -19853,7 +20510,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "크리스피포크타운",
@@ -19883,7 +20541,8 @@
       "220930"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "멕시코,남미음식"
   },
   {
     "name": "파티세리 뮤흐",
@@ -19913,7 +20572,8 @@
       "221177"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "케이크전문"
   },
   {
     "name": "피롤츠커피하우스 숙대입구역점",
@@ -19942,7 +20602,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "하우스 오브 와일드",
@@ -19971,7 +20632,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "현대카드 뮤직 라이브러리",
@@ -20000,7 +20662,8 @@
       "222443"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "도서관"
   },
   {
     "name": "히츠지야 용산점",
@@ -20030,7 +20693,8 @@
       "220733"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "육류,고기요리"
   },
   {
     "name": "도토리 용산점",
@@ -20059,7 +20723,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "꺼거",
@@ -20089,7 +20754,8 @@
       "220861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "미미옥 신용산점",
@@ -20118,7 +20784,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "콤포트",
@@ -20148,7 +20815,8 @@
       "225950"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "전시,행사대행"
   },
   {
     "name": "롱브레드 은평한옥마을점",
@@ -20178,7 +20846,8 @@
       "220932"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "브런치"
   },
   {
     "name": "생활서가",
@@ -20206,7 +20875,8 @@
       "221949"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "전통숙소"
   },
   {
     "name": "일루와유 달보루",
@@ -20234,7 +20904,8 @@
       "221954"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "게스트하우스"
   },
   {
     "name": "감도 동묘본점",
@@ -20264,7 +20935,8 @@
       "220628"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "국수"
   },
   {
     "name": "개뿔",
@@ -20294,7 +20966,8 @@
       "221432"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "갤러리카페"
   },
   {
     "name": "거처",
@@ -20323,7 +20996,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "고량주관 종로 본점",
@@ -20353,7 +21027,8 @@
       "220861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "고우헌",
@@ -20381,7 +21056,8 @@
       "221949"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "전통숙소"
   },
   {
     "name": "깡통만두",
@@ -20410,7 +21086,8 @@
       "220189"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "만두"
   },
   {
     "name": "꿰레",
@@ -20440,7 +21117,8 @@
       "220930"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "멕시코,남미음식"
   },
   {
     "name": "노우즈 창덕",
@@ -20469,7 +21147,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "다소곳스테이",
@@ -20497,7 +21176,8 @@
       "221949"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "전통숙소"
   },
   {
     "name": "더박스 멀티룸카페",
@@ -20526,7 +21206,8 @@
       "222046"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "멀티방"
   },
   {
     "name": "더채 : 라이브러리",
@@ -20554,7 +21235,8 @@
       "221949"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "전통숙소"
   },
   {
     "name": "도넛정수 창신",
@@ -20583,7 +21265,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "도량",
@@ -20613,7 +21296,8 @@
       "220861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "도미인 EXPRESS 서울 인사동",
@@ -20642,7 +21326,8 @@
       "100152"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "3성급"
   },
   {
     "name": "독립밀방 익선",
@@ -20671,7 +21356,8 @@
       "220126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "동묘가라지",
@@ -20701,7 +21387,8 @@
       "220944"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "피자"
   },
   {
     "name": "동묘마케트",
@@ -20731,7 +21418,8 @@
       "221119"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "와인"
   },
   {
     "name": "동묘문 동묘",
@@ -20761,7 +21449,8 @@
       "220861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "동묘집",
@@ -20790,7 +21479,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "띡",
@@ -20819,7 +21509,8 @@
       "220126"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "만리지화",
@@ -20848,7 +21539,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "명란식당",
@@ -20877,7 +21569,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "모던샤브하우스 광화문D타워점",
@@ -20907,7 +21600,8 @@
       "220821"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "샤브샤브"
   },
   {
     "name": "문향재",
@@ -20935,7 +21629,8 @@
       "221949"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "전통숙소"
   },
   {
     "name": "뭉치",
@@ -20964,7 +21659,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "뮤옥",
@@ -20992,7 +21688,8 @@
       "221949"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "전통숙소"
   },
   {
     "name": "반쥴",
@@ -21022,7 +21719,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "배불 BAEBOOL",
@@ -21051,7 +21749,8 @@
       "221731"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "퓨전음식"
   },
   {
     "name": "배오개 베이커리",
@@ -21080,7 +21779,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "별하루",
@@ -21108,7 +21808,8 @@
       "221949"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "전통숙소"
   },
   {
     "name": "복이네",
@@ -21137,7 +21838,8 @@
       "220187"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "떡볶이"
   },
   {
     "name": "빠뜨로",
@@ -21166,7 +21868,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "빠리가옥",
@@ -21195,7 +21898,8 @@
       "220129"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "프랑스음식"
   },
   {
     "name": "산1-1",
@@ -21224,7 +21928,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "산마루 놀이터",
@@ -21254,7 +21959,8 @@
       "222195"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "근린공원"
   },
   {
     "name": "서라방",
@@ -21283,7 +21989,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "소울굴",
@@ -21313,7 +22020,8 @@
       "221116"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "바(BAR)"
   },
   {
     "name": "소하염전",
@@ -21342,7 +22050,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "스테이 다반사",
@@ -21370,7 +22079,8 @@
       "221949"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "전통숙소"
   },
   {
     "name": "스테이 바람숨",
@@ -21398,7 +22108,8 @@
       "221949"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "전통숙소"
   },
   {
     "name": "스테이 어플로트",
@@ -21426,7 +22137,8 @@
       "221949"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "전통숙소"
   },
   {
     "name": "식물",
@@ -21456,7 +22168,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "아늑 호텔 앤 스파 서울 종로 안국 1호점",
@@ -21485,7 +22198,8 @@
       "222293"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "2급"
   },
   {
     "name": "아마츄어작업실 청계점",
@@ -21515,7 +22229,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "아트만",
@@ -21545,7 +22260,8 @@
       "221119"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "와인"
   },
   {
     "name": "오뉴",
@@ -21574,7 +22290,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "복합문화공간"
   },
   {
     "name": "온169",
@@ -21602,7 +22319,8 @@
       "221949"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "전통숙소"
   },
   {
     "name": "올덴브라운 동묘점",
@@ -21631,7 +22349,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "우뮬 혜화",
@@ -21660,7 +22379,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "우치야",
@@ -21690,7 +22410,8 @@
       "220804"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "익선애뜻",
@@ -21719,7 +22440,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "일미식당",
@@ -21749,7 +22471,8 @@
       "230043"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "백반,가정식"
   },
   {
     "name": "자하손만두",
@@ -21778,7 +22501,8 @@
       "220189"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "만두"
   },
   {
     "name": "잘빠진메밀 서순라길점",
@@ -21807,7 +22531,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "조앤도슨 광화문점",
@@ -21836,7 +22561,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "존앤마크 동묘",
@@ -21865,7 +22591,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "진중 우육면관 광화문점",
@@ -21894,7 +22621,8 @@
       "220094"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "아시아음식"
   },
   {
     "name": "차차티클럽 창신한옥",
@@ -21923,7 +22651,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "창신동문구완구시장",
@@ -21953,7 +22682,8 @@
       "229326"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "시장"
   },
   {
     "name": "창창",
@@ -21983,7 +22713,8 @@
       "220861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "청수당스테이 북촌",
@@ -22011,7 +22742,8 @@
       "221949"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "전통숙소"
   },
   {
     "name": "테르트르",
@@ -22041,7 +22773,8 @@
       "221212"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "트마리",
@@ -22070,7 +22803,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "파이키",
@@ -22100,7 +22834,8 @@
       "231392"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "북카페"
   },
   {
     "name": "펠트커피 서촌점",
@@ -22129,7 +22864,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "하녹운",
@@ -22157,7 +22893,8 @@
       "221949"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "전통숙소"
   },
   {
     "name": "한국통닭 숭인동본점",
@@ -22186,7 +22923,8 @@
       "1002726"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "치킨,닭강정"
   },
   {
     "name": "할매집",
@@ -22215,7 +22953,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "헤리티지클럽",
@@ -22244,7 +22983,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "현현재",
@@ -22272,7 +23012,8 @@
       "221949"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "전통숙소"
   },
   {
     "name": "호올스하우스",
@@ -22301,7 +23042,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "효옥",
@@ -22329,7 +23071,8 @@
       "221949"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "전통숙소"
   },
   {
     "name": "후미진",
@@ -22357,7 +23100,8 @@
       "221949"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "전통숙소"
   },
   {
     "name": "UH 스위트 더 명동",
@@ -22385,7 +23129,8 @@
       "221958"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "기타숙박업"
   },
   {
     "name": "금돼지식당",
@@ -22416,7 +23161,8 @@
       "221458"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "돼지고기구이"
   },
   {
     "name": "다케오 호르몬 데판야끼",
@@ -22446,7 +23192,8 @@
       "220733"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "육류,고기요리"
   },
   {
     "name": "마이시크릿덴",
@@ -22476,7 +23223,8 @@
       "221119"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "와인"
   },
   {
     "name": "산청숯불가든 을지로",
@@ -22506,7 +23254,8 @@
       "220733"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "육류,고기요리"
   },
   {
     "name": "스타벅스 장충라운지R점",
@@ -22536,7 +23285,8 @@
       "221275"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페"
   },
   {
     "name": "스테이 패스포트 신당 료칸",
@@ -22564,7 +23314,8 @@
       "221948"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "민박"
   },
   {
     "name": "스파렉스 굿모닝시티",
@@ -22593,7 +23344,8 @@
       "223300"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "찜질방"
   },
   {
     "name": "알렉스룸",
@@ -22622,7 +23374,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "우래옥",
@@ -22652,7 +23405,8 @@
       "220645"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "냉면"
   },
   {
     "name": "초류향",
@@ -22682,7 +23436,8 @@
       "220861"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "중식당"
   },
   {
     "name": "커피출판사",
@@ -22711,7 +23466,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "트웰브 남산점",
@@ -22741,7 +23497,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "피뽀",
@@ -22771,7 +23528,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "서령 본점",
@@ -22800,7 +23558,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "한식"
   },
   {
     "name": "소과당 강남본점",
@@ -22829,7 +23588,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "램랜드",
@@ -22860,7 +23620,8 @@
       "1002802"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "양갈비"
   },
   {
     "name": "청진동해장국 신촌점",
@@ -22890,7 +23651,8 @@
       "231461"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "해장국"
   },
   {
     "name": "쿠라",
@@ -22920,7 +23682,8 @@
       "221121"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "이자카야"
   },
   {
     "name": "홍두깨칼국수",
@@ -22950,7 +23713,8 @@
       "220712"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "칼국수,만두"
   },
   {
     "name": "개성손만두 마포점",
@@ -22980,7 +23744,8 @@
       "1000418"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "칼국수,만두"
   },
   {
     "name": "고등어김치찜전문점군자네",
@@ -23010,7 +23775,8 @@
       "220659"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "찌개,전골"
   },
   {
     "name": "숲길해장",
@@ -23040,7 +23806,8 @@
       "220693"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "해장국"
   },
   {
     "name": "스키당 대흥점",
@@ -23070,7 +23837,8 @@
       "220821"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "일식당"
   },
   {
     "name": "포도원삼계탕",
@@ -23101,7 +23869,8 @@
       "221606"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "백숙,삼계탕"
   },
   {
     "name": "로쏘 1924 나폴리 화덕피자 홍대점",
@@ -23131,7 +23900,8 @@
       "220944"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "피자"
   },
   {
     "name": "서강곱창",
@@ -23162,7 +23932,8 @@
       "221540"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "곱창,막창,양"
   },
   {
     "name": "포옹남",
@@ -23191,7 +23962,8 @@
       "1005884"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "베트남음식"
   },
   {
     "name": "매일스시횟집",
@@ -23222,7 +23994,8 @@
       "221629"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "생선회"
   },
   {
     "name": "미가",
@@ -23251,7 +24024,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "한식"
   },
   {
     "name": "옥면가",
@@ -23280,7 +24054,8 @@
       "220053"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "한식"
   },
   {
     "name": "을밀대 평양냉면",
@@ -23310,7 +24085,8 @@
       "220645"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "냉면"
   },
   {
     "name": "찌마기 공덕점",
@@ -23341,7 +24117,8 @@
       "221674"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "조개요리"
   },
   {
     "name": "최고집 염리점",
@@ -23371,7 +24148,8 @@
       "220733"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "육류,고기요리"
   },
   {
     "name": "오션블리스",
@@ -23399,7 +24177,8 @@
       "221947"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "펜션"
   },
   {
     "name": "수린재",
@@ -23427,7 +24206,8 @@
       "221949"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "전통숙소"
   },
   {
     "name": "인스파이어 엔터테인먼트 리조트",
@@ -23456,7 +24236,8 @@
       "100131"
     ],
     "available": true,
-    "isIndoor": false
+    "isIndoor": false,
+    "subcategory": "5성급"
   },
   {
     "name": "파라다이스시티 씨메르",
@@ -23486,7 +24267,8 @@
       "232110"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "워터파크"
   },
   {
     "name": "전주한옥스테이 담길",
@@ -23514,7 +24296,8 @@
       "221947"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "펜션"
   },
   {
     "name": "헤이, 서귀포",
@@ -23543,7 +24326,8 @@
       "222293"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "3급"
   },
   {
     "name": "해어름",
@@ -23572,7 +24356,8 @@
       "220563"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "베이커리카페 공간",
@@ -23602,7 +24387,8 @@
       "221161"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "베이커리"
   },
   {
     "name": "상선고택",
@@ -23630,6 +24416,7 @@
       "221949"
     ],
     "available": true,
-    "isIndoor": true
+    "isIndoor": true,
+    "subcategory": "전통숙소"
   }
 ]
