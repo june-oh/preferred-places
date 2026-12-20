@@ -6,26 +6,28 @@ import re
 import time
 from pathlib import Path
 from urllib.error import HTTPError
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parent
 API = "https://pages.map.naver.com/save-pages/api/maps-bookmark/v3/shares"
 
 
+HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+           "Referer": "https://map.naver.com/", "Accept": "application/json, text/plain, */*", "Accept-Language": "ko-KR,ko;q=0.9"}
 PAGE = 100  # Large single requests (limit=700+) intermittently return HTTP 500; pages of 100 via `start` are reliable.
 
 
 def get_page(source, start, position):
-    for attempt in range(5):
+    for attempt in range(8):
         try:
-            with urlopen(f"{API}/{source}/bookmarks?limit={PAGE}&start={start}", timeout=30) as response:
+            with urlopen(Request(f"{API}/{source}/bookmarks?limit={PAGE}&start={start}", headers=HEADERS), timeout=30) as response:
                 return json.load(response)
         except HTTPError as error:
             reason = f"HTTP {error.code}"
         except (OSError, ValueError) as error:
             reason = type(error).__name__
         print(f"Folder {position}, start {start}, attempt {attempt + 1}: {reason}", flush=True)
-        time.sleep(2 ** attempt)
+        time.sleep(min(60, 3 * 2 ** attempt))
     raise SystemExit("Source unavailable or incomplete; retaining published snapshot.")
 
 
