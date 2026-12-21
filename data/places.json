@@ -17701,6 +17701,36 @@
     "subcategory": "한식"
   },
   {
+    "name": "체키 성수",
+    "region": "서울 성동구",
+    "category": "여가",
+    "url": "https://map.naver.com/p/entry/place/2086919917",
+    "sid": "2086919917",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1797811798000,
+        "lastUpdateTime": 1797811799000,
+        "useTime": 1797811799000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 연무장3길 13",
+    "px": 127.0516694,
+    "py": 37.5449176,
+    "type": "place",
+    "mcid": "ENTERTAINMENT",
+    "rcode": "09200115",
+    "cidPath": [
+      "221986",
+      "221989",
+      "222040"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "오락시설"
+  },
+  {
     "name": "쵸리상경",
     "region": "서울 성동구",
     "category": "음식점",
