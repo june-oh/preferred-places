@@ -809,8 +809,8 @@
 - [최고집 염리점](https://map.naver.com/p/entry/place/1041077031) · 서울특별시 마포구 염리동 148-32 · 음식점 · 육류,고기요리 · ㅇㅈ
 - [오션블리스](https://map.naver.com/p/entry/place/2048518401) · 울산 울주군 당물길 33-25 · 숙박 · 펜션 · ㅇㅈ
 - [수린재](https://map.naver.com/p/entry/place/1019781429) · 인천 강화군 길상로210번길 52-57 · 숙박 · 전통숙소 · ㅇㅈ
+- [씨메르](https://map.naver.com/p/entry/place/1776546877) · 인천 영종구 영종해안남로321번길 186 · 여행 · 워터파크 · ㅇㅈ
 - [인스파이어 엔터테인먼트 리조트](https://map.naver.com/p/entry/place/1351366993) · 인천 영종구 공항문화로 127 · 숙박 · 5성급 · ㅇㅈ
-- [파라다이스시티 씨메르](https://map.naver.com/p/entry/place/1776546877) · 인천 영종구 영종해안남로321번길 186 · 여행 · 워터파크 · ㅇㅈ
 - [전주한옥스테이 담길](https://map.naver.com/p/entry/place/1687831391) · 전북 전주시 완산구 최명희길 8 · 숙박 · 펜션 · ㅇㅈ
 - [헤이, 서귀포](https://map.naver.com/p/entry/place/1639869302) · 제주 서귀포시 태평로 363 · 숙박 · 3급 · ㅇㅈ
 - [해어름](https://map.naver.com/p/entry/place/35150086) · 충남 당진시 매산해변길 144 · 카페 · 카페,디저트 · ㅇㅈ

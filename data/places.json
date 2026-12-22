@@ -16212,7 +16212,7 @@
       {
         "folder": "ㅇㅈ",
         "creationTime": 1797589836000,
-        "lastUpdateTime": 1797589836000,
+        "lastUpdateTime": 1797863588000,
         "useTime": 1797589836000,
         "order": 65535
       }
@@ -16227,7 +16227,7 @@
       "1006683",
       "1006684"
     ],
-    "available": true,
+    "available": false,
     "isIndoor": true,
     "subcategory": "팝업스토어"
   },
@@ -24240,37 +24240,7 @@
     "subcategory": "전통숙소"
   },
   {
-    "name": "인스파이어 엔터테인먼트 리조트",
-    "region": "인천 영종구",
-    "category": "숙박",
-    "url": "https://map.naver.com/p/entry/place/1351366993",
-    "sid": "1351366993",
-    "sources": [
-      {
-        "folder": "ㅇㅈ",
-        "creationTime": 1791670820000,
-        "lastUpdateTime": 1791670820000,
-        "useTime": 1791670820000,
-        "order": 65535
-      }
-    ],
-    "address": "인천 영종구 공항문화로 127",
-    "px": 126.38976,
-    "py": 37.4656,
-    "type": "place",
-    "mcid": "ACCOMMODATION",
-    "rcode": "11155103",
-    "cidPath": [
-      "221941",
-      "221942",
-      "100131"
-    ],
-    "available": true,
-    "isIndoor": false,
-    "subcategory": "5성급"
-  },
-  {
-    "name": "파라다이스시티 씨메르",
+    "name": "씨메르",
     "region": "인천 영종구",
     "category": "여행",
     "url": "https://map.naver.com/p/entry/place/1776546877",
@@ -24299,6 +24269,36 @@
     "available": true,
     "isIndoor": true,
     "subcategory": "워터파크"
+  },
+  {
+    "name": "인스파이어 엔터테인먼트 리조트",
+    "region": "인천 영종구",
+    "category": "숙박",
+    "url": "https://map.naver.com/p/entry/place/1351366993",
+    "sid": "1351366993",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1791670820000,
+        "lastUpdateTime": 1791670820000,
+        "useTime": 1791670820000,
+        "order": 65535
+      }
+    ],
+    "address": "인천 영종구 공항문화로 127",
+    "px": 126.38976,
+    "py": 37.4656,
+    "type": "place",
+    "mcid": "ACCOMMODATION",
+    "rcode": "11155103",
+    "cidPath": [
+      "221941",
+      "221942",
+      "100131"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "5성급"
   },
   {
     "name": "전주한옥스테이 담길",
