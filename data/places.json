@@ -1925,6 +1925,37 @@
     "subcategory": "카페,디저트"
   },
   {
+    "name": "아나키아",
+    "region": "경기 의정부시",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1231684190",
+    "sid": "1231684190",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1692475993000,
+        "lastUpdateTime": 1798035307000,
+        "useTime": 1798035307000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 의정부시 잔돌길 22 ",
+    "px": 127.11378,
+    "py": 37.7287032,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "02150113",
+    "cidPath": [
+      "220036",
+      "220052",
+      "1006039",
+      "1006040"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
+  },
+  {
     "name": "에덴파라다이스호텔",
     "region": "경기 이천시",
     "category": "숙박",

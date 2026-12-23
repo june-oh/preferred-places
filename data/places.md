@@ -1,6 +1,6 @@
 # 저장 장소
 
-중복 제거 후 788곳
+중복 제거 후 789곳
 
 - [지소림 한옥스테이](https://map.naver.com/p/entry/place/1178766796) · 강원 강릉시 정동등명길 21 · 숙박 · 펜션 · ㅇㅈ
 - [델피노 더엠브로시아](https://map.naver.com/p/entry/place/1738635586) · 강원 고성군 미시령옛길 1153 · 카페 · 카페,디저트 · ㅇㅈ
@@ -74,6 +74,7 @@
 - [바하리야](https://map.naver.com/p/entry/place/1959862214) · 경기 여주시 점봉길 43 · 카페 · 카페,디저트 · ㅇㅈ
 - [로만바스](https://map.naver.com/p/entry/place/31510549) · 경기 용인시 처인구 지삼로 470-3 · 생활/문화 · 찜질방 · ㅇㅈ
 - [묵리459](https://map.naver.com/p/entry/place/1496018206) · 경기 용인시 처인구 이원로 484 · 카페 · 카페,디저트 · ㅇㅈ
+- [아나키아](https://map.naver.com/p/entry/place/1231684190) · 경기 의정부시 잔돌길 22 · 카페 · 카페,디저트 · ㅇㅈ
 - [에덴파라다이스호텔](https://map.naver.com/p/entry/place/151818813) · 경기 이천시 서이천로 449-79 · 숙박 · 3급 · ㅇㅈ
 - [이천 테르메덴](https://map.naver.com/p/entry/place/11701945) · 경기 이천시 사실로 984 · 여행 · 워터파크 · ㅇㅈ
 - [덕평자연휴게소(강릉방향)](https://map.naver.com/p/entry/place/21714501) · 경기 이천시 마장면 각평리 산22-2 · 기타 · 고속도로휴게소 · ㅇㅈ
