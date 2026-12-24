@@ -666,6 +666,37 @@
     "subcategory": "닭갈비"
   },
   {
+    "name": "국립유명산자연휴양림",
+    "region": "경기 가평군 설악면",
+    "category": "여행",
+    "url": "https://map.naver.com/p/entry/place/11491049",
+    "sid": "11491049",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798107689000,
+        "lastUpdateTime": 1798107689000,
+        "useTime": 1798107689000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 가평군 설악면 유명산길 79-53",
+    "px": 127.49098,
+    "py": 37.59292,
+    "type": "place",
+    "mcid": "TRAVEL",
+    "rcode": "0282031032",
+    "cidPath": [
+      "222117",
+      "222118",
+      "222139",
+      "230752"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "휴양림,산림욕장"
+  },
+  {
     "name": "디스케이프",
     "region": "경기 고양시 덕양구",
     "category": "카페",
@@ -1137,6 +1168,66 @@
     ],
     "available": true,
     "isIndoor": true,
+    "subcategory": "카페,디저트"
+  },
+  {
+    "name": "더드림딸기체험농장",
+    "region": "경기 남양주시 조안면",
+    "category": "여행",
+    "url": "https://map.naver.com/p/entry/place/1796229578",
+    "sid": "1796229578",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798107657000,
+        "lastUpdateTime": 1798107657000,
+        "useTime": 1798107657000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 남양주시 조안면 북한강로626번길 82-25",
+    "px": 127.33062,
+    "py": 37.58061,
+    "type": "place",
+    "mcid": "TRAVEL",
+    "rcode": "0236036025",
+    "cidPath": [
+      "222117",
+      "222120",
+      "222155"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "관광농원,팜스테이"
+  },
+  {
+    "name": "베이커리 씨어터",
+    "region": "경기 남양주시 화도읍",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/35608479",
+    "sid": "35608479",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798105746000,
+        "lastUpdateTime": 1798105746000,
+        "useTime": 1798105746000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 남양주시 화도읍 경춘로2696번길 4-15",
+    "px": 127.3750372,
+    "py": 37.6736074,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0236025624",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": false,
     "subcategory": "카페,디저트"
   },
   {
@@ -1835,6 +1926,1015 @@
     "subcategory": "카페,디저트"
   },
   {
+    "name": "더비",
+    "region": "경기 양평군 강하면",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1738896880",
+    "sid": "1738896880",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798107874000,
+        "lastUpdateTime": 1798107874000,
+        "useTime": 1798107874000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 강하면 강남로 469",
+    "px": 127.43639,
+    "py": 37.50612,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0283032026",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220587",
+      "221432"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "갤러리카페"
+  },
+  {
+    "name": "양평벌교꼬막",
+    "region": "경기 양평군 강하면",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1647722329",
+    "sid": "1647722329",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798107858000,
+        "lastUpdateTime": 1798107858000,
+        "useTime": 1798107858000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 강하면 강남로 352-1",
+    "px": 127.42399,
+    "py": 37.50289,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0283032026",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220076",
+      "220801",
+      "221674"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "조개요리"
+  },
+  {
+    "name": "양평불고기",
+    "region": "경기 양평군 강하면",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/2044731083",
+    "sid": "2044731083",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798107804000,
+        "lastUpdateTime": 1798107804000,
+        "useTime": 1798107804000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 강하면 강남로 400",
+    "px": 127.42909,
+    "py": 37.50413,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0283032026",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220075",
+      "220733"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "육류,고기요리"
+  },
+  {
+    "name": "우노레또브런치카페",
+    "region": "경기 양평군 강하면",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1801109933",
+    "sid": "1801109933",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798107821000,
+        "lastUpdateTime": 1798107822000,
+        "useTime": 1798107822000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 강하면 전의1길 28",
+    "px": 127.43163,
+    "py": 37.50251,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0283032026",
+    "cidPath": [
+      "220036",
+      "220044",
+      "220133",
+      "220932"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "브런치"
+  },
+  {
+    "name": "이함캠퍼스",
+    "region": "경기 양평군 강하면",
+    "category": "생활/문화",
+    "url": "https://map.naver.com/p/entry/place/1943501545",
+    "sid": "1943501545",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798105357000,
+        "lastUpdateTime": 1798105357000,
+        "useTime": 1798105357000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 강하면 강남로 370-10 이함캠퍼스",
+    "px": 127.4255897,
+    "py": 37.5026827,
+    "type": "place",
+    "mcid": "LIFE_CULTURE",
+    "rcode": "0283032026",
+    "cidPath": [
+      "221845",
+      "221846",
+      "221855",
+      "229126"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "미술관"
+  },
+  {
+    "name": "카페무르",
+    "region": "경기 양평군 강하면",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1093415377",
+    "sid": "1093415377",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798105356000,
+        "lastUpdateTime": 1798105357000,
+        "useTime": 1798105357000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 강하면 강남로 379 1층 카페무르",
+    "px": 127.4267948,
+    "py": 37.5041384,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0283032026",
+    "cidPath": [
+      "220036",
+      "220052",
+      "1006039",
+      "1006040"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "브런치카페"
+  },
+  {
+    "name": "피스타치 바이 카포레",
+    "region": "경기 양평군 강하면",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/2043550197",
+    "sid": "2043550197",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798105355000,
+        "lastUpdateTime": 1798105356000,
+        "useTime": 1798105356000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 강하면 강남로 458 1층",
+    "px": 127.4353118,
+    "py": 37.5056614,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0283032026",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "카페,디저트"
+  },
+  {
+    "name": "내추럴가든529",
+    "region": "경기 양평군 서종면",
+    "category": "여행",
+    "url": "https://map.naver.com/p/entry/place/54317944",
+    "sid": "54317944",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798105503000,
+        "lastUpdateTime": 1798105503000,
+        "useTime": 1798105503000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 서종면 내수입길 108-8 내추럴가든529",
+    "px": 127.3808073,
+    "py": 37.6375245,
+    "type": "place",
+    "mcid": "TRAVEL",
+    "rcode": "0283035028",
+    "cidPath": [
+      "222117",
+      "222120",
+      "222149"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "식물원,수목원"
+  },
+  {
+    "name": "더마구",
+    "region": "경기 양평군 서종면",
+    "category": "생활/문화",
+    "url": "https://map.naver.com/p/entry/place/2073583121",
+    "sid": "2073583121",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798105503000,
+        "lastUpdateTime": 1798105504000,
+        "useTime": 1798105504000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 서종면 사랑제길 11-107 더마구",
+    "px": 127.3583388,
+    "py": 37.5959988,
+    "type": "place",
+    "mcid": "LIFE_CULTURE",
+    "rcode": "0283035021",
+    "cidPath": [
+      "221845",
+      "221846",
+      "226414"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "문화시설"
+  },
+  {
+    "name": "인더숲",
+    "region": "경기 양평군 서종면",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1190821341",
+    "sid": "1190821341",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798105503000,
+        "lastUpdateTime": 1798105504000,
+        "useTime": 1798105504000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 서종면 벌마당길 62-62 1층",
+    "px": 127.3876864,
+    "py": 37.5989987,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0283035022",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "카페,디저트"
+  },
+  {
+    "name": "키호",
+    "region": "경기 양평군 서종면",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1834601389",
+    "sid": "1834601389",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798105600000,
+        "lastUpdateTime": 1798105601000,
+        "useTime": 1798105601000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 서종면 중미산로 313-6 키호",
+    "px": 127.3791912,
+    "py": 37.6060963,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0283035022",
+    "cidPath": [
+      "220036",
+      "220044",
+      "220127",
+      "220913"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "이탈리아음식"
+  },
+  {
+    "name": "테라로사 서종점",
+    "region": "경기 양평군 서종면",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/32779245",
+    "sid": "32779245",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798105600000,
+        "lastUpdateTime": 1798105600000,
+        "useTime": 1798105600000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 서종면 북한강로 990",
+    "px": 127.3547638,
+    "py": 37.6249287,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0283035021",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220576",
+      "221742"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "카페"
+  },
+  {
+    "name": "하우스 베이커리",
+    "region": "경기 양평군 서종면",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1133417608",
+    "sid": "1133417608",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798105483000,
+        "lastUpdateTime": 1798105484000,
+        "useTime": 1798105484000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 서종면 북한강로 684 하우스베이커리",
+    "px": 127.3529941,
+    "py": 37.5984976,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0283035021",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220564",
+      "221161"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "베이커리"
+  },
+  {
+    "name": "황순원문학촌소나기마을",
+    "region": "경기 양평군 서종면",
+    "category": "여행",
+    "url": "https://map.naver.com/p/entry/place/13139808",
+    "sid": "13139808",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798107784000,
+        "lastUpdateTime": 1798107784000,
+        "useTime": 1798107784000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 서종면 소나기마을길 24",
+    "px": 127.37768,
+    "py": 37.59391,
+    "type": "place",
+    "mcid": "TRAVEL",
+    "rcode": "0283035023",
+    "cidPath": [
+      "222117",
+      "222120",
+      "221851",
+      "229125"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "박물관"
+  },
+  {
+    "name": "강이다",
+    "region": "경기 양평군 양서면",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1202586537",
+    "sid": "1202586537",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798105425000,
+        "lastUpdateTime": 1798105426000,
+        "useTime": 1798105426000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 양서면 북한강로81번길 23 카페 강이다",
+    "px": 127.320245,
+    "py": 37.5504599,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0283033021",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "카페,디저트"
+  },
+  {
+    "name": "더담",
+    "region": "경기 양평군 양서면",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/2040766802",
+    "sid": "2040766802",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798105555000,
+        "lastUpdateTime": 1798105555000,
+        "useTime": 1798105555000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 양서면 목왕로 43 5층",
+    "px": 127.3273773,
+    "py": 37.5443304,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0283033022",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "카페,디저트"
+  },
+  {
+    "name": "두물머리연핫도그",
+    "region": "경기 양평군 양서면",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/37929896",
+    "sid": "37929896",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798105474000,
+        "lastUpdateTime": 1798105474000,
+        "useTime": 1798105474000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 양서면 두물머리길 103-8",
+    "px": 127.3168078,
+    "py": 37.5348077,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0283033021",
+    "cidPath": [
+      "220036",
+      "220044",
+      "220139",
+      "221020"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "핫도그"
+  },
+  {
+    "name": "세미원",
+    "region": "경기 양평군 양서면",
+    "category": "여행",
+    "url": "https://map.naver.com/p/entry/place/13162124",
+    "sid": "13162124",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798107609000,
+        "lastUpdateTime": 1798107609000,
+        "useTime": 1798107609000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 양서면 양수로 93",
+    "px": 127.3221,
+    "py": 37.53873,
+    "type": "place",
+    "mcid": "TRAVEL",
+    "rcode": "0283033022",
+    "cidPath": [
+      "222117",
+      "222120",
+      "222149"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "식물원,수목원"
+  },
+  {
+    "name": "양수리딸기체험농장",
+    "region": "경기 양평군 양서면",
+    "category": "여행",
+    "url": "https://map.naver.com/p/entry/place/13377101",
+    "sid": "13377101",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798107767000,
+        "lastUpdateTime": 1798107768000,
+        "useTime": 1798107768000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 양서면 두물머리길8번길 44",
+    "px": 127.31733,
+    "py": 37.54283,
+    "type": "place",
+    "mcid": "TRAVEL",
+    "rcode": "0283033021",
+    "cidPath": [
+      "222117",
+      "222120",
+      "222155"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "관광농원,팜스테이"
+  },
+  {
+    "name": "카페가람",
+    "region": "경기 양평군 양서면",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1080517934",
+    "sid": "1080517934",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798105482000,
+        "lastUpdateTime": 1798105482000,
+        "useTime": 1798105482000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 양서면 두물머리길 125",
+    "px": 127.3158481,
+    "py": 37.5333443,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0283033021",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "카페,디저트"
+  },
+  {
+    "name": "카페리노",
+    "region": "경기 양평군 양서면",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1204908993",
+    "sid": "1204908993",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798105426000,
+        "lastUpdateTime": 1798105426000,
+        "useTime": 1798105426000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 양서면 양수로152번길 32-1",
+    "px": 127.3172732,
+    "py": 37.546653,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0283033021",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "카페,디저트"
+  },
+  {
+    "name": "카페만경",
+    "region": "경기 양평군 양서면",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/33657350",
+    "sid": "33657350",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798105482000,
+        "lastUpdateTime": 1798105483000,
+        "useTime": 1798105483000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 양서면 두물머리길 123 카페만경",
+    "px": 127.3159472,
+    "py": 37.5335238,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0283033021",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220576",
+      "221212"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "카페"
+  },
+  {
+    "name": "스타벅스 더양평DT점",
+    "region": "경기 양평군 양평읍",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1062059468",
+    "sid": "1062059468",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798105528000,
+        "lastUpdateTime": 1798105528000,
+        "useTime": 1798105528000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 양평읍 양근로 76",
+    "px": 127.4817523,
+    "py": 37.497005,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0283025021",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220576",
+      "221275"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "카페"
+  },
+  {
+    "name": "양평38닭강정 양평시장점",
+    "region": "경기 양평군 양평읍",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/751219693",
+    "sid": "751219693",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798105557000,
+        "lastUpdateTime": 1798105557000,
+        "useTime": 1798105557000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 양평읍 양평시장길18번길 3",
+    "px": 127.4917841,
+    "py": 37.4907544,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0283025021",
+    "cidPath": [
+      "220036",
+      "220049",
+      "220245"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "치킨,닭강정"
+  },
+  {
+    "name": "팔당원조칼제비 양평 더 테라스점",
+    "region": "경기 양평군 양평읍",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1228431525",
+    "sid": "1228431525",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798105556000,
+        "lastUpdateTime": 1798105556000,
+        "useTime": 1798105556000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 양평읍 잿말길 28 1층",
+    "px": 127.4979474,
+    "py": 37.5061424,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0283025024",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220073",
+      "220712"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "칼국수,만두"
+  },
+  {
+    "name": "굼프로곤충체험학습농장",
+    "region": "경기 양평군 옥천면",
+    "category": "여행",
+    "url": "https://map.naver.com/p/entry/place/1764442532",
+    "sid": "1764442532",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798107642000,
+        "lastUpdateTime": 1798107642000,
+        "useTime": 1798107642000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 옥천면 신복길 108",
+    "px": 127.46642,
+    "py": 37.53096,
+    "type": "place",
+    "mcid": "TRAVEL",
+    "rcode": "0283034023",
+    "cidPath": [
+      "222117",
+      "222120",
+      "222148",
+      "1006511"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "동물원"
+  },
+  {
+    "name": "더그림",
+    "region": "경기 양평군 옥천면",
+    "category": "여행",
+    "url": "https://map.naver.com/p/entry/place/34301448",
+    "sid": "34301448",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798107420000,
+        "lastUpdateTime": 1798107420000,
+        "useTime": 1798107420000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 옥천면 사나사길 175",
+    "px": 127.49706,
+    "py": 37.52909,
+    "type": "place",
+    "mcid": "TRAVEL",
+    "rcode": "0283034022",
+    "cidPath": [
+      "222117",
+      "222120",
+      "222149"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "식물원,수목원"
+  },
+  {
+    "name": "비.마이가든 양평",
+    "region": "경기 양평군 옥천면",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1200019441",
+    "sid": "1200019441",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798105400000,
+        "lastUpdateTime": 1798105401000,
+        "useTime": 1798105401000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 옥천면 남한강변길 209 1층 비마이가든 양평본점",
+    "px": 127.4330368,
+    "py": 37.5103107,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0283034024",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "카페,디저트"
+  },
+  {
+    "name": "옥천냉면 황해식당",
+    "region": "경기 양평군 옥천면",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/36833279",
+    "sid": "36833279",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798107721000,
+        "lastUpdateTime": 1798107721000,
+        "useTime": 1798107721000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 옥천면 경강로 1493-12",
+    "px": 127.44968,
+    "py": 37.51106,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0283034021",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220063",
+      "220645"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "냉면"
+  },
+  {
+    "name": "장인더 양평점",
+    "region": "경기 양평군 옥천면",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/2012408250",
+    "sid": "2012408250",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798107840000,
+        "lastUpdateTime": 1798107840000,
+        "useTime": 1798107840000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 옥천면 경강로 1388",
+    "px": 127.43923,
+    "py": 37.5126,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0283034024",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "카페,디저트"
+  },
+  {
+    "name": "중미산천문대",
+    "region": "경기 양평군 옥천면",
+    "category": "여행",
+    "url": "https://map.naver.com/p/entry/place/11574040",
+    "sid": "11574040",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798107626000,
+        "lastUpdateTime": 1798107627000,
+        "useTime": 1798107627000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 옥천면 중미산로 1268",
+    "px": 127.45939,
+    "py": 37.58179,
+    "type": "place",
+    "mcid": "TRAVEL",
+    "rcode": "0283034023",
+    "cidPath": [
+      "222117",
+      "222120",
+      "222151"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "천문대"
+  },
+  {
+    "name": "추억의 청춘뮤지엄",
+    "region": "경기 양평군 용문면",
+    "category": "여행",
+    "url": "https://map.naver.com/p/entry/place/38008724",
+    "sid": "38008724",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798107673000,
+        "lastUpdateTime": 1798107674000,
+        "useTime": 1798107674000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 용문면 용문산로 620",
+    "px": 127.58538,
+    "py": 37.54464,
+    "type": "place",
+    "mcid": "TRAVEL",
+    "rcode": "0283040033",
+    "cidPath": [
+      "222117",
+      "222120",
+      "221851",
+      "221884"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "박물관"
+  },
+  {
+    "name": "천호각",
+    "region": "경기 양평군 청운면",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/18916819",
+    "sid": "18916819",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798105556000,
+        "lastUpdateTime": 1798105557000,
+        "useTime": 1798105557000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 청운면 용두민속장터길 12-1",
+    "px": 127.7096549,
+    "py": 37.5535838,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0283037021",
+    "cidPath": [
+      "220036",
+      "220039",
+      "220091",
+      "220861"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "중식당"
+  },
+  {
     "name": "바하리야",
     "region": "경기 여주시",
     "category": "카페",
@@ -1863,6 +2963,37 @@
     "available": true,
     "isIndoor": true,
     "subcategory": "카페,디저트"
+  },
+  {
+    "name": "루덴시아 테마파크",
+    "region": "경기 여주시 산북면",
+    "category": "여행",
+    "url": "https://map.naver.com/p/entry/place/1266097670",
+    "sid": "1266097670",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798107592000,
+        "lastUpdateTime": 1798107593000,
+        "useTime": 1798107593000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 여주시 산북면 금품1로 177",
+    "px": 127.46017,
+    "py": 37.4012,
+    "type": "place",
+    "mcid": "TRAVEL",
+    "rcode": "0267038023",
+    "cidPath": [
+      "222117",
+      "222121",
+      "1000209",
+      "1000210"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "테마파크"
   },
   {
     "name": "로만바스",
@@ -2259,6 +3390,66 @@
     "available": true,
     "isIndoor": true,
     "subcategory": "온천,스파"
+  },
+  {
+    "name": "율봄식물원",
+    "region": "경기도 광주시 퇴촌면 도마리",
+    "category": "여행",
+    "url": "https://map.naver.com/p/entry/place/11865000",
+    "sid": "11865000",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798107704000,
+        "lastUpdateTime": 1798107705000,
+        "useTime": 1798107705000,
+        "order": 65535
+      }
+    ],
+    "address": "경기도 광주시 퇴촌면 도마리 84 율봄 후문 매표소 주차장",
+    "px": 127.27284,
+    "py": 37.47121,
+    "type": "place",
+    "mcid": "TRAVEL",
+    "rcode": "0261034027",
+    "cidPath": [
+      "222117",
+      "222120",
+      "222149"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "식물원,수목원"
+  },
+  {
+    "name": "두물머리",
+    "region": "경기도 양평군 양서면 양수리",
+    "category": "여행",
+    "url": "https://map.naver.com/p/entry/place/13491272",
+    "sid": "13491272",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798107737000,
+        "lastUpdateTime": 1798107738000,
+        "useTime": 1798107738000,
+        "order": 65535
+      }
+    ],
+    "address": "경기도 양평군 양서면 양수리",
+    "px": 127.3159,
+    "py": 37.53343,
+    "type": "place",
+    "mcid": "TRAVEL",
+    "rcode": "0283033021",
+    "cidPath": [
+      "222117",
+      "222118",
+      "222125"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "자연명소"
   },
   {
     "name": "한우산별천지",
