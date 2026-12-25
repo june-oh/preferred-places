@@ -1232,6 +1232,37 @@
     "subcategory": "카페,디저트"
   },
   {
+    "name": "예전한정식 경기광주퇴촌점",
+    "region": "경기 광주시",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/11577488",
+    "sid": "11577488",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798188011000,
+        "lastUpdateTime": 1798188012000,
+        "useTime": 1798188012000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 광주시 천진암로 515-14",
+    "px": 127.3262112,
+    "py": 37.4639617,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0261034022",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220056",
+      "220594"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "한정식"
+  },
+  {
     "name": "흙토담골",
     "region": "경기 광주시",
     "category": "음식점",
@@ -1507,6 +1538,36 @@
     "available": true,
     "isIndoor": true,
     "subcategory": "찜질방"
+  },
+  {
+    "name": "라온숨",
+    "region": "경기 남양주시",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1529049266",
+    "sid": "1529049266",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798174636000,
+        "lastUpdateTime": 1798174636000,
+        "useTime": 1798174636000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 남양주시 북한강로 1146",
+    "px": 127.3438682,
+    "py": 37.6161724,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0236025625",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "로이테",
@@ -2325,6 +2386,37 @@
     "subcategory": "이탈리아음식"
   },
   {
+    "name": "대디스바베큐",
+    "region": "경기 양평군",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/35948846",
+    "sid": "35948846",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1714296378000,
+        "lastUpdateTime": 1798188072000,
+        "useTime": 1798188072000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 옥천문화마을3길 15-24",
+    "px": 127.4633019,
+    "py": 37.5127462,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0283034021",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220075",
+      "220733"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "육류,고기요리"
+  },
+  {
     "name": "더힐하우스",
     "region": "경기 양평군",
     "category": "숙박",
@@ -2811,6 +2903,37 @@
     "subcategory": "펜션"
   },
   {
+    "name": "진영관",
+    "region": "경기 양평군",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/36235162",
+    "sid": "36235162",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798188397000,
+        "lastUpdateTime": 1798188397000,
+        "useTime": 1798188397000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 양근강변길78번길 6",
+    "px": 127.4883271,
+    "py": 37.4905195,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0283025021",
+    "cidPath": [
+      "220036",
+      "220039",
+      "220091",
+      "220861"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "중식당"
+  },
+  {
     "name": "카페 페니키아",
     "region": "경기 양평군",
     "category": "카페",
@@ -3083,6 +3206,37 @@
     "available": true,
     "isIndoor": true,
     "subcategory": "카페,디저트"
+  },
+  {
+    "name": "길조",
+    "region": "경기 양평군 강상면 병산리",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/11714693",
+    "sid": "11714693",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798192053000,
+        "lastUpdateTime": 1798192054000,
+        "useTime": 1798192054000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 강상면 병산리 181-5 ",
+    "px": 127.4737363,
+    "py": 37.4938761,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0283031021",
+    "cidPath": [
+      "220036",
+      "220038",
+      "220081",
+      "220804"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "더비",

@@ -335,6 +335,10 @@
   "subcategory": "천문대",
   "checked_on": "2026-12-24"
  },
+ "11577488": {
+  "subcategory": "한정식",
+  "checked_on": "2026-12-25"
+ },
  "11582919": {
   "subcategory": "미술관",
   "checked_on": "2026-12-20"
@@ -454,6 +458,10 @@
  "11712022": {
   "subcategory": "카페",
   "checked_on": "2026-12-20"
+ },
+ "11714693": {
+  "subcategory": "일식당",
+  "checked_on": "2026-12-25"
  },
  "11718253": {
   "subcategory": "찜질방",
@@ -1382,6 +1390,10 @@
  "1525575912": {
   "subcategory": "와인",
   "checked_on": "2026-12-20"
+ },
+ "1529049266": {
+  "subcategory": "카페,디저트",
+  "checked_on": "2026-12-25"
  },
  "1532303105": {
   "subcategory": "돈가스",
@@ -3147,6 +3159,10 @@
   "subcategory": "4성급",
   "checked_on": "2026-12-20"
  },
+ "35948846": {
+  "subcategory": "육류,고기요리",
+  "checked_on": "2026-12-25"
+ },
  "35957540": {
   "subcategory": "한식",
   "checked_on": "2026-12-20"
@@ -3174,6 +3190,10 @@
  "36202928": {
   "subcategory": "중식당",
   "checked_on": "2026-12-20"
+ },
+ "36235162": {
+  "subcategory": "중식당",
+  "checked_on": "2026-12-25"
  },
  "36314230": {
   "subcategory": "닭요리",
