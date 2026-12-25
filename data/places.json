@@ -422,6 +422,36 @@
     "subcategory": "막국수"
   },
   {
+    "name": "더강",
+    "region": "경기 가평군",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1431714740",
+    "sid": "1431714740",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1738107805000,
+        "lastUpdateTime": 1798124786000,
+        "useTime": 1798124786000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 가평군 굴바우길 86",
+    "px": 127.5040355,
+    "py": 37.7299739,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0282025033",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
+  },
+  {
     "name": "더스테이힐링파크",
     "region": "경기 가평군",
     "category": "숙박",
@@ -509,6 +539,36 @@
     "available": true,
     "isIndoor": true,
     "subcategory": "캠핑,야영장"
+  },
+  {
+    "name": "메콩카페",
+    "region": "경기 가평군",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1314183622",
+    "sid": "1314183622",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1754655009000,
+        "lastUpdateTime": 1798124543000,
+        "useTime": 1798124543000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 가평군 북한강로 1983-2",
+    "px": 127.3890478,
+    "py": 37.6936805,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0282032527",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "별그랑베이커리카페 남이섬점",
@@ -600,6 +660,128 @@
     "available": true,
     "isIndoor": true,
     "subcategory": "짚라인"
+  },
+  {
+    "name": "자잠157",
+    "region": "경기 가평군",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1179815516",
+    "sid": "1179815516",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1737994474000,
+        "lastUpdateTime": 1798124853000,
+        "useTime": 1798124853000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 가평군 자잠로 157",
+    "px": 127.4908087,
+    "py": 37.6901366,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0282031022",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
+  },
+  {
+    "name": "진골원조막국수",
+    "region": "경기 가평군",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1282782105",
+    "sid": "1282782105",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1738107880000,
+        "lastUpdateTime": 1798124775000,
+        "useTime": 1798124775000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 가평군 청군로 52",
+    "px": 127.4232995,
+    "py": 37.7488548,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0282032523",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220064",
+      "220656"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "막국수"
+  },
+  {
+    "name": "청평돌짜장",
+    "region": "경기 가평군",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1922151041",
+    "sid": "1922151041",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798124945000,
+        "lastUpdateTime": 1798124945000,
+        "useTime": 1798124945000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 가평군 북한강로 2040",
+    "px": 127.3937982,
+    "py": 37.698388,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0282032527",
+    "cidPath": [
+      "220036",
+      "220039",
+      "220091",
+      "220861"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "중식당"
+  },
+  {
+    "name": "크래머리",
+    "region": "경기 가평군",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1829721672",
+    "sid": "1829721672",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1738107924000,
+        "lastUpdateTime": 1798124770000,
+        "useTime": 1798124770000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 가평군 청군로 429",
+    "px": 127.3942323,
+    "py": 37.7605065,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0282033025",
+    "cidPath": [
+      "220036",
+      "220044",
+      "220126"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "양식"
   },
   {
     "name": "남이금강막국수",
@@ -1020,6 +1202,67 @@
     "subcategory": "복합문화공간"
   },
   {
+    "name": "언더스탠드커피 로스터스",
+    "region": "경기 광주시",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1970899549",
+    "sid": "1970899549",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798125063000,
+        "lastUpdateTime": 1798125064000,
+        "useTime": 1798125064000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 광주시 산수로 1684",
+    "px": 127.3026096,
+    "py": 37.4990407,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0261035021",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
+  },
+  {
+    "name": "흙토담골",
+    "region": "경기 광주시",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/20601316",
+    "sid": "20601316",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798125536000,
+        "lastUpdateTime": 1798125536000,
+        "useTime": 1798125536000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 광주시 석둔길 3",
+    "px": 127.3717532,
+    "py": 37.4778612,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0261034024",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220056",
+      "220594"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "한정식"
+  },
+  {
     "name": "가혜리",
     "region": "경기 김포시",
     "category": "카페",
@@ -1080,6 +1323,162 @@
     "subcategory": "카페,디저트"
   },
   {
+    "name": "고야",
+    "region": "경기 남양주시",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/35188363",
+    "sid": "35188363",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798125020000,
+        "lastUpdateTime": 1798125020000,
+        "useTime": 1798125020000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 남양주시 북한강로 1542",
+    "px": 127.3644176,
+    "py": 37.6460115,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0236025625",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220075",
+      "220769",
+      "221553"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "오리요리"
+  },
+  {
+    "name": "금남계옥숯불닭갈비",
+    "region": "경기 남양주시",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1690095194",
+    "sid": "1690095194",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1738171888000,
+        "lastUpdateTime": 1798124355000,
+        "useTime": 1798124355000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 남양주시 북한강로 1336",
+    "px": 127.351123,
+    "py": 37.6319593,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0236025625",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220075",
+      "220771",
+      "221575"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "닭갈비"
+  },
+  {
+    "name": "기와집순두부 조안본점",
+    "region": "경기 남양주시",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/11676963",
+    "sid": "11676963",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798125071000,
+        "lastUpdateTime": 1798125072000,
+        "useTime": 1798125072000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 남양주시 북한강로 133",
+    "px": 127.3024978,
+    "py": 37.5372552,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0236036022",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220072",
+      "220705"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "두부요리"
+  },
+  {
+    "name": "김삿갓밥집",
+    "region": "경기 남양주시",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/20278150",
+    "sid": "20278150",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798125011000,
+        "lastUpdateTime": 1798125011000,
+        "useTime": 1798125011000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 남양주시 경춘로 2483",
+    "px": 127.3614365,
+    "py": 37.6643569,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0236025624",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220056",
+      "220594"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "한정식"
+  },
+  {
+    "name": "녹화",
+    "region": "경기 남양주시",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1945365599",
+    "sid": "1945365599",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1738107747000,
+        "lastUpdateTime": 1798124188000,
+        "useTime": 1798124188000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 남양주시 북한강로 1171",
+    "px": 127.3441995,
+    "py": 37.6183719,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0236025625",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
+  },
+  {
     "name": "다산킹찜질방",
     "region": "경기 남양주시",
     "category": "생활/문화",
@@ -1108,6 +1507,399 @@
     "available": true,
     "isIndoor": true,
     "subcategory": "찜질방"
+  },
+  {
+    "name": "로이테",
+    "region": "경기 남양주시",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1483012662",
+    "sid": "1483012662",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1738008613000,
+        "lastUpdateTime": 1798123867000,
+        "useTime": 1798123867000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 남양주시 북한강로 866",
+    "px": 127.3382584,
+    "py": 37.593261,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0236036025",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
+  },
+  {
+    "name": "설하식당",
+    "region": "경기 남양주시",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1995474079",
+    "sid": "1995474079",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1738008728000,
+        "lastUpdateTime": 1798123877000,
+        "useTime": 1798123877000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 남양주시 북한강로855번길 81",
+    "px": 127.3326913,
+    "py": 37.5984265,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0236036025",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220053"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "한식"
+  },
+  {
+    "name": "스타벅스 더북한강R점",
+    "region": "경기 남양주시",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1092201782",
+    "sid": "1092201782",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1738209220000,
+        "lastUpdateTime": 1798123889000,
+        "useTime": 1798123889000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 남양주시 북한강로 1098",
+    "px": 127.3420212,
+    "py": 37.6124793,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0236025625",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220576",
+      "221275"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "카페"
+  },
+  {
+    "name": "시티10 카페",
+    "region": "경기 남양주시",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1497016952",
+    "sid": "1497016952",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1754796932000,
+        "lastUpdateTime": 1798125779000,
+        "useTime": 1798125779000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 남양주시 강변북로632번길 57-1",
+    "px": 127.1745216,
+    "py": 37.5867623,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "02360108",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
+  },
+  {
+    "name": "아마꾸루의 안뜰",
+    "region": "경기 남양주시",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1538901603",
+    "sid": "1538901603",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1738192991000,
+        "lastUpdateTime": 1798124681000,
+        "useTime": 1798124681000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 남양주시 경춘로2515번길 16",
+    "px": 127.3642027,
+    "py": 37.6638077,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0236025624",
+    "cidPath": [
+      "220036",
+      "221730",
+      "221731"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "퓨전음식"
+  },
+  {
+    "name": "아유 스페이스",
+    "region": "경기 남양주시",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1741192061",
+    "sid": "1741192061",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1738172001000,
+        "lastUpdateTime": 1798124628000,
+        "useTime": 1798124628000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 남양주시 북한강로1462번길 71",
+    "px": 127.3580696,
+    "py": 37.636031,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0236025625",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
+  },
+  {
+    "name": "어썸브레드 인더먼트점",
+    "region": "경기 남양주시",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1157184477",
+    "sid": "1157184477",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1738107942000,
+        "lastUpdateTime": 1798124740000,
+        "useTime": 1798124740000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 남양주시 경춘로2180번길 24-16",
+    "px": 127.3280295,
+    "py": 37.6519506,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0236025627",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
+  },
+  {
+    "name": "엠아르 남양주본점",
+    "region": "경기 남양주시",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1058703542",
+    "sid": "1058703542",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1738107864000,
+        "lastUpdateTime": 1798124501000,
+        "useTime": 1798124501000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 남양주시 북한강로 1602-22",
+    "px": 127.3688376,
+    "py": 37.6502837,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0236025625",
+    "cidPath": [
+      "220036",
+      "220044",
+      "220126"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "양식"
+  },
+  {
+    "name": "예닮상회 만두와 칼국수 남양주 본점",
+    "region": "경기 남양주시",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1890435300",
+    "sid": "1890435300",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1738172068000,
+        "lastUpdateTime": 1798124638000,
+        "useTime": 1798124638000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 남양주시 북한강로 1386",
+    "px": 127.3547725,
+    "py": 37.6353967,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0236025625",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220073",
+      "220712"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "칼국수,만두"
+  },
+  {
+    "name": "오리덕",
+    "region": "경기 남양주시",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1384522734",
+    "sid": "1384522734",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1738008737000,
+        "lastUpdateTime": 1798124673000,
+        "useTime": 1798124673000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 남양주시 북한강로1570번길 94",
+    "px": 127.3707126,
+    "py": 37.6539949,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0236025625",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220053"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "한식"
+  },
+  {
+    "name": "죽여주는 동치미국수 남양주 본점",
+    "region": "경기 남양주시",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/11638147",
+    "sid": "11638147",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798125123000,
+        "lastUpdateTime": 1798125123000,
+        "useTime": 1798125123000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 남양주시 북한강로 547",
+    "px": 127.3220658,
+    "py": 37.5682499,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0236036024",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220062",
+      "220628"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "국수"
+  },
+  {
+    "name": "카페 대너리스",
+    "region": "경기 남양주시",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/37174820",
+    "sid": "37174820",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798124591000,
+        "lastUpdateTime": 1798124591000,
+        "useTime": 1798124591000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 남양주시 북한강로 914",
+    "px": 127.3390603,
+    "py": 37.5974406,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0236036025",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
+  },
+  {
+    "name": "카페 하백",
+    "region": "경기 남양주시",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1697792904",
+    "sid": "1697792904",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798124230000,
+        "lastUpdateTime": 1798124231000,
+        "useTime": 1798124231000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 남양주시 북한강로 1136",
+    "px": 127.3437225,
+    "py": 37.6153061,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0236025625",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "한강632Street",
@@ -1221,6 +2013,36 @@
     "type": "place",
     "mcid": "CAFE",
     "rcode": "0236025624",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "카페,디저트"
+  },
+  {
+    "name": "카페 리버나인",
+    "region": "경기 남양주시 화도읍",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/2012081198",
+    "sid": "2012081198",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1754307785000,
+        "lastUpdateTime": 1798124507000,
+        "useTime": 1798124507000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 남양주시 화도읍 북한강로 1630-18",
+    "px": 127.3702753,
+    "py": 37.6525619,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0236025625",
     "cidPath": [
       "220036",
       "220052",
@@ -1353,6 +2175,36 @@
     "subcategory": "카페,디저트"
   },
   {
+    "name": "가든하다",
+    "region": "경기 양평군",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/36465870",
+    "sid": "36465870",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798125264000,
+        "lastUpdateTime": 1798125265000,
+        "useTime": 1798125265000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 강남로 316-5",
+    "px": 127.4196091,
+    "py": 37.5001271,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0283032026",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220053"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "한식"
+  },
+  {
     "name": "구벼울",
     "region": "경기 양평군",
     "category": "카페",
@@ -1373,6 +2225,36 @@
     "type": "place",
     "mcid": "CAFE",
     "rcode": "0283034024",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
+  },
+  {
+    "name": "금동카스테라",
+    "region": "경기 양평군",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1983297800",
+    "sid": "1983297800",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798125183000,
+        "lastUpdateTime": 1798125183000,
+        "useTime": 1798125183000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 중미산로 627-4",
+    "px": 127.4067814,
+    "py": 37.6013965,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0283035022",
     "cidPath": [
       "220036",
       "220052",
@@ -1410,6 +2292,37 @@
     "available": true,
     "isIndoor": true,
     "subcategory": "펜션"
+  },
+  {
+    "name": "다 안토니오 이탈리안 컨템포러리",
+    "region": "경기 양평군",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/207960758",
+    "sid": "207960758",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798125353000,
+        "lastUpdateTime": 1798125353000,
+        "useTime": 1798125353000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 향교길45번길 13",
+    "px": 127.4562671,
+    "py": 37.5250244,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0283034021",
+    "cidPath": [
+      "220036",
+      "220044",
+      "220127",
+      "220913"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "이탈리아음식"
   },
   {
     "name": "더힐하우스",
@@ -1500,6 +2413,36 @@
     "available": true,
     "isIndoor": true,
     "subcategory": "베이커리"
+  },
+  {
+    "name": "리오네즈",
+    "region": "경기 양평군",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1199438840",
+    "sid": "1199438840",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798125155000,
+        "lastUpdateTime": 1798125155000,
+        "useTime": 1798125155000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 수대울길 139",
+    "px": 127.35662,
+    "py": 37.5844883,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0283035021",
+    "cidPath": [
+      "220036",
+      "220044",
+      "220129"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "프랑스음식"
   },
   {
     "name": "리플부티크호텔",
@@ -1656,6 +2599,36 @@
     "subcategory": "일식당"
   },
   {
+    "name": "서종가든",
+    "region": "경기 양평군",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/11724150",
+    "sid": "11724150",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798125162000,
+        "lastUpdateTime": 1798125162000,
+        "useTime": 1798125162000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 무내미길 68",
+    "px": 127.3510309,
+    "py": 37.6048871,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0283035021",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220053"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "한식"
+  },
+  {
     "name": "스테이 브리사",
     "region": "경기 양평군",
     "category": "숙박",
@@ -1683,6 +2656,99 @@
     "available": true,
     "isIndoor": true,
     "subcategory": "펜션"
+  },
+  {
+    "name": "양평축협한우프라자",
+    "region": "경기 양평군",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/18908273",
+    "sid": "18908273",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798125460000,
+        "lastUpdateTime": 1798125460000,
+        "useTime": 1798125460000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 강남로 851",
+    "px": 127.4724753,
+    "py": 37.4905187,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0283031021",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220075",
+      "220764",
+      "221440"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "소고기구이"
+  },
+  {
+    "name": "연밭",
+    "region": "경기 양평군",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/11685250",
+    "sid": "11685250",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798125111000,
+        "lastUpdateTime": 1798125112000,
+        "useTime": 1798125112000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 목왕로 34",
+    "px": 127.3265078,
+    "py": 37.5433741,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0283033022",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220053"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "한식"
+  },
+  {
+    "name": "옥천고읍냉면",
+    "region": "경기 양평군",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/11731345",
+    "sid": "11731345",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798125362000,
+        "lastUpdateTime": 1798125363000,
+        "useTime": 1798125363000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 옥천길98번길 6",
+    "px": 127.4635943,
+    "py": 37.5197299,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0283034021",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220063",
+      "220645"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "냉면"
   },
   {
     "name": "용문사",
@@ -1865,6 +2931,37 @@
     "subcategory": "카페,디저트"
   },
   {
+    "name": "큰골 보리밥 칼국수",
+    "region": "경기 양평군",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1896253509",
+    "sid": "1896253509",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798125026000,
+        "lastUpdateTime": 1798125027000,
+        "useTime": 1798125027000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 북한강로 1161",
+    "px": 127.3654401,
+    "py": 37.636103,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0283035028",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220073",
+      "220712"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "칼국수,만두"
+  },
+  {
     "name": "핏제리아 루카네",
     "region": "경기 양평군",
     "category": "음식점",
@@ -1894,6 +2991,68 @@
     "available": true,
     "isIndoor": true,
     "subcategory": "이탈리아음식"
+  },
+  {
+    "name": "하버커피",
+    "region": "경기 양평군",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/20709313",
+    "sid": "20709313",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798125041000,
+        "lastUpdateTime": 1798125041000,
+        "useTime": 1798125041000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 북한강로 1041",
+    "px": 127.3565461,
+    "py": 37.6293374,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "0283035021",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220576",
+      "221212"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "카페"
+  },
+  {
+    "name": "해물꾼조태산 양평본점",
+    "region": "경기 양평군",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1990663278",
+    "sid": "1990663278",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798125047000,
+        "lastUpdateTime": 1798125048000,
+        "useTime": 1798125048000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 양평군 북한강로 962",
+    "px": 127.353264,
+    "py": 37.6228372,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "0283035021",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220073",
+      "220712"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "칼국수,만두"
   },
   {
     "name": "흑유재",
@@ -3328,6 +4487,37 @@
     "available": true,
     "isIndoor": true,
     "subcategory": "4급"
+  },
+  {
+    "name": "한채당",
+    "region": "경기 하남시",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/12039603",
+    "sid": "12039603",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798125749000,
+        "lastUpdateTime": 1798125749000,
+        "useTime": 1798125749000,
+        "order": 65535
+      }
+    ],
+    "address": "경기 하남시 미사동로 38",
+    "px": 127.2016396,
+    "py": 37.5706351,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "02450111",
+    "cidPath": [
+      "220036",
+      "220037",
+      "220056",
+      "220594"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "한정식"
   },
   {
     "name": "주렁주렁 동물원 동탄점",

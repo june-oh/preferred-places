@@ -1,6 +1,6 @@
 # 저장 장소
 
-중복 제거 후 828곳
+중복 제거 후 867곳
 
 - [지소림 한옥스테이](https://map.naver.com/p/entry/place/1178766796) · 강원 강릉시 정동등명길 21 · 숙박 · 펜션 · ㅇㅈ
 - [델피노 더엠브로시아](https://map.naver.com/p/entry/place/1738635586) · 강원 고성군 미시령옛길 1153 · 카페 · 카페,디저트 · ㅇㅈ
@@ -16,12 +16,18 @@
 - [골든트리 가평](https://map.naver.com/p/entry/place/1048977605) · 경기 가평군 북한강변로 326-124 · 카페 · 카페,디저트 · ㅇㅈ
 - [꼬끼옥 본점](https://map.naver.com/p/entry/place/13496037) · 경기 가평군 북한강변로 1078-19 · 음식점 · 닭갈비 · ㅇㅈ
 - [네자매 평강막국수](https://map.naver.com/p/entry/place/13134451) · 경기 가평군 한서로 87 · 음식점 · 막국수 · ㅇㅈ
+- [더강](https://map.naver.com/p/entry/place/1431714740) · 경기 가평군 굴바우길 86 · 카페 · 카페,디저트 · ㅇㅈ
 - [더스테이힐링파크](https://map.naver.com/p/entry/place/38477833) · 경기 가평군 한서로268번길 157 · 숙박 · 3급 · ㅇㅈ
 - [리버레인](https://map.naver.com/p/entry/place/1455239517) · 경기 가평군 북한강로 2141-2 · 카페 · 카페,디저트 · ㅇㅈ
 - [메종드글램](https://map.naver.com/p/entry/place/2067501329) · 경기 가평군 양방가루재길 196-1 · 숙박 · 캠핑,야영장 · ㅇㅈ
+- [메콩카페](https://map.naver.com/p/entry/place/1314183622) · 경기 가평군 북한강로 1983-2 · 카페 · 카페,디저트 · ㅇㅈ
 - [별그랑베이커리카페 남이섬점](https://map.naver.com/p/entry/place/2011431719) · 경기 가평군 북한강변로 1062-26 · 카페 · 카페,디저트 · ㅇㅈ
 - [송원막국수](https://map.naver.com/p/entry/place/13482816) · 경기 가평군 가화로 76-1 · 음식점 · 막국수 · ㅇㅈ
 - [스카이라인 짚와이어](https://map.naver.com/p/entry/place/13583902) · 경기 가평군 북한강변로 1024 · 여행 · 짚라인 · ㅇㅈ
+- [자잠157](https://map.naver.com/p/entry/place/1179815516) · 경기 가평군 자잠로 157 · 카페 · 카페,디저트 · ㅇㅈ
+- [진골원조막국수](https://map.naver.com/p/entry/place/1282782105) · 경기 가평군 청군로 52 · 음식점 · 막국수 · ㅇㅈ
+- [청평돌짜장](https://map.naver.com/p/entry/place/1922151041) · 경기 가평군 북한강로 2040 · 음식점 · 중식당 · ㅇㅈ
+- [크래머리](https://map.naver.com/p/entry/place/1829721672) · 경기 가평군 청군로 429 · 음식점 · 양식 · ㅇㅈ
 - [남이금강막국수](https://map.naver.com/p/entry/place/36005498) · 경기 가평군 가평읍 달전리 95 · 음식점 · 닭갈비 · ㅇㅈ
 - [남이섬꼬꼬춘천닭갈비](https://map.naver.com/p/entry/place/11822730) · 경기 가평군 가평읍 달전리 119 남이섬꼬꼬춘천닭갈비 · 음식점 · 닭갈비 · ㅇㅈ
 - [국립유명산자연휴양림](https://map.naver.com/p/entry/place/11491049) · 경기 가평군 설악면 유명산길 79-53 · 여행 · 휴양림,산림욕장 · ㅇㅈ
@@ -44,35 +50,67 @@
   - 입장 마감 · 동물원·테마가든 폐장 1시간 전
   - [출처](https://grandpark.seoul.go.kr/conts/contsView.do?lang=ko&menu_id=S001001001001) · 확인일 2026-12-06
 - [알파룸](https://map.naver.com/p/entry/place/2077703987) · 경기 과천시 과천대로7길 65 · 생활/문화 · 복합문화공간 · ㅇㅈ
+- [언더스탠드커피 로스터스](https://map.naver.com/p/entry/place/1970899549) · 경기 광주시 산수로 1684 · 카페 · 카페,디저트 · ㅇㅈ
+- [흙토담골](https://map.naver.com/p/entry/place/20601316) · 경기 광주시 석둔길 3 · 음식점 · 한정식 · ㅇㅈ
 - [가혜리](https://map.naver.com/p/entry/place/1698177071) · 경기 김포시 덕포진로103번길 84 · 카페 · 카페,디저트 · ㅇㅈ
 - [자투라](https://map.naver.com/p/entry/place/2083189038) · 경기 김포시 군하로 65 · 카페 · 카페,디저트 · ㅇㅈ
+- [고야](https://map.naver.com/p/entry/place/35188363) · 경기 남양주시 북한강로 1542 · 음식점 · 오리요리 · ㅇㅈ
+- [금남계옥숯불닭갈비](https://map.naver.com/p/entry/place/1690095194) · 경기 남양주시 북한강로 1336 · 음식점 · 닭갈비 · ㅇㅈ
+- [기와집순두부 조안본점](https://map.naver.com/p/entry/place/11676963) · 경기 남양주시 북한강로 133 · 음식점 · 두부요리 · ㅇㅈ
+- [김삿갓밥집](https://map.naver.com/p/entry/place/20278150) · 경기 남양주시 경춘로 2483 · 음식점 · 한정식 · ㅇㅈ
+- [녹화](https://map.naver.com/p/entry/place/1945365599) · 경기 남양주시 북한강로 1171 · 카페 · 카페,디저트 · ㅇㅈ
 - [다산킹찜질방](https://map.naver.com/p/entry/place/1240838456) · 경기 남양주시 다산중앙로123번길 22-80 · 생활/문화 · 찜질방 · ㅇㅈ
+- [로이테](https://map.naver.com/p/entry/place/1483012662) · 경기 남양주시 북한강로 866 · 카페 · 카페,디저트 · ㅇㅈ
+- [설하식당](https://map.naver.com/p/entry/place/1995474079) · 경기 남양주시 북한강로855번길 81 · 음식점 · 한식 · ㅇㅈ
+- [스타벅스 더북한강R점](https://map.naver.com/p/entry/place/1092201782) · 경기 남양주시 북한강로 1098 · 카페 · 카페 · ㅇㅈ
+- [시티10 카페](https://map.naver.com/p/entry/place/1497016952) · 경기 남양주시 강변북로632번길 57-1 · 카페 · 카페,디저트 · ㅇㅈ
+- [아마꾸루의 안뜰](https://map.naver.com/p/entry/place/1538901603) · 경기 남양주시 경춘로2515번길 16 · 음식점 · 퓨전음식 · ㅇㅈ
+- [아유 스페이스](https://map.naver.com/p/entry/place/1741192061) · 경기 남양주시 북한강로1462번길 71 · 카페 · 카페,디저트 · ㅇㅈ
+- [어썸브레드 인더먼트점](https://map.naver.com/p/entry/place/1157184477) · 경기 남양주시 경춘로2180번길 24-16 · 카페 · 카페,디저트 · ㅇㅈ
+- [엠아르 남양주본점](https://map.naver.com/p/entry/place/1058703542) · 경기 남양주시 북한강로 1602-22 · 음식점 · 양식 · ㅇㅈ
+- [예닮상회 만두와 칼국수 남양주 본점](https://map.naver.com/p/entry/place/1890435300) · 경기 남양주시 북한강로 1386 · 음식점 · 칼국수,만두 · ㅇㅈ
+- [오리덕](https://map.naver.com/p/entry/place/1384522734) · 경기 남양주시 북한강로1570번길 94 · 음식점 · 한식 · ㅇㅈ
+- [죽여주는 동치미국수 남양주 본점](https://map.naver.com/p/entry/place/11638147) · 경기 남양주시 북한강로 547 · 음식점 · 국수 · ㅇㅈ
+- [카페 대너리스](https://map.naver.com/p/entry/place/37174820) · 경기 남양주시 북한강로 914 · 카페 · 카페,디저트 · ㅇㅈ
+- [카페 하백](https://map.naver.com/p/entry/place/1697792904) · 경기 남양주시 북한강로 1136 · 카페 · 카페,디저트 · ㅇㅈ
 - [한강632Street](https://map.naver.com/p/entry/place/1860673425) · 경기 남양주시 강변북로632번길 54 · 카페 · 카페 · ㅇㅈ
 - [후탄](https://map.naver.com/p/entry/place/1138528583) · 경기 남양주시 팔현로 81 · 카페 · 카페,디저트 · ㅇㅈ
 - [더드림딸기체험농장](https://map.naver.com/p/entry/place/1796229578) · 경기 남양주시 조안면 북한강로626번길 82-25 · 여행 · 관광농원,팜스테이 · ㅇㅈ
 - [베이커리 씨어터](https://map.naver.com/p/entry/place/35608479) · 경기 남양주시 화도읍 경춘로2696번길 4-15 · 카페 · 카페,디저트 · ㅇㅈ
+- [카페 리버나인](https://map.naver.com/p/entry/place/2012081198) · 경기 남양주시 화도읍 북한강로 1630-18 · 카페 · 카페,디저트 · ㅇㅈ
 - [레이드](https://map.naver.com/p/entry/place/1854107594) · 경기 성남시 분당구 쇳골로 116 · 카페 · 카페,디저트 · ㅇㅈ
 - [윤밀원](https://map.naver.com/p/entry/place/37659057) · 경기 성남시 분당구 백현로 154 · 음식점 · 족발,보쌈 · ㅇㅈ
 - [스테이 패스포트 사우나시티 료칸 수원 정자](https://map.naver.com/p/entry/place/2009975148) · 경기 수원시 장안구 파장로 71-6 · 숙박 · 호텔 · ㅇㅈ
 - [오랑주리](https://map.naver.com/p/entry/place/1855342448) · 경기 양주시 기산로 423-19 · 카페 · 카페,디저트 · ㅇㅈ
+- [가든하다](https://map.naver.com/p/entry/place/36465870) · 경기 양평군 강남로 316-5 · 음식점 · 한식 · ㅇㅈ
 - [구벼울](https://map.naver.com/p/entry/place/1781659302) · 경기 양평군 남한강변길 123-19 · 카페 · 카페,디저트 · ㅇㅈ
+- [금동카스테라](https://map.naver.com/p/entry/place/1983297800) · 경기 양평군 중미산로 627-4 · 카페 · 카페,디저트 · ㅇㅈ
 - [길조호텔](https://map.naver.com/p/entry/place/2034997146) · 경기 양평군 독배길 32-25 · 숙박 · 펜션 · ㅇㅈ
+- [다 안토니오 이탈리안 컨템포러리](https://map.naver.com/p/entry/place/207960758) · 경기 양평군 향교길45번길 13 · 음식점 · 이탈리아음식 · ㅇㅈ
 - [더힐하우스](https://map.naver.com/p/entry/place/11556918) · 경기 양평군 강남로 489 · 숙박 · 2급 · ㅇㅈ
 - [데이지료칸펜션](https://map.naver.com/p/entry/place/1206225213) · 경기 양평군 경강로 2742 · 숙박 · 펜션 · ㅇㅈ
 - [르뺑카페 양평](https://map.naver.com/p/entry/place/123404096) · 경기 양평군 상광길 23-2 · 카페 · 베이커리 · ㅇㅈ
+- [리오네즈](https://map.naver.com/p/entry/place/1199438840) · 경기 양평군 수대울길 139 · 음식점 · 프랑스음식 · ㅇㅈ
 - [리플부티크호텔](https://map.naver.com/p/entry/place/1169566496) · 경기 양평군 강남로 434 · 숙박 · 3급 · ㅇㅈ
 - [모던클로이스터](https://map.naver.com/p/entry/place/1553272166) · 경기 양평군 황순원로 484 · 생활/문화 · 문화,예술회관 · ㅇㅈ
 - [문리버](https://map.naver.com/p/entry/place/31116378) · 경기 양평군 전의1길 8 · 음식점 · 오리요리 · ㅇㅈ
 - [미리내힐빙클럽](https://map.naver.com/p/entry/place/37182984) · 경기 양평군 월산저수지길 21 · 생활/문화 · 찜질방 · ㅇㅈ
 - [사각하늘](https://map.naver.com/p/entry/place/12011000) · 경기 양평군 길곡2길 53 · 음식점 · 일식당 · ㅇㅈ
+- [서종가든](https://map.naver.com/p/entry/place/11724150) · 경기 양평군 무내미길 68 · 음식점 · 한식 · ㅇㅈ
 - [스테이 브리사](https://map.naver.com/p/entry/place/1432384173) · 경기 양평군 서정로 92-6 · 숙박 · 펜션 · ㅇㅈ
+- [양평축협한우프라자](https://map.naver.com/p/entry/place/18908273) · 경기 양평군 강남로 851 · 음식점 · 소고기구이 · ㅇㅈ
+- [연밭](https://map.naver.com/p/entry/place/11685250) · 경기 양평군 목왕로 34 · 음식점 · 한식 · ㅇㅈ
+- [옥천고읍냉면](https://map.naver.com/p/entry/place/11731345) · 경기 양평군 옥천길98번길 6 · 음식점 · 냉면 · ㅇㅈ
 - [용문사](https://map.naver.com/p/entry/place/11663934) · 경기 양평군 용문산로 782 · 생활/문화 · 절,사찰 · ㅇㅈ
 - [잔원유림 풀빌라](https://map.naver.com/p/entry/place/1540612570) · 경기 양평군 섬이길 216 · 숙박 · 펜션 · ㅇㅈ
 - [카페 페니키아](https://map.naver.com/p/entry/place/1051397740) · 경기 양평군 강남로 370-10 · 카페 · 카페,디저트 · ㅇㅈ
 - [카페이연](https://map.naver.com/p/entry/place/1094020052) · 경기 양평군 자진개1길 85-10 · 카페 · 카페,디저트 · ㅇㅈ
 - [카포레](https://map.naver.com/p/entry/place/1248161732) · 경기 양평군 강남로 458 · 카페 · 카페,디저트 · ㅇㅈ
 - [칸트의마을](https://map.naver.com/p/entry/place/1745548014) · 경기 양평군 강남로 102-10 · 카페 · 카페,디저트 · ㅇㅈ
+- [큰골 보리밥 칼국수](https://map.naver.com/p/entry/place/1896253509) · 경기 양평군 북한강로 1161 · 음식점 · 칼국수,만두 · ㅇㅈ
 - [핏제리아 루카네](https://map.naver.com/p/entry/place/1566181922) · 경기 양평군 강남로 802 · 음식점 · 이탈리아음식 · ㅇㅈ
+- [하버커피](https://map.naver.com/p/entry/place/20709313) · 경기 양평군 북한강로 1041 · 카페 · 카페 · ㅇㅈ
+- [해물꾼조태산 양평본점](https://map.naver.com/p/entry/place/1990663278) · 경기 양평군 북한강로 962 · 음식점 · 칼국수,만두 · ㅇㅈ
 - [흑유재](https://map.naver.com/p/entry/place/1801626922) · 경기 양평군 신내길7번길 36 · 카페 · 카페,디저트 · ㅇㅈ
 - [더비](https://map.naver.com/p/entry/place/1738896880) · 경기 양평군 강하면 강남로 469 · 카페 · 갤러리카페 · ㅇㅈ
 - [양평벌교꼬막](https://map.naver.com/p/entry/place/1647722329) · 경기 양평군 강하면 강남로 352-1 · 음식점 · 조개요리 · ㅇㅈ
@@ -120,6 +158,7 @@
 - [콩치노 콩크리트](https://map.naver.com/p/entry/place/1209333754) · 경기 파주시 새오리로161번길 17 · 쇼핑 · 영상,음향가전 · ㅇㅈ
 - [신북 온심재](https://map.naver.com/p/entry/place/2016457639) · 경기 포천시 청신로 585 · 숙박 · 3급 · ㅇㅈ
 - [한화리조트 산정호수 안시](https://map.naver.com/p/entry/place/11627375) · 경기 포천시 산정호수로 402 · 숙박 · 4급 · ㅇㅈ
+- [한채당](https://map.naver.com/p/entry/place/12039603) · 경기 하남시 미사동로 38 · 음식점 · 한정식 · ㅇㅈ
 - [주렁주렁 동물원 동탄점](https://map.naver.com/p/entry/place/1487924989) · 경기 화성시 동탄구 동탄대로5길 21 · 여행 · 동물원 · ㅇㅈ
 - [하피랜드](https://map.naver.com/p/entry/place/12823332) · 경기 화성시 만세구 시청로 888 · 여행 · 온천,스파 · ㅇㅈ
 - [율봄식물원](https://map.naver.com/p/entry/place/11865000) · 경기도 광주시 퇴촌면 도마리 84 율봄 후문 매표소 주차장 · 여행 · 식물원,수목원 · ㅇㅈ
