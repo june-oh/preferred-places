@@ -20050,6 +20050,36 @@
     "subcategory": "소고기구이"
   },
   {
+    "name": "위소유 WESOYU",
+    "region": "서울 성동구",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/3001234726",
+    "sid": "3001234726",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798461146000,
+        "lastUpdateTime": 1798461146000,
+        "useTime": 1798461146000,
+        "order": 65535
+      }
+    ],
+    "address": "서울 성동구 성수일로 48",
+    "px": 127.04999,
+    "py": 37.54469,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "09200115",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": false,
+    "subcategory": "카페,디저트"
+  },
+  {
     "name": "이북집찹쌀순대",
     "region": "서울 성동구",
     "category": "음식점",

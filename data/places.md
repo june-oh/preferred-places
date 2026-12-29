@@ -1,6 +1,6 @@
 # 저장 장소
 
-중복 제거 후 872곳
+중복 제거 후 873곳
 
 - [지소림 한옥스테이](https://map.naver.com/p/entry/place/1178766796) · 강원 강릉시 정동등명길 21 · 숙박 · 펜션 · ㅇㅈ
 - [델피노 더엠브로시아](https://map.naver.com/p/entry/place/1738635586) · 강원 고성군 미시령옛길 1153 · 카페 · 카페,디저트 · ㅇㅈ
@@ -671,6 +671,7 @@
 - [언라인](https://map.naver.com/p/entry/place/2016958964) · 서울 성동구 성수이로16길 46 · 카페 · 카페,디저트 · ㅇㅈ
 - [오야 성수](https://map.naver.com/p/entry/place/2028839040) · 서울 성동구 아차산로1길 12 · 음식점 · 일식당 · ㅇㅈ
 - [우시야 성수점](https://map.naver.com/p/entry/place/1906679871) · 서울 성동구 뚝섬로9길 3 · 음식점 · 소고기구이 · ㅇㅈ
+- [위소유 WESOYU](https://map.naver.com/p/entry/place/3001234726) · 서울 성동구 성수일로 48 · 카페 · 카페,디저트 · ㅇㅈ
 - [이북집찹쌀순대](https://map.naver.com/p/entry/place/2007518802) · 서울 성동구 성수일로8길 39 · 음식점 · 순대,순댓국 · ㅇㅈ
 - [자연도소금빵in 성수](https://map.naver.com/p/entry/place/1022429915) · 서울 성동구 연무장길 56-1 · 카페 · 베이커리 · ㅇㅈ
 - [잠수교집 성수 직영점](https://map.naver.com/p/entry/place/1920277706) · 서울 성동구 아차산로 137 · 음식점 · 돼지고기구이 · ㅇㅈ
