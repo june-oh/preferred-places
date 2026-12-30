@@ -26756,7 +26756,7 @@
       {
         "folder": "ㅇㅈ",
         "creationTime": 1684311911000,
-        "lastUpdateTime": 1794803719000,
+        "lastUpdateTime": 1798605823000,
         "useTime": 1794803719000,
         "order": 65535
       }
@@ -26773,7 +26773,7 @@
       "220075",
       "220733"
     ],
-    "available": true,
+    "available": false,
     "isIndoor": false,
     "subcategory": "육류,고기요리"
   },
