@@ -1,12 +1,13 @@
 # 저장 장소
 
-중복 제거 후 873곳
+중복 제거 후 879곳
 
 - [지소림 한옥스테이](https://map.naver.com/p/entry/place/1178766796) · 강원 강릉시 정동등명길 21 · 숙박 · 펜션 · ㅇㅈ
 - [델피노 더엠브로시아](https://map.naver.com/p/entry/place/1738635586) · 강원 고성군 미시령옛길 1153 · 카페 · 카페,디저트 · ㅇㅈ
 - [델피노 리조트](https://map.naver.com/p/entry/place/11583182) · 강원 고성군 미시령옛길 1153 · 숙박 · 4성급 · ㅇㅈ
 - [델피노 오션플레이](https://map.naver.com/p/entry/place/11657793) · 강원 고성군 미시령옛길 1153 · 여행 · 워터파크 · ㅇㅈ
 - [소노벨 델피노](https://map.naver.com/p/entry/place/1437085854) · 강원 고성군 미시령옛길 1153 · 숙박 · 콘도,리조트 · ㅇㅈ
+- [소노펠리체 델피노](https://map.naver.com/p/entry/place/1539283468) · 강원 고성군 미시령옛길 1153 · 숙박 · 4급 · ㅇㅈ
 - [켄싱턴리조트 설악밸리](https://map.naver.com/p/entry/place/11627266) · 강원 고성군 신평골길 8-25 · 숙박 · 4급 · ㅇㅈ
 - [남경막국수 본점](https://map.naver.com/p/entry/place/1693104612) · 강원 속초시 대포항희망길 47 · 음식점 · 막국수 · ㅇㅈ
 - [켄싱턴호텔 설악](https://map.naver.com/p/entry/place/11555552) · 강원 속초시 설악산로 998 · 숙박 · 4성급 · ㅇㅈ
@@ -168,13 +169,16 @@
 - [하피랜드](https://map.naver.com/p/entry/place/12823332) · 경기 화성시 만세구 시청로 888 · 여행 · 온천,스파 · ㅇㅈ
 - [율봄식물원](https://map.naver.com/p/entry/place/11865000) · 경기도 광주시 퇴촌면 도마리 84 율봄 후문 매표소 주차장 · 여행 · 식물원,수목원 · ㅇㅈ
 - [두물머리](https://map.naver.com/p/entry/place/13491272) · 경기도 양평군 양서면 양수리 · 여행 · 자연명소 · ㅇㅈ
+- [복합문화공간명월](https://map.naver.com/p/entry/place/1056751996) · 경남 김해시 왕릉길 40 · 카페 · 카페 · ㅇㅈ
 - [한우산별천지](https://map.naver.com/p/entry/place/4379536846) · 경남 의령군 한우산길 688 · 숙박 · 기타숙박업 · ㅇㅈ
 - [당근료칸풀빌라 경주](https://map.naver.com/p/entry/place/1993313265) · 경북 경주시 감포로 329-37 · 숙박 · 펜션 · ㅇㅈ
 - [명퉤 경주 플래그십스토어](https://map.naver.com/p/entry/place/2023957955) · 경북 경주시 포석로 1061-6 · 쇼핑 · 패션잡화 · ㅇㅈ
 - [소노캄 경주](https://map.naver.com/p/entry/place/11728135) · 경북 경주시 보문로 402-12 · 숙박 · 4급 · ㅇㅈ
+- [시어풀빌라](https://map.naver.com/p/entry/place/2014815989) · 경북 경주시 감포로2길 54-3 · 숙박 · 펜션 · ㅇㅈ
 - [유온](https://map.naver.com/p/entry/place/1366671213) · 경북 경주시 천강로 173 · 숙박 · 3급 · ㅇㅈ
 - [스테이시소](https://map.naver.com/p/entry/place/1085618328) · 경북 안동시 태화중앙로 96-4 · 숙박 · 전통숙소 · ㅇㅈ
 - [슈슈모아](https://map.naver.com/p/entry/place/1445131601) · 경북 포항시 북구 우창로 81 · 카페 · 베이커리 · ㅇㅈ
+- [오마카세 스시미로](https://map.naver.com/p/entry/place/1675874035) · 대구 수성구 들안로 111 · 음식점 · 일식당 · ㅇㅈ
 - [대전역 (고속철도)](https://map.naver.com/p/entry/place/13479709) · 대전 동구 중앙로 215 · 교통 · KTX정차역 · ㅇㅈ
 - [신도칼국수 본점](https://map.naver.com/p/entry/place/20336232) · 대전 동구 대전로825번길 11 · 음식점 · 칼국수,만두 · ㅇㅈ
 - [오씨칼국수](https://map.naver.com/p/entry/place/16039802) · 대전 동구 옛신탄진로 13 · 음식점 · 칼국수,만두 · ㅇㅈ
@@ -892,10 +896,12 @@
 - [을밀대 평양냉면](https://map.naver.com/p/entry/place/11679611) · 서울특별시 마포구 염리동 147-6 · 음식점 · 냉면 · ㅇㅈ
 - [찌마기 공덕점](https://map.naver.com/p/entry/place/1974899656) · 서울특별시 마포구 염리동 148-27 1층 · 음식점 · 조개요리 · ㅇㅈ
 - [최고집 염리점](https://map.naver.com/p/entry/place/1041077031) · 서울특별시 마포구 염리동 148-32 · 음식점 · 육류,고기요리 · ㅇㅈ
+- [그릿비 서생점](https://map.naver.com/p/entry/place/1197081204) · 울산 울주군 신암해안1길 4 · 카페 · 카페,디저트 · ㅇㅈ
 - [오션블리스](https://map.naver.com/p/entry/place/2048518401) · 울산 울주군 당물길 33-25 · 숙박 · 펜션 · ㅇㅈ
 - [수린재](https://map.naver.com/p/entry/place/1019781429) · 인천 강화군 길상로210번길 52-57 · 숙박 · 전통숙소 · ㅇㅈ
 - [씨메르](https://map.naver.com/p/entry/place/1776546877) · 인천 영종구 영종해안남로321번길 186 · 여행 · 워터파크 · ㅇㅈ
 - [인스파이어 엔터테인먼트 리조트](https://map.naver.com/p/entry/place/1351366993) · 인천 영종구 공항문화로 127 · 숙박 · 5성급 · ㅇㅈ
+- [소양한옥티롤](https://map.naver.com/p/entry/place/1418484817) · 전북 완주군 전진로 1007 · 카페 · 카페,디저트 · ㅇㅈ
 - [전주한옥스테이 담길](https://map.naver.com/p/entry/place/1687831391) · 전북 전주시 완산구 최명희길 8 · 숙박 · 펜션 · ㅇㅈ
 - [헤이, 서귀포](https://map.naver.com/p/entry/place/1639869302) · 제주 서귀포시 태평로 363 · 숙박 · 3급 · ㅇㅈ
 - [해어름](https://map.naver.com/p/entry/place/35150086) · 충남 당진시 매산해변길 144 · 카페 · 카페,디저트 · ㅇㅈ

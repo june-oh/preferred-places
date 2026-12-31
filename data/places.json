@@ -150,6 +150,36 @@
     "subcategory": "콘도,리조트"
   },
   {
+    "name": "소노펠리체 델피노",
+    "region": "강원 고성군",
+    "category": "숙박",
+    "url": "https://map.naver.com/p/entry/place/1539283468",
+    "sid": "1539283468",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798629597000,
+        "lastUpdateTime": 1798629597000,
+        "useTime": 1798629597000,
+        "order": 65535
+      }
+    ],
+    "address": "강원 고성군 미시령옛길 1153",
+    "px": 128.4967113,
+    "py": 38.2093678,
+    "type": "place",
+    "mcid": "ACCOMMODATION",
+    "rcode": "0182033033",
+    "cidPath": [
+      "221941",
+      "221943",
+      "221964"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "4급"
+  },
+  {
     "name": "켄싱턴리조트 설악밸리",
     "region": "강원 고성군",
     "category": "숙박",
@@ -4796,6 +4826,37 @@
     "subcategory": "자연명소"
   },
   {
+    "name": "복합문화공간명월",
+    "region": "경남 김해시",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1056751996",
+    "sid": "1056751996",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798629570000,
+        "lastUpdateTime": 1798629570000,
+        "useTime": 1798629570000,
+        "order": 65535
+      }
+    ],
+    "address": "경남 김해시 왕릉길 40",
+    "px": 128.876685,
+    "py": 35.2343628,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "03250104",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220576",
+      "221212"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "카페"
+  },
+  {
     "name": "한우산별천지",
     "region": "경남 의령군",
     "category": "숙박",
@@ -4915,6 +4976,35 @@
     "subcategory": "4급"
   },
   {
+    "name": "시어풀빌라",
+    "region": "경북 경주시",
+    "category": "숙박",
+    "url": "https://map.naver.com/p/entry/place/2014815989",
+    "sid": "2014815989",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798629732000,
+        "lastUpdateTime": 1798629732000,
+        "useTime": 1798629732000,
+        "order": 65535
+      }
+    ],
+    "address": "경북 경주시 감포로2길 54-3",
+    "px": 129.5023658,
+    "py": 35.8015031,
+    "type": "place",
+    "mcid": "ACCOMMODATION",
+    "rcode": "0413025029",
+    "cidPath": [
+      "221941",
+      "221947"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "펜션"
+  },
+  {
     "name": "유온",
     "region": "경북 경주시",
     "category": "숙박",
@@ -5003,6 +5093,37 @@
     "available": true,
     "isIndoor": true,
     "subcategory": "베이커리"
+  },
+  {
+    "name": "오마카세 스시미로",
+    "region": "대구 수성구",
+    "category": "음식점",
+    "url": "https://map.naver.com/p/entry/place/1675874035",
+    "sid": "1675874035",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798629746000,
+        "lastUpdateTime": 1798629747000,
+        "useTime": 1798629747000,
+        "order": 65535
+      }
+    ],
+    "address": "대구 수성구 들안로 111",
+    "px": 128.6164014,
+    "py": 35.8396715,
+    "type": "place",
+    "mcid": "DINING",
+    "rcode": "06260109",
+    "cidPath": [
+      "220036",
+      "220038",
+      "220081",
+      "220804"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "일식당"
   },
   {
     "name": "대전역 (고속철도)",
@@ -26778,6 +26899,36 @@
     "subcategory": "육류,고기요리"
   },
   {
+    "name": "그릿비 서생점",
+    "region": "울산 울주군",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1197081204",
+    "sid": "1197081204",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798629621000,
+        "lastUpdateTime": 1798629621000,
+        "useTime": 1798629621000,
+        "order": 65535
+      }
+    ],
+    "address": "울산 울주군 신암해안1길 4",
+    "px": 129.3215241,
+    "py": 35.3452789,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "1071031021",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
+  },
+  {
     "name": "오션블리스",
     "region": "울산 울주군",
     "category": "숙박",
@@ -26895,6 +27046,36 @@
     "available": true,
     "isIndoor": false,
     "subcategory": "5성급"
+  },
+  {
+    "name": "소양한옥티롤",
+    "region": "전북 완주군",
+    "category": "카페",
+    "url": "https://map.naver.com/p/entry/place/1418484817",
+    "sid": "1418484817",
+    "sources": [
+      {
+        "folder": "ㅇㅈ",
+        "creationTime": 1798629762000,
+        "lastUpdateTime": 1798629762000,
+        "useTime": 1798629762000,
+        "order": 65535
+      }
+    ],
+    "address": "전북 완주군 전진로 1007",
+    "px": 127.266573,
+    "py": 35.8471775,
+    "type": "place",
+    "mcid": "CAFE",
+    "rcode": "1371034027",
+    "cidPath": [
+      "220036",
+      "220052",
+      "220563"
+    ],
+    "available": true,
+    "isIndoor": true,
+    "subcategory": "카페,디저트"
   },
   {
     "name": "전주한옥스테이 담길",
